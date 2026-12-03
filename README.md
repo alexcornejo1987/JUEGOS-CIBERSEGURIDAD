@@ -22,8 +22,8 @@ Cada alerta llega con su origen, sus evidencias, su técnica MITRE ATT&CK y **cu
 
 ## Cómo se juega, paso a paso
 
-1. **Briefing.** Abre el enlace. Verás el resumen del turno: 7 alertas, integridad inicial, y el botón **[ PREPARAR DEFENSAS ]**.
-2. **Prepara tus defensas.** Ese botón abre la **tienda del SOC**, donde gastas un presupuesto inicial de **1.000** en EDR, SOAR, cifrado, IAM/MFA, backup, SIEM y hardening de perímetro. Es opcional: puedes empezar sin comprar nada, pero cada control que compres reduce el daño de los errores. El presupuesto **no se recupera**.
+1. **Portada.** Abre el enlace y verás la ilustración **«Ciberseguridad en Acción»**. Pulsa el botón **JUGAR** de la portada (o `Enter`).
+2. **Prepara tus defensas.** JUGAR abre la **tienda del SOC**, donde gastas un presupuesto inicial de **1.000** en EDR, SOAR, cifrado, IAM/MFA, backup, SIEM y hardening de perímetro. Es opcional: puedes empezar sin comprar nada, pero cada control que compres reduce el daño de los errores. El presupuesto **no se recupera**.
 3. **Despliega el turno.** Pulsa **[ DESPLEGAR Y COMENZAR ]** (o `Enter`) y empieza la primera alerta.
 4. **Lee la alerta.** La consola de la derecha muestra el titular, el origen, el destino, la técnica MITRE, la etapa de la cadena de ataque y tres líneas de evidencia (EDR, proxy, SIEM, DNS…). En el mapa, la **ruta roja** es el camino del ataque y el nodo marcado con **!** es el objetivo.
 5. **Decide.** Elige uno de los **4 comandos** con clic/tap o con las teclas `1`–`4`. Tienes que esperar un instante tras cargar la alerta: el juego bloquea la respuesta durante los primeros 0,4 s para que leas.
@@ -36,10 +36,10 @@ Cada alerta llega con su origen, sus evidencias, su técnica MITRE ATT&CK y **cu
 | --- | --- | --- |
 | Elegir un comando | Clic o tap en la tarjeta del comando | `1` `2` `3` `4` |
 | Continuar tras el resultado | Botón **Continuar** | `Enter` o `Espacio` |
-| Abrir la tienda (briefing) | Botón **[ PREPARAR DEFENSAS ]** | `Enter` o `Espacio` |
+| Abrir la tienda (portada) | Botón **JUGAR** de la ilustración | `Enter` o `Espacio` |
 | Empezar el turno (desde la tienda) | **[ DESPLEGAR Y COMENZAR ]** | `Enter` |
 | Cerrar la tienda | Botón `X` | `Esc` |
-| Abrir / cerrar la ayuda | Botón `?` | `?` o `H` |
+| Abrir / cerrar la ayuda | Botón **? CÓMO SE JUEGA** (portada) o `?` (en juego) | `?` o `H` |
 | Inspeccionar un equipo por dentro | Clic en el nodo del mapa (salvo INTERNET) | — |
 | Alternar diagrama / mapa táctico | Botón sobre el mapa | — |
 | Silenciar el sonido | — | `M` |
@@ -168,7 +168,7 @@ La explicación completa de cada una aparece en el juego tras responder, acierte
 
 ## Sobre el proyecto
 
-Hecho con **DSH Game Studio**: código en JavaScript puro sobre Canvas 2D, arte del mapa generado para el juego y publicado como un único HTML autocontenido en GitHub Pages, sin dependencias externas ni telemetría.
+Hecho con **DSH Game Studio**: código en JavaScript puro sobre Canvas 2D, portada ilustrada «Ciberseguridad en Acción», mapa del SOC dibujado para el juego y publicado como un único HTML autocontenido en GitHub Pages, sin dependencias externas ni telemetría.
 
 - Repositorio: https://github.com/alexcornejo1987/JUEGOS-CIBERSEGURIDAD
 - Juego: https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/
