@@ -1,0 +1,19 @@
+{
+  "format": "dsh-games-feed",
+  "version": 1,
+  "name": "alexcornejo1987's games",
+  "author": "alexcornejo1987",
+  "updatedAt": "2026-12-03T17:48:39.172Z",
+  "games": [
+    {
+      "slug": "soc-blue-team",
+      "title": "SOC DEFENDER — Blue Team",
+      "url": "soc-blue-team/",
+      "cover": "soc-blue-team/cover.jpg",
+      "dimension": "2d",
+      "orientation": "landscape",
+      "publishedAt": "2026-12-03T17:48:39.172Z"
+    }
+  ],
+  "wall": null
+}

@@ -1,0 +1,16 @@
+{
+  "tool": "dsh-game-studio",
+  "version": 1,
+  "games": {
+    "soc-blue-team": {
+      "title": "SOC DEFENDER — Blue Team",
+      "source": "76160a7056e55468",
+      "publishedAt": "2026-12-03T17:48:39.172Z",
+      "buildId": "1a88a18c643a",
+      "dimension": "2d",
+      "orientation": "landscape",
+      "cover": "soc-blue-team/cover.jpg"
+    }
+  },
+  "wall": null
+}
