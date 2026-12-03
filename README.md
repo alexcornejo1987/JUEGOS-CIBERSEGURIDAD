@@ -16,8 +16,8 @@ Simulador educativo de **triaje y respuesta** para un analista de SOC. Eres el a
 
 Cada alerta llega con su origen, sus evidencias, su técnica MITRE ATT&CK y **cuatro comandos posibles**. Solo uno contiene el incidente sin romper el negocio: los otros tres son atajos que apagan el servicio, destruyen evidencia o le hacen el trabajo al atacante.
 
-- **Duración:** 7 alertas, en una sola partida de 10–15 minutos.
-- **Sin límite de tiempo:** no hay reloj; se juega leyendo y decidiendo.
+- **Duración:** 7 alertas, en una sola partida.
+- **Sin límite de tiempo:** no hay reloj; cada turno dura lo que tardes en leer la evidencia y decidir.
 - **Plataforma:** un HTML autocontenido, sin instalación ni conexión después de cargar.
 
 ## Cómo se juega, paso a paso
