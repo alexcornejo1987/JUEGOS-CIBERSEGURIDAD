@@ -3,7 +3,7 @@
   "version": 1,
   "name": "alexcornejo1987's games",
   "author": "alexcornejo1987",
-  "updatedAt": "2026-12-03T19:30:24.436Z",
+  "updatedAt": "2026-12-10T21:09:11.147Z",
   "games": [
     {
       "slug": "soc-blue-team",
@@ -12,7 +12,7 @@
       "cover": "soc-blue-team/cover.jpg",
       "dimension": "2d",
       "orientation": "landscape",
-      "publishedAt": "2026-12-03T19:30:24.436Z"
+      "publishedAt": "2026-12-10T21:09:11.147Z"
     }
   ],
   "wall": null
