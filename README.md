@@ -5,170 +5,164 @@ Juegos educativos de ciberseguridad, en un solo archivo HTML, que se juegan en e
 **▶️ Jugar ahora:** https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/
 
 | Juego | Qué enseña | Enlace |
+| ---
+
+# SOC DEFENDER â€” Blue Team
+
+Simulador educativo de **Microsoft Sentinel + SOAR** para un analista de SOC Nivel 1. El SIEM detecta los ataques, abre los incidentes y tÃº investigas en **Registros (KQL)**, contienes con **playbooks de AutomatizaciÃ³n** y cierras el caso.
+
+**â–¶ Jugar ahora:** https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/
+
+> VersiÃ³n 2.2 Â· 6 oleadas Â· 2 modos (aprendizaje y experto) Â· tutorial guiado Â· tema claro u oscuro Â· 1280Ã—720 (escritorio o mÃ³vil en horizontal).
+
+## CÃ³mo funciona
+
+- **El SIEM da la alarma.** Las reglas analÃ­ticas evalÃºan la telemetrÃ­a y, cuando coincide un ataque, crean un incidente con severidad, tÃ¡cticas MITRE, entidades y alertas. Suena la alarma y aparece en la cola.
+- **La guÃ­a de respuesta te dice quÃ© conseguir.** TÃº eliges la consulta, el playbook y el activo correcto: la respuesta se construye en la consola.
+- **Todo se hace en la consola.** Incidentes, entidades, cronologÃ­a, conclusiones, Registro de actividad, Tareas, Registros KQL, AnÃ¡lisis, AutomatizaciÃ³n (playbooks y reglas), Conectores de datos e Inteligencia sobre amenazas.
+- **SOAR real.** 16 playbooks con desencadenador de Microsoft Sentinel, parÃ¡metros y acciones de Defender for Endpoint, Entra ID, Azure Firewall, WAF, Azure Backup, Intune, Key Vault y Active Directory.
+- **Consecuencias.** Aislar un host sano, bloquear servicios de Microsoft o rotar `krbtgt` sin motivo resta activos crÃ­ticos. Si llegan a 0, el turno se cierra como **contenciÃ³n fallida**.
+- **Dos formas de jugar.** Un modo aprendizaje con tutorial y sin reloj, y un modo experto cronometrado, sin guÃ­a y con menos activos.
+
+## Dos modos de juego
+
+| | **Aprendizaje** | **Experto** |
 | --- | --- | --- |
-| **SOC DEFENDER — Blue Team** | Triaje de alertas y respuesta a incidentes en un SOC Nivel 1 | [Jugar](https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/) |
+| Para quiÃ©n | Primer turno en Sentinel | Analista que ya conoce el flujo |
+| Tutorial | **NOVA** explica la consola en 19 pasos | No |
+| GuÃ­a de respuesta | Visible | Oculta |
+| Pistas | Gratis | Desactivadas |
+| SLA por incidente | Sin lÃ­mite | 4 minutos |
+| Activos crÃ­ticos | 5 | 3 |
+| Ritmo de oleadas | 8 s la primera, 18 s entre casos | 5 s y 5 s |
+| Reloj del turno | Se detiene durante el tutorial | Corre siempre |
 
----
+El modo se elige en la portada y tambiÃ©n se puede consultar en **ConfiguraciÃ³n**. El tutorial se puede repetir desde **? â†’ Ver tutorial** o con el botÃ³n **Repetir tutorial** de la barra lateral (solo en aprendizaje), y se puede saltar a cualquiera de sus **6 capÃ­tulos** desde la etiqueta del capÃ­tulo en la burbuja de NOVA.
 
-# SOC DEFENDER — Blue Team
+## Tema claro u oscuro
 
-Simulador educativo de **triaje y respuesta** para un analista de SOC. Eres el analista de turno en **NEXO INDUSTRIAL**: el SIEM acaba de encender la cola de alertas y siete incidentes reales intentan abrirse paso en la red.
+La consola tiene dos paletas opcionales:
 
-Cada alerta llega con su origen, sus evidencias, su técnica MITRE ATT&CK y **cuatro comandos posibles**. Solo uno contiene el incidente sin romper el negocio: los otros tres son atajos que apagan el servicio, destruyen evidencia o le hacen el trabajo al atacante.
+- **Oscuro** (por defecto): el tema oscuro del portal de Microsoft Defender.
+- **Claro**: el aspecto claro del portal de Azure, con fondo gris, tarjetas blancas y azul de Microsoft.
 
-- **Duración:** 7 alertas, en una sola partida.
-- **Sin límite de tiempo:** no hay reloj; cada turno dura lo que tardes en leer la evidencia y decidir.
-- **Plataforma:** un HTML autocontenido, sin instalación ni conexión después de cargar.
+Se cambia con el icono **sol/luna** de la barra superior, con los botones **Claro/Oscuro** de ConfiguraciÃ³n o con la tecla `T`. La preferencia queda guardada en el navegador. La portada de arte pixel se mantiene oscura siempre para no romper la ilustraciÃ³n.
 
-## Cómo se juega, paso a paso
+## CÃ³mo se juega, paso a paso
 
-1. **Portada.** Abre el enlace y verás la ilustración **«Ciberseguridad en Acción»**. Pulsa el botón **JUGAR** de la portada (o `Enter`).
-2. **Prepara tus defensas.** JUGAR abre la **tienda del SOC**, donde gastas un presupuesto inicial de **1.000** en EDR, SOAR, cifrado, IAM/MFA, backup, SIEM y hardening de perímetro. Es opcional: puedes empezar sin comprar nada, pero cada control que compres reduce el daño de los errores. El presupuesto **no se recupera**.
-3. **Despliega el turno.** Pulsa **[ DESPLEGAR Y COMENZAR ]** (o `Enter`) y empieza la primera alerta.
-4. **Lee la alerta.** La consola de la derecha muestra el titular, el origen, el destino, la técnica MITRE, la etapa de la cadena de ataque y tres líneas de evidencia (EDR, proxy, SIEM, DNS…). En el mapa, la **ruta roja** es el camino del ataque y el nodo marcado con **!** es el objetivo.
-5. **Decide.** Elige uno de los **4 comandos** con clic/tap o con las teclas `1`–`4`. Tienes que esperar un instante tras cargar la alerta: el juego bloquea la respuesta durante los primeros 0,4 s para que leas.
-6. **Aprende del resultado.** Aciertes o falles, el juego te muestra el comando correcto, el análisis forense («por qué») y un consejo práctico. Pulsa **Continuar** (o `Enter`) para pasar a la siguiente alerta.
-7. **Termina el turno.** Al contener la séptima alerta verás el **informe de turno**: puntos, aciertos, precisión, mejor racha, nivel, integridad restante y el registro de cada alerta (contenida / brecha / no ejecutada).
+1. **Elige modo en la portada.** **APRENDER A JUGAR** abre el briefing y el tutorial de NOVA; **MODO EXPERTO** empieza el turno cronometrado. `Enter` inicia el modo aprendizaje.
+2. **Aprende la consola.** NOVA explica la barra superior, la barra lateral, cada categorÃ­a del panel, la cola de incidentes, la ficha del caso, Registros, la guÃ­a y el cierre, en 19 pasos agrupados en 6 capÃ­tulos (IntroducciÃ³n, El panel, El incidente, InvestigaciÃ³n, ConfiguraciÃ³n y Respuesta y cierre). El reloj no corre mientras el tutorial estÃ¡ abierto; puedes avanzar con **Siguiente**, `â†’` o `Enter`, retroceder con **Anterior**, cambiar de capÃ­tulo desde la etiqueta superior o saltarlo con **Esc**.
+3. **Entra al SOC.** La consola abre en **InformaciÃ³n general**. Las reglas corren cada 5 minutos y el registro en vivo muestra la ingesta.
+4. **Espera la alarma.** A los pocos segundos una regla dispara: aparece una notificaciÃ³n, el contador de **Incidentes** se enciende y la **GuÃ­a de respuesta** se activa (en aprendizaje). Haz clic en el aviso o en la campana para abrir el incidente.
+5. **Haz triaje.** Revisa la regla que lo creÃ³, la severidad, las tÃ¡cticas, las entidades (dispositivo, cuenta, IP, URL, archivo), la cronologÃ­a, las alertas y las **conclusiones principales**. Abrir el incidente ya puntÃºa.
+6. **Confirma el alcance en Registros.** La guÃ­a te indica quÃ© tabla mirar (en aprendizaje). Usa una **consulta de ejemplo** o escribe KQL y pulsa **Ejecutar**. AhÃ­ verÃ¡s la baliza de 47 s, el Ã©xito de inicio de sesiÃ³n entre el spray, los archivos `.locked`, las consultas TXT o los tickets Kerberos.
+7. **ContÃ©n con SOAR.** Pulsa **Ejecutar playbook** en la guÃ­a o en *Acciones del incidente*. Elige el playbook, escribe o elige el parÃ¡metro (host, cuenta, IP, dominio, regla) y ejecÃºtalo. El diseÃ±ador lÃ³gico muestra el flujo y el resultado.
+8. **Subsana la causa raÃ­z.** AÃ­sla y bloquea no basta: aplica la medida de remediaciÃ³n (macros, MFA, parche web, rotaciÃ³n de secretos, gMSA, restricciÃ³n DNSâ€¦).
+9. **Cierra el incidente.** Clasifica **Positivo verdadero â€“ actividad sospechosa**, aÃ±ade un comentario y pulsa **Aplicar**. Si faltan medidas, el ataque continÃºa y el incidente **se reabre**.
+10. **Siguiente oleada.** Al cerrar, el SIEM sigue trabajando y lanza la siguiente oleada. Al terminar las 6, verÃ¡s el **Informe de turno**: contenidos, MTTR, pistas, reaperturas, activos, puntos y rango.
+
+## La consola
+
+| Vista | QuÃ© contiene |
+| --- | --- |
+| **InformaciÃ³n general** | KPIs de incidentes, ingesta, reglas activas, cola unificada, automatizaciÃ³n, conectores y registro en vivo |
+| **Incidentes** | Cola con severidad, Id. de incidente, tÃ­tulo, alertas, estado y SLA (experto); KPIs de abiertos/nuevos/activos y filtros. Al abrir: panel de detalles, entidades, cronologÃ­a, conclusiones, incidentes similares |
+| **Registros** | Tablas de Log Analytics, editor KQL con resaltado, consultas de ejemplo, rango temporal y resultados en tabla |
+| **AnÃ¡lisis** | Reglas programadas: consulta KQL, mapeo de entidades, frecuencia e incidentes generados |
+| **AutomatizaciÃ³n** | Reglas de automatizaciÃ³n (orden, desencadenador, condiciones, acciones) y playbooks con diseÃ±ador lÃ³gico |
+| **BÃºsqueda** | Biblioteca de consultas de caza y marcadores |
+| **Conectores de datos** | 9 conectores: Microsoft Defender XDR, Entra ID, AMA, Office 365, Azure Firewall, DNS, Defender for Cloud, MDTI y Syslog/CEF (en advertencia) |
+| **Inteligencia sobre amenazas** | Indicadores con confianza y botÃ³n para bloquear el IOC |
+| **ConfiguraciÃ³n** | Espacio de trabajo, retenciÃ³n, UEBA, integraciÃ³n con Defender, automatizaciÃ³n, apariencia y modo de juego |
+
+Detalles que tambiÃ©n estÃ¡n simulados: **Investigar** (grafo de entidades), **Registro de actividad**, **Tareas**, comentarios, propietario/estado/severidad del incidente y **SLA** en modo experto.
+
+## Fidelidad con Microsoft Sentinel
+
+La interfaz sigue la consola de **Microsoft Sentinel en el portal de Microsoft Defender**, con dos paletas: oscura (portal de Defender) y clara (portal de Azure). No es una maqueta genÃ©rica:
+
+- **NavegaciÃ³n real:** General (InformaciÃ³n general, Registros), GestiÃ³n de amenazas (Incidentes, BÃºsqueda, Inteligencia sobre amenazas) y ConfiguraciÃ³n (Conectores de datos, AnÃ¡lisis, AutomatizaciÃ³n, ConfiguraciÃ³n).
+- **Cola de incidentes:** KPIs de abiertos, nuevos y activos; barra de incidentes abiertos por severidad; filtros de severidad y estado; columnas Severidad, Id. de incidente, TÃ­tulo, Alertas, Estado y Creado; paginaciÃ³n.
+- **Detalle del incidente:** panel izquierdo con Severidad, Estado y Propietario, Evidencia (eventos, alertas, marcadores), entidades, tÃ¡cticas y botÃ³n **Investigar**; pestaÃ±as **InformaciÃ³n general** y **Entidades**; **Acciones del incidente**; cronologÃ­a, entidades, conclusiones principales e incidentes similares; botones **Actualizar**, **Registros**, **Tareas** y **Registro de actividad**.
+- **Cierre:** la clasificaciÃ³n obligatoria usa los valores reales: positivo verdadero, positivo benigno, falso positivo por lÃ³gica o por datos, e indeterminado.
+- **IDs numÃ©ricos** de incidente (653712, 653715â€¦) como en el producto real.
+- **Temas:** la paleta clara reproduce el aspecto del portal de Azure (fondo gris, tarjetas blancas, azul #0078d4); la oscura, el modo oscuro del portal de Defender.
+
+El tutorial de NOVA, los modos aprendizaje/experto, el SLA y los activos crÃ­ticos son mecÃ¡nicas del juego, no del producto. Es una recreaciÃ³n educativa: los controles secundarios estÃ¡n abreviados y no se ejecuta nada contra Azure. Referencias: [Investigar incidentes](https://learn.microsoft.com/azure/sentinel/investigate-incidents), [Triaje y cierre de incidentes](https://learn.microsoft.com/azure/sentinel/incident-navigate-triage) y [Sentinel en el portal de Defender](https://learn.microsoft.com/azure/sentinel/microsoft-sentinel-defender-portal).
+
+## Reglas KQL que entiende el simulador
+
+`where`, `project`, `order by` / `sort by`, `take` / `limit`, `summarize` (`count`, `dcount`, `sum`, `avg`, `min`, `max`) `by`, `distinct` y `count`. Operadores: `==`, `!=`, `=~`, `>`, `<`, `>=`, `<=`, `contains`, `has`, `startswith`, `endswith`, `in`, `isempty`, `isnotempty`, `ago()` y `matches regex`. Si una tabla o columna no existe, verÃ¡s un error de semÃ¡ntica como en Registros.
+
+Tablas disponibles: `SecurityAlert`, `SecurityEvent`, `SecurityIncident`, `SigninLogs`, `AuditLogs`, `DeviceProcessEvents`, `DeviceFileEvents`, `DeviceNetworkEvents`, `DeviceLogonEvents`, `EmailEvents`, `CommonSecurityLog`, `DnsEvents`, `ThreatIntelligenceIndicator` y `AzureActivity`.
+
+## Las 6 oleadas
+
+| Incidente | Severidad | QuÃ© verÃ¡s |
+| --- | --- | --- |
+| `653712` Â· Macro de Office abre canal C2 en WS-042 | Alta | `winword.exe` â†’ PowerShell codificado, baliza cada 47 s a `update-check.ru` |
+| `653715` Â· Cifrado masivo y propagaciÃ³n SMB desde FILE-01 | Alta | Archivos `.locked`, `lockbit.exe` y `svc_backup` en SecurityEvent 5145 |
+| `653719` Â· Password spray contra VPN SSL con acceso exitoso | Media | Miles de fallos 50126 y un Ãºnico Ã©xito de `a.rios` desde Rusia |
+| `653723` Â· SQLi con UNION SELECT en el portal de proveedores | Alta | WAF 942100 en modo detecciÃ³n, respuestas de 12,4 KB |
+| `653727` Â· TÃºnel DNS y exfiltraciÃ³n desde DC-01 | Alta | Consultas TXT a `cdn-sync.xyz` y rundll32 sin firma |
+| `653731` Â· Kerberoasting y abuso de la cuenta `svc_admin` | Alta | 4769 masivos con RC4 desde la VLAN de invitados |
+
+<details>
+  <summary>Soluciones (spoiler)</summary>
+
+  | Incidente | Medidas de contenciÃ³n | RemediaciÃ³n |
+  | --- | --- | --- |
+  | PHISH | Aislar `WS-042` Â· bloquear `185.220.101.47` / `update-check.ru` | Bloquear macros de Office desde Internet en `NEXO-FINANCE` |
+  | RANSOM | Aislar `FILE-01` Â· revocar `svc_backup` | Restaurar desde backup inmutable de `FILE-01` |
+  | SPRAY | Bloquear `45.155.205.0/24` Â· revocar `a.rios` | Exigir MFA y smart lockout en el tenant |
+  | WEB | Activar WAF 942100 en bloqueo Â· parchear `WEB-DMZ` | Rotar el secreto de `db_app` |
+  | DNS | Sinkhole de `cdn-sync.xyz` Â· aislar `DC-01` | Restringir DNS saliente en `DC-01` |
+  | KERB | Revocar `svc_admin` Â· rotar `krbtgt` | Migrar `svc_admin` a gMSA |
+
+  Un playbook con el activo equivocado genera una interrupciÃ³n real (por ejemplo, aislar un host sano) y resta un activo crÃ­tico.
+</details>
 
 ## Controles
 
-| Acción | Ratón / pantalla táctil | Teclado |
+| AcciÃ³n | RatÃ³n / tÃ¡ctil | Teclado |
 | --- | --- | --- |
-| Elegir un comando | Clic o tap en la tarjeta del comando | `1` `2` `3` `4` |
-| Continuar tras el resultado | Botón **Continuar** | `Enter` o `Espacio` |
-| Abrir la tienda (portada) | Botón **JUGAR** de la ilustración | `Enter` o `Espacio` |
-| Empezar el turno (desde la tienda) | **[ DESPLEGAR Y COMENZAR ]** | `Enter` |
-| Cerrar la tienda | Botón `X` | `Esc` |
-| Abrir / cerrar la ayuda | Botón **? CÓMO SE JUEGA** (portada) o `?` (en juego) | `?` o `H` |
-| Inspeccionar un equipo por dentro | Clic en el nodo del mapa (salvo INTERNET) | — |
-| Alternar diagrama / mapa táctico | Botón sobre el mapa | — |
-| Silenciar el sonido | — | `M` |
-| Cerrar cualquier ventana | Clic fuera / botón | `Esc` |
-| Nuevo turno al final | **[ PLANIFICAR NUEVO TURNO ]** | `Enter` |
+| Navegar entre vistas | MenÃº lateral | `1` InformaciÃ³n general Â· `2` Registros Â· `3` Incidentes Â· `4` BÃºsqueda Â· `5` Inteligencia sobre amenazas Â· `6` Conectores de datos Â· `7` AnÃ¡lisis Â· `8` AutomatizaciÃ³n Â· `9` ConfiguraciÃ³n |
+| Elegir modo | Tarjetas de la portada | `Enter` = aprendizaje |
+| Tutorial de NOVA | Botones **Anterior/Siguiente/Saltar** Â· capÃ­tulo desplegable Â· **Repetir tutorial** en la barra lateral | `â†` `â†’` `Enter`, `Esc` para saltar |
+| Cambiar tema | Icono sol/luna Â· ConfiguraciÃ³n | `T` |
+| Abrir un incidente | Clic en la fila o en el aviso | â€” |
+| Ejecutar una consulta | BotÃ³n **Ejecutar** | `Ctrl+Enter` en el editor |
+| Editar la consulta | Clic en el editor | Escribir, `Enter` nueva lÃ­nea, `Esc` salir |
+| Desplazar tablas | Rueda o arrastrar | â€” |
+| Cerrar ventanas | Clic fuera o `X` | `Esc` |
+| Ayuda | BotÃ³n `?` | `?` o `H` |
+| Silenciar | â€” | `M` |
+| Avanzar en portada / informe | Botones | `Enter` |
 
-Todo se juega con un dedo en el móvil: las tarjetas de comando, los botones y los nodos del mapa responden a tap.
+Todo funciona con un dedo: las consultas de ejemplo evitan escribir KQL en el mÃ³vil y los playbooks ofrecen los activos del incidente como sugerencias.
 
-## Puntuación
+## PuntuaciÃ³n
 
-**Acierto**
-
-| Concepto | Valor |
+| Concepto | Puntos |
 | --- | --- |
-| Comando correcto | **+100** puntos |
-| Racha | **+20** por cada acierto consecutivo extra (máximo **+100**) |
-| Cobertura de controles | Hasta **+50**: SIEM +20, SOAR +15, +20 si algún control comprado aplica a esa alerta |
+| Triaje (abrir el incidente) | +80 |
+| Confirmar el alcance en Registros | +120 |
+| Cada medida de contenciÃ³n | +150 |
+| RemediaciÃ³n de causa raÃ­z | +220 |
+| Cierre correcto | +420 |
+| Bonus de SLA | Hasta +150 segÃºn el tiempo restante (solo experto) |
+| Pista de la guÃ­a | Gratis en aprendizaje Â· no disponible en experto |
+| Playbook sin efecto Ãºtil | âˆ’80 y, si causa impacto, âˆ’1 activo |
 
-**Error**
-
-| Concepto | Valor |
-| --- | --- |
-| Penalización base | **−80** puntos (**−100** si el fallo es en un endpoint sin EDR) |
-| Reducción por controles | Hasta **−40** (cifrado en alertas de datos, +10 si algún control aplica) |
-| Penalización mínima | **−20** |
-| Integridad | **−1**, o **−2** si el endpoint no tiene EDR; **0** si hay backup inmutable en un incidente de ransomware |
-| Racha | Se reinicia a 0 |
-
-El marcador nunca baja de 0. La **racha** premia el análisis sostenido: encadenar aciertos vale más que acertar rápido y fallar.
-
-## Integridad: la barra que no puede llegar a 0
-
-Empiezas con **3 puntos de integridad** (el máximo configurable es 6). Cada error resta 1 o 2 según las defensas desplegadas.
-
-- Si llega a **0**, el turno se cierra de inmediato como **CONTENCIÓN FALLIDA**: no juegas las alertas restantes.
-- Si sobrevives a las 7 alertas, el informe indica cuántas contuviste. Puedes terminar con brechas y aun así cerrar el turno, pero la nota final baja.
-
-## Defensas que puedes comprar
-
-Presupuesto inicial: **1.000**. Cada compra se aplica de inmediato a la alerta actual y a las siguientes.
-
-| Defensa | Coste | Efecto real |
-| --- | --- | --- |
-| **EDR · WS-042** | 90 | Descarta una opción errónea y evita el daño doble en ese endpoint |
-| **EDR · DB-01** | 90 | Ídem en el servidor SQL |
-| **EDR · DC-01** | 90 | Ídem en el controlador de dominio |
-| **EDR · FILE-01** | 90 | Ídem en el servidor de archivos |
-| **Automatización SOAR** | 220 | +15 puntos por acierto y −10 a la penalización |
-| **Cifrado de activos** | 160 | −20 a la penalización en incidentes de datos |
-| **IAM / MFA** | 140 | Descarta una opción errónea en alertas de identidad |
-| **Backup inmutable** | 180 | Evita perder integridad en ransomware |
-| **SIEM avanzado** | 120 | +20 puntos extra por acierto |
-| **Hardening de perímetro** | 200 | Descarta una opción errónea en alertas perimetrales |
-
-Con 1.000 de presupuesto no cabe todo: hay que elegir en función de los incidentes que esperas. Un EDR en el endpoint correcto suele ser la compra más rentable, porque convierte un fallo de −2 integridad en 0.
-
-## Las 7 alertas
-
-Cada alerta cubre una técnica distinta del ataque y tiene su propio objetivo en el mapa.
-
-| Código | Severidad | Incidente | Técnica MITRE ATT&CK | Objetivo |
-| --- | --- | --- | --- | --- |
-| `PHISH-01` | ALTA | Macro maliciosa abre canal C2 en WS-042 | T1566.001 · Spearphishing | WS-042 · Finanzas |
-| `RANSOM-02` | CRÍTICA | Cifrado masivo y propagación SMB desde FILE-01 | T1486 · Data Encrypted for Impact | FILE-01 · SMB |
-| `AUTH-03` | MEDIA | Fuerza bruta distribuida contra VPN SSL | T1110.003 · Password Spraying | VPN GW · Acceso remoto |
-| `WEB-04` | ALTA | SQLi con UNION SELECT en portal de proveedores | T1190 · Exploit Public-Facing App | WEB-DMZ · Portal |
-| `DNS-05` | CRÍTICA | Túnel DNS y exfiltración desde DC-01 | T1048.003 · Exfiltration Over DNS | DC-01 · Active Directory |
-| `DDOS-06` | ALTA | SYN flood de 12,4 Gbps contra la IP pública | T1498.001 · Direct Network Flood | FIREWALL · Borde WAN |
-| `INSIDER-07` | CRÍTICA | Kerberoasting y abuso de cuenta privilegiada | T1558.003 · Kerberoasting | DC-01 · Kerberos |
-
-La **etapa** que muestra la consola (`ETAPA 02/05`) sitúa el incidente en la cadena de ataque: **Recon → Acceso → Ejecución → Movimiento lateral → Exfiltración**.
-
-## El mapa: dos vistas y un simulador dentro de cada equipo
-
-- **Diagrama base:** el esquema SOC ilustrado, útil para ubicarse de un vistazo.
-- **Mapa táctico:** la topología lógica (INTERNET → FIREWALL → IPS → CORE SW → servidores), con la ruta del ataque animada.
-
-En ambas vistas puedes **hacer clic en cualquier equipo** (excepto INTERNET) para abrir su **simulador interno**: un desglose del equipo en cuatro etapas (por ejemplo, en el firewall: WAN → REGLAS → NAT → LAN) que muestra dónde se detuvo el ataque y qué está pasando dentro. Si el equipo tiene una defensa comprada, lo verás marcado como activo.
-
-Es material de estudio, no un requisito: puedes jugar las 7 alertas sin abrir ni un equipo.
-
-## Informe final y rangos
-
-Al terminar, el informe evalúa tu **precisión** (aciertos / intentos):
-
-| Precisión | Rango |
-| --- | --- |
-| 90 % o más | ANALISTA SOC NIVEL 3 · LISTO PARA TURNO REAL |
-| 70–89 % | ANALISTA SOC NIVEL 2 · BUEN TRIAGE |
-| 50–69 % | ANALISTA SOC NIVEL 1 · REFUERZA PLAYBOOKS |
-| Menos de 50 % | TRAINEE · REPASA CONTENCIÓN Y EVIDENCIA |
-
-Incluye también puntos, aciertos sobre 7, mejor racha, nivel alcanzado, integridad restante, inversión en defensas y el registro alerta por alerta.
-
-## Estrategia: cómo se saca un buen turno
-
-1. **Contén antes de apagar.** Aislar con EDR conserva la memoria y la evidencia; reiniciar o apagar la destruye. Es el error más repetido y el juego lo castiga.
-2. **Lee la evidencia, no el titular.** El comando correcto suele estar señalado por una línea concreta: una regla de WAF, un SPN repetido, un dominio recién creado, un `.locked` por segundo.
-3. **Desconfía de los comandos absolutos.** `block all`, `disable ips`, `lock all users`, `shutdown`, `delete logs`, `pay ransom`: casi siempre son la opción incorrecta, porque resuelven el síntoma y rompen el negocio o la evidencia.
-4. **La disponibilidad es seguridad.** En el DDoS, mitigar es filtrar (scrubbing + SYN cookies), no apagar el borde.
-5. **La amenaza interna también existe.** Tráfico «interno» no significa tráfico legítimo: el Kerberoasting llega desde la VLAN de invitados.
-6. **Invierte donde duele.** Un EDR en un endpoint protege dos puntos de integridad; el backup inmutable neutraliza el peor escenario del ransomware.
-
-## Soluciones (spoiler)
-
-<details>
-<summary>Mostrar el comando correcto de cada alerta</summary>
-
-| Alerta | Comando correcto |
-| --- | --- |
-| `PHISH-01` | `edr contain WS-042 --isolate` |
-| `RANSOM-02` | `edr isolate FILE-01 + revoke svc_backup` |
-| `AUTH-03` | `fw block 45.155.205.0/24 + enforce mfa` |
-| `WEB-04` | `waf block 942100 --virtual-patch` |
-| `DNS-05` | `sinkhole cdn-sync.xyz + isolate DC-01` |
-| `DDOS-06` | `enable scrubbing + syn-cookies` |
-| `INSIDER-07` | `revoke sessions svc_admin + rotate krbtgt` |
-
-La explicación completa de cada una aparece en el juego tras responder, aciertes o falles.
-
-</details>
+En **aprendizaje** no hay SLA, empiezas con **5 activos** y las pistas son gratis. En **experto** cada incidente tiene **4 minutos de SLA** y empiezas con **3 activos**: si el SLA vence o un playbook hiere un activo, pierdes uno; al llegar a 0, el informe final es **CONTENCIÃ“N FALLIDA**.
 
 ## Aviso
 
-**Simulación educativa.** No contiene malware real, las IP y dominios son ficticios y ningún comando se ejecuta: todo ocurre dentro del lienzo del juego. Las técnicas, los identificadores MITRE y los playbooks sí reflejan prácticas reales de un SOC Nivel 1.
+**SimulaciÃ³n educativa.** No se ejecuta ningÃºn comando real, no hay malware y las IP y dominios son ficticios. Los productos y flujos representados (Microsoft Sentinel, Defender XDR, Defender for Endpoint, Entra ID, Azure Firewall, Application Gateway WAF, Azure Backup, Intune, Key Vault, Logic Apps y Active Directory) se usan como referencia del SOC real; las tÃ©cnicas, KQL, entidades, tÃ¡cticas MITRE y playbooks reflejan prÃ¡cticas habituales de un SOC Nivel 1.
 
 ## Sobre el proyecto
 
-Hecho con **DSH Game Studio**: código en JavaScript puro sobre Canvas 2D, portada ilustrada «Ciberseguridad en Acción», mapa del SOC dibujado para el juego y publicado como un único HTML autocontenido en GitHub Pages, sin dependencias externas ni telemetría.
+Hecho con **DSH Game Studio**: Canvas 2D y JavaScript puro, un Ãºnico HTML autocontenido, sin dependencias externas ni telemetrÃ­a. La portada es una ilustraciÃ³n **pixel art original** del escudo Sentinel con radar, alertas y sala SOC.
 
 - Repositorio: https://github.com/alexcornejo1987/JUEGOS-CIBERSEGURIDAD
-- Juego: https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/
+- EdiciÃ³n local: `export/soc-defender-blue-team.html`
