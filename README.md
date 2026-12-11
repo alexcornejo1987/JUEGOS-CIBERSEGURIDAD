@@ -1,4 +1,15 @@
-# JU
+# JUEGOS CIBERSEGURIDAD
+
+Juegos educativos de ciberseguridad, en un solo archivo HTML, que se juegan en el navegador (escritorio o móvil).
+
+**▶️ Jugar ahora:** https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/
+
+| Juego | Qué enseña | Enlace |
+| --- | --- | --- |
+| **SOC DEFENDER — Blue Team** | Triaje de alertas y respuesta a incidentes en un SOC Nivel 1 | [Jugar](https://alexcornejo1987.github.io/JUEGOS-CIBERSEGURIDAD/soc-blue-team/) |
+
+---
+
 # SOC DEFENDER — Blue Team
 
 Simulador educativo de **Microsoft Sentinel + SOAR** para un analista de SOC Nivel 1. El SIEM detecta los ataques, abre los incidentes y tú investigas en **Registros (KQL)**, contienes con **playbooks de Automatización** y cierras el caso.
