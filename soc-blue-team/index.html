@@ -4,8 +4,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; media-src data: blob:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
 <title>SOC DEFENDER — Blue Team</title>
 <style>html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden;background:#000;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}canvas{display:block;width:100vw;height:100vh;height:100dvh;touch-action:none;outline:none;-webkit-tap-highlight-color:transparent}</style></head><body><canvas id="game" tabindex="0"></canvas>
-<script>window.addEventListener("keydown",function(e){if(e.key==="Escape")try{parent.postMessage({type:"dsh-wall-escape"},"*")}catch(_){}});window.GAME={"title":"SOC DEFENDER — Blue Team","rules":{"integrity":4,"slaSeconds":360,"firstAttackSeconds":12,"nextAttackSeconds":9,"hintPenalty":30,"demoTour":false},"slots":{"cover":{"tile":false,"custom":true}},"assets":{"cover":"data:image/png;base64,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"}};</script>
-<script>﻿/* SOC DEFENDER — Microsoft Sentinel + SOAR
+<script>window.addEventListener("keydown",function(e){if(e.key==="Escape")try{parent.postMessage({type:"dsh-wall-escape"},"*")}catch(_){}});window.GAME={"title":"SOC DEFENDER — Blue Team","rules":{"integrity":4,"slaSeconds":360,"firstAttackSeconds":12,"nextAttackSeconds":9,"hintPenalty":30,"demoTour":false,"startMode":"learn","tutorialDemo":false,"theme":""},"slots":{"cover":{"tile":false,"custom":true}},"assets":{"cover":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAACQCAYAAADnY7WRAAAMiUlEQVR42u2dPc4dNRSGp0CKFIkmiqCgoApFkNhCUkR0dHSUSJSwASQ61kGbOmlYQTbAAmiRKOkvmguO5nPsmWP7/NpvceTc+93M/Zl5H7/n2GNvj54+u60Wv/99u0fp+RV/j1I8//XdvX3y4nvW+PTbX9jb1pD4HJyheZ43XOyIWngSvVZ4gYEZABL5ERC/tfitYwUIwAEgXInfa8wKgS1Cvr5SbULjOGd/h+j9wQAOABGi519B/LNBAABAqIt/togMAQAAAfEvDIFt5px9H9GINKpx/O1u3/1wjy+/+dFlQPxzQAAOwGkkADz+5At3kQAA0Y/BwAMENkqvhBlyY7PpZgTAR4+f3APit4EAOwAwAQgOoAcAHsT/+U9vm1pAACkAAFCI9J6laHEAnsTuAQqeIQAABAJAKmpyRw6AEhSoDiCS6DVh4BUCIqMAvXWDVesNpe8cBQBS4tcWvQYMpCAAB4AUwCwFmFn8K0AAAHA61z9SDcBK9KNhBQNPENish7sQdAC0XhBaw4Aa4teKyBCAA0AKYDIPQLrH1w4tR+ABAgAAACACAKmCZaSwgAAAsBgALEBxBoCf/7ghsvAAgVqavhwAotQrIgPAwrZ7jY+fvxp2AhypABkAmPcfGwAaQKAAIM3pAABesdQEpFIBpADBAHAleAAgLgAsIAAAOJoPUFoPYBQAEkBoSQFWLP6NAEC7IAgAOKpDAAAAgDYEAADnKwJFGwYEAGQdQCsElgJASwHT42jArADYnzu2AICfWgAcACYCwQE4BIBWGrAhH3/nGgBeFwUtAWC/4AGADwEwMm1YOg2AA3AeSWheI5/bDwCUHYBXCAAAAMAwAI43yKAGUHcAPRCQSgOS8wUAFt3cg2s13/zihgM4dwCeICAOgN6NOWZZX4D6PTi+rwfxowZAcwBWEGABAO4VcFYsfPPyHtZFQTgAOQfABQH3NYBaT8i5xVcEd9HyGRMArIcFUQPw7wBKEEANYBIH4GVeABxAGQBe04AN4/mxvwMAEAcAHiAABwAHQF8l+P9jlwIA6AOAVC2g1wUAABMCgOtCLh27BwCoAbx1mwYAAACAOADgAN66TQO21cbmZ7q7cT+ZSAHiAUAKAj0uAA4g+Ow/ACAmALykAQDAhADQ3jkINQAfDqAnDQAA4ACmHAa03JykxwFopwEAwATzAEYAwAkOAKAPAHAAiOGbf2pCvhI4ALC2A0gQAACcrlmoDYARIHioAbx4fXsQuyDy57w7gBYIcBUCAYBFHEDr4ygOoCbw3AFogqAFANZpAAAAAIQEwJWYz1IAaRBoOACuQuCG+/vnBMDMowAU8VJqAPlx0nZmlg5AMw3A5qATLP8VAQCcNQBqz00tAqbjJfFbAMCyEIgUIOAty9EAoNXznxUBz/4fp/gjOQAAYCIH4GWfACkAnIm4JPSjAzgDAbf4PTiAFghstd4JN//EWgHYyzLhEgC4En9LCnB8fS58rsJgDwCs0oANggcApAEwWgOoCXNkFCCJ/69//gtrAFilAe9HAVZevnvmPQA4l/6mBLcD6BH/GQByy59DiQMCIR0AYj4AjK7/X+qZPACAUg84FgFbLL8VAMwcABbuhAPw6gBqhbszV5D+lhxAeq5U6KsdexQCcACIJR1AbWOQ3hpAi0DPpgLXqvytgIEDwJLf4vH1n7/dw+u24NoOoBcKCQBJ/C1ihwPAlmDmALCc2HM24efq4rUCwPFxquyn6v7o8eAAiADg3MJrRpdBeQ/vAEjDfVIOoHet/GMcAcBxPDgATNMFACoAyGsDGjUAOACMArgR9Oj75MewAEB6z1KMOoCR2IVIfS5/PgdT6TUt79EbIRzA48++uqG1aY8A2B+XhCd133oOgBIUzgBQGhnQAABFtCUA9B5LAwBmDgAi9NVGAoCGA2gR6PH1SUi1Y7RCAQ4ArUobPQWwSgNyAR9nAnIdW0v8cABwAAAAobenCIr7uFIAgANAW3UArau8WA4DcgOgV6xnANAQPxwAWlUHoOEcqACQcgH7MfPj1kRbA0BrSqDV+5s5gP3CQ/iJmpCvBO4JAGnMX8MFHPP+42uOACj9XaP3z+cEuHUAq8T76rfDz8UNAAkgtDiABIHjjUWSEMiFnq8JOHLcFhHv0Sp+1w5gnwKMntmfA2h9rO0AkmXP7y6UhgC1CCgl/gSA4+8AB4BYCgA1CGikAyUApGnBkrZ/RPyoASCmA0ApDeCGwMgogIT4vdh/OIAJARDlbsDcAUjUAq4KgGf3AnAX+2q5fwT7DwAYFvtmB4AmBHKB13YHlnjfUfGb7wwEYQIAUgCQLghyFAEtC3/WDmC/3gCAgZAYIfG+JFivA5AqCHoAQC5+DfvP4QAAAIcASOFlo49atDoAbQhoHH9U/NYFQAAAABAHgHYtQCskcn/tAiAAEDhaiz2c+wP0iHcmCFiLn6sACAAsAoHR/QF6NwmppQGRIXAm/mj2HwBYyAV4cgBRISApfosC4AMA5Pks7gHQGfaL6gC4IRAFAJ7FDwcAB+A2DaCMCkQIjqq/tf1fHgBa7kb6faIVAqNDQEr8VgVAOAAUAl2kAREgcHvz8vTzR7T/SwLA44IgkdOAFSCw9/w7AGYQ//IAwHyAMfFL1QKOEBj5XJyxf44k/hSWuT+3/QcAJnEb0RxABAgk8e+f5wgAj7l/r/0HAJAGAAJE8e/Tn48QiCh+AMBZ7801SsCRBgACH4p//xxcAPAgfgAALoBN/DNCoCb+HACtEBgVv5T9DwsAjt75wSaZzsb5e44b2QF4gEAu/jz3HwGAV/sPB4DRAECAIP5aRLf/AMBk9YZZIHA2Y5AbAiXxl6r8rWsgRBA/AIDRAHe1AE0IUMVvVfWXtv9FAGiNXZfy3Kiz9Kg5u8Y9CDNC4GpRkd7ZfRKijyR+OADUApaEwEriBwAAgOkgkG9D3nNHn/RipF7EDwAAAub3CniBwAzi57T/DwBwlX/PdhcdVgqiwWAktCFw9l2iiJ/bAVxda3AAcABNF5dnCJRAICn8/b2OS5p5Ez/lWtn2HwgROzh7fAmXUOshpSEgKf798ycAeBR/+v5XAQBMJvhRIOQX29VjKhS0IaBt9yOKPwQAvO2I47F3z1876gxqoj8+f7xorwAxEwQiiH86AHjaGBMOBDFThAHAo6fPTEMCAFfkPiP6GelHncBVT1Tqvc6eLzmB0vt6dARXzkWy5+9xAFMDwGp5KC4AXJ2slr+fvQdHkbAVAq1/L4mp9Bm8it6j+KcHQDQHQDk5VFFfnVzqMaQhcOUKztxBLq6aS4jc43sSfxUAngptUQBAPSHUk9ZyYqmv4Z4mTBkGbAXGmUOovU6jp/cufnYAeCm0eQVAy4/fKmbqyWw98VIQoM4HoL42TwfORHlVS+Boudcf8CL+SwB46GW9AaBV8K29c4uYW9MRDxCgugJKbYAKBYh/AADWhbYSALhmvl0FBU7aKVHvSeecJDRSG+hxBWdpAEXEte+iIXpp8YsDAA6gngJopEr5e/aOPnBNHaZezD0CGYVBi/3nvvEpovgBAOefDZOPECYTgfILW5KO+80UMwDA89wDiZuIqA5gpHcd7aFHe3mO/++15w/tADRy/lkcgBQAWiEwarM5j8EFlKt5DlLiXx4ASAH4Rgo0IMCxwhCXiLl696uboSTFnza06bkm8v+nmgIc7b6GyI67/2gAQCMl4gaABQQ4l/XmPtaIOzhzCd56fvcOIH1hrwAY/WzSDiC/WK56DE0IcLkBblfQ6w6ke3wp8bsFwPHLegPA8WREAoBXJyCx0w/3cUvHHPm+XsR/B0CpZ4g4ClASOxUAlNdJpAA9KdGo+D05AYm0QCpFsMz5zYcBIxTaPADAiwMYvWi41xi0hACXK6A6GW7bL54C7Bfa/o9ju190VpX20uehiiwXcHpMAQDldel30fqdar8HWrRc7Vb7Yy66NDlltL0KqsioYu99XS+cRn+fPC3If4+rNs1n4LpI0vGsW67rL7W143v5vr3np/X8unQA+ZfKRcYt9lkcALf4vUGACw7ev0/++6frUgIKZAegFVSRvXh9Kz6uPd/6Ou70hOv3sGq9i2aWVuv8FR1A+mPUGoA1nEbtvvcaAEQaGwKl87jV3ty7A/AGJ6mW6gAsLh60cqLXgsKGamj8Vkv8gIBNjy8Jgw0iQgsIxLH73DDYjjYTbcwWMFg7xx857gYRQfxo123hAAABOIBJqvs96QIcAMQPCEwofvI8AG/bbyMQCL0AABAIAACBQAAACAQCAEAgEAAAAoGYPP4Fm3iwv9rdHikAAAAASUVORK5CYII="}};</script>
+<script>/* SOC DEFENDER — Microsoft Sentinel + SOAR
  * Simulador de turno SOC: el SIEM (Microsoft Sentinel) genera los incidentes,
  * el analista investiga en Logs (KQL) y contiene con playbooks SOAR.
  * Vanilla JS, canvas 2D, 1280x720.
@@ -46,36 +46,58 @@
   var TOP = 46, RAIL_W = 228, HUD_H = 30, GUIDE_W = 292, GUIDE_MINI = 44;
   var FONT = '"Segoe UI","Trebuchet MS",Tahoma,Arial,sans-serif';
   var MONO = '"Cascadia Mono","Consolas","Courier New",monospace';
-  var C = {
-    bg: '#080c12',
-    bg2: '#0c121a',
-    rail: '#0a1017',
-    panel: '#111a24',
-    panel2: '#16222f',
-    panel3: '#1b2a3a',
-    border: '#22344a',
-    borderSoft: '#17242f',
-    text: '#e9f0f8',
-    text2: '#a7b8cc',
-    text3: '#6f8499',
-    accent: '#3d9bfd',
-    accent2: '#7cc4ff',
-    accentDeep: '#1a4f7a',
-    high: '#f2545b',
-    highBg: 'rgba(242,84,91,0.14)',
-    med: '#f5a623',
-    medBg: 'rgba(245,166,35,0.14)',
-    low: '#e8d44d',
-    lowBg: 'rgba(232,212,77,0.12)',
-    info: '#3d9bfd',
-    infoBg: 'rgba(61,155,253,0.14)',
-    ok: '#3ddc97',
-    okBg: 'rgba(61,220,151,0.12)',
-    purple: '#b48cff',
-    cyan: '#54d6e0',
-    white: '#ffffff',
-    black: '#000000'
+  var THEMES = {
+    dark: {
+      bg: '#080c12', bg2: '#0c121a', rail: '#0a1017', panel: '#111a24', panel2: '#16222f', panel3: '#1b2a3a',
+      border: '#22344a', borderSoft: '#17242f',
+      text: '#e9f0f8', text2: '#a7b8cc', text3: '#6f8499',
+      accent: '#3d9bfd', accent2: '#7cc4ff', accentDeep: '#1a4f7a', onAccent: '#061320',
+      high: '#f2545b', highBg: 'rgba(242,84,91,0.14)',
+      med: '#f5a623', medBg: 'rgba(245,166,35,0.14)',
+      low: '#e8d44d', lowBg: 'rgba(232,212,77,0.12)',
+      info: '#3d9bfd', infoBg: 'rgba(61,155,253,0.14)',
+      ok: '#3ddc97', okBg: 'rgba(61,220,151,0.12)',
+      purple: '#b48cff', cyan: '#54d6e0', white: '#ffffff', black: '#000000',
+      topbar: '#0a0f16', hud: '#070b10', editor: '#0a1017', overlay: 'rgba(3,7,12,0.72)',
+      shadow: 'rgba(0,0,0,0.5)'
+    },
+    light: {
+      bg: '#f3f2f1', bg2: '#faf9f8', rail: '#ffffff', panel: '#ffffff', panel2: '#faf9f8', panel3: '#edebe9',
+      border: '#d2d0ce', borderSoft: '#e8e6e4',
+      text: '#201f1e', text2: '#484644', text3: '#797775',
+      accent: '#0078d4', accent2: '#0f6cbd', accentDeep: '#c7e0f4', onAccent: '#ffffff',
+      high: '#c42b1c', highBg: 'rgba(196,43,28,0.10)',
+      med: '#9d5d00', medBg: 'rgba(157,93,0,0.10)',
+      low: '#7a6a00', lowBg: 'rgba(122,106,0,0.10)',
+      info: '#0078d4', infoBg: 'rgba(0,120,212,0.10)',
+      ok: '#107c10', okBg: 'rgba(16,124,16,0.10)',
+      purple: '#8764b8', cyan: '#038387', white: '#ffffff', black: '#000000',
+      topbar: '#ffffff', hud: '#f3f2f1', editor: '#ffffff', overlay: 'rgba(0,0,0,0.38)',
+      shadow: 'rgba(0,0,0,0.18)'
+    }
   };
+  var THEME = 'dark';
+  var C = {};
+  function applyTheme(name, silent) {
+    var p = THEMES[name] || THEMES.dark;
+    for (var k in p) if (p.hasOwnProperty(k)) C[k] = p[k];
+    THEME = name === 'light' ? 'light' : 'dark';
+    if (!silent) { try { localStorage.setItem('socdefender.theme', THEME); } catch (e) {} }
+    try { if (document.body) document.body.style.background = C.bg; } catch (e2) {}
+  }
+  function whiteA(a) {
+    return THEME === 'light' ? 'rgba(0,0,0,' + Math.min(0.9, a * 1.6).toFixed(3) + ')' : 'rgba(255,255,255,' + a + ')';
+  }
+  function toggleTheme() {
+    applyTheme(THEME === 'light' ? 'dark' : 'light');
+    sfx('click');
+  }
+  (function initTheme() {
+    var saved = 'dark';
+    try { saved = localStorage.getItem('socdefender.theme') || 'dark'; } catch (e) {}
+    if (RULES.theme === 'light' || RULES.theme === 'dark') applyTheme(RULES.theme);
+    else applyTheme(saved);
+  })();
 
   var canvas = document.getElementById('game');
   if (!canvas) {
@@ -95,6 +117,12 @@
   var phase = 'title';       // title | briefing | playing | won | lost
   var view = 'overview';     // overview | incidents | incident | logs | automation | analytics | hunting | connectors | ti | settings
   var prevView = 'overview';
+  var gameMode = 'learn';    // learn | expert
+  var tutorial = null;       // { active, step, t }
+  var tutorialPending = false;
+  var tutorialSeen = false;
+  var guideHidden = false;
+  var pendingMode = 'learn';
 
   var score = 0, integrity = CFG.integrity;
   var incidents = [], incById = {}, spawnIndex = 0, spawnAt = 0;
@@ -245,7 +273,7 @@
     o = o || {};
     if (o.shadow) {
       ctx.save();
-      ctx.shadowColor = 'rgba(0,0,0,0.5)';
+      ctx.shadowColor = C.shadow;
       ctx.shadowBlur = o.shadow === true ? 22 : o.shadow;
       ctx.shadowOffsetY = 8;
       rrect(x, y, w, h, o.r);
@@ -341,6 +369,21 @@
         ctx.lineTo(Math.cos(a) * h * 0.9, Math.sin(a) * h * 0.9);
         ctx.stroke();
       }
+    } else if (name === 'sun') {
+      ctx.beginPath(); ctx.arc(0, 0, h * 0.34, 0, Math.PI * 2); ctx.fill();
+      for (var si = 0; si < 8; si++) {
+        var sa = si * Math.PI / 4;
+        ctx.beginPath();
+        ctx.moveTo(Math.cos(sa) * h * 0.58, Math.sin(sa) * h * 0.58);
+        ctx.lineTo(Math.cos(sa) * h * 0.92, Math.sin(sa) * h * 0.92);
+        ctx.stroke();
+      }
+    } else if (name === 'moon') {
+      ctx.beginPath();
+      ctx.arc(-h * 0.08, 0, h * 0.72, Math.PI * 0.42, Math.PI * 1.58);
+      ctx.arc(h * 0.28, 0, h * 0.56, Math.PI * 1.52, Math.PI * 0.48, true);
+      ctx.closePath();
+      ctx.fill();
     } else if (name === 'bell') {
       ctx.beginPath();
       ctx.moveTo(-s * 0.3, s * 0.18);
@@ -373,6 +416,9 @@
     } else if (name === 'clock') {
       ctx.beginPath(); ctx.arc(0, 0, h * 0.85, 0, Math.PI * 2); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(0, -h * 0.45); ctx.lineTo(0, 0); ctx.lineTo(h * 0.36, h * 0.2); ctx.stroke();
+    } else if (name === 'refresh') {
+      ctx.beginPath(); ctx.arc(0, 0, h * 0.72, -Math.PI * 0.35, Math.PI * 1.25); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(h * 0.5, -h * 0.62); ctx.lineTo(h * 0.76, -h * 0.5); ctx.lineTo(h * 0.6, -h * 0.3); ctx.stroke();
     } else if (name === 'filter') {
       ctx.beginPath(); ctx.moveTo(-h, -h * 0.6); ctx.lineTo(h, -h * 0.6); ctx.lineTo(h * 0.2, 0); ctx.lineTo(h * 0.2, h * 0.7); ctx.lineTo(-h * 0.2, h * 0.5); ctx.lineTo(-h * 0.2, 0); ctx.closePath(); ctx.stroke();
     } else if (name === 'host') {
@@ -446,7 +492,6 @@
   }
   function stamp(sec) { return timeHM(sec).slice(0, 5); }
   function sleepTxt() { return '—'; }
-
   /* ============================================================
      CATÁLOGO DE PLAYBOOKS (SOAR sobre Azure Logic Apps)
      ============================================================ */
@@ -732,7 +777,7 @@
      ============================================================ */
   var INCIDENT_DEFS = [
     {
-      code: 'INC-2026-0412', key: 'phish', sev: 'High',
+      code: '653712', key: 'phish', sev: 'High',
       title: 'Macro de Office abre canal C2 en WS-042',
       desc: 'Un documento de factura adjunto ejecutó PowerShell ofuscado y el equipo mantiene balizas periódicas contra un dominio registrado hace 3 días.',
       rule: 'Macro de Office lanza PowerShell ofuscado', ruleId: 'AR-Sentinel-001',
@@ -802,7 +847,7 @@
     },
 
     {
-      code: 'INC-2026-0415', key: 'ransom', sev: 'High',
+      code: '653715', key: 'ransom', sev: 'High',
       title: 'Cifrado masivo y propagación SMB desde FILE-01',
       desc: 'Un ejecutable sin firma cifra archivos a razón de 1.248 por minuto y se propaga por SMB usando la cuenta de servicio svc_backup.',
       rule: 'Cifrado masivo en servidor de archivos', ruleId: 'AR-Sentinel-002',
@@ -874,7 +919,7 @@
     },
 
     {
-      code: 'INC-2026-0419', key: 'spray', sev: 'Medium',
+      code: '653719', key: 'spray', sev: 'Medium',
       title: 'Password spray contra VPN SSL con acceso exitoso',
       desc: '4.812 intentos fallidos desde 45.155.205.0/24 en 5 minutos. Una cuenta consiguió autenticarse después del spray.',
       rule: 'Password spray contra VPN y acceso anómalo', ruleId: 'AR-Sentinel-003',
@@ -932,7 +977,7 @@
     },
 
     {
-      code: 'INC-2026-0423', key: 'web', sev: 'High',
+      code: '653723', key: 'web', sev: 'High',
       title: 'SQLi con UNION SELECT en el portal de proveedores',
       desc: 'Un payload UNION SELECT evadió la regla 942100, que sigue en modo detección. La respuesta de 12,4 KB sugiere extracción de datos.',
       rule: 'SQL injection con UNION SELECT en aplicación expuesta', ruleId: 'AR-Sentinel-004',
@@ -988,7 +1033,7 @@
     },
 
     {
-      code: 'INC-2026-0427', key: 'dns', sev: 'High',
+      code: '653727', key: 'dns', sev: 'High',
       title: 'Túnel DNS y exfiltración desde DC-01',
       desc: 'Consultas TXT con subdominios codificados hacia cdn-sync.xyz: 18 MB en 10 minutos. rundll32.exe sin firma opera en el controlador de dominio.',
       rule: 'Túnel DNS con volumen anómalo', ruleId: 'AR-Sentinel-005',
@@ -1052,7 +1097,7 @@
     },
 
     {
-      code: 'INC-2026-0431', key: 'kerb', sev: 'High',
+      code: '653731', key: 'kerb', sev: 'High',
       title: 'Kerberoasting y abuso de la cuenta svc_admin',
       desc: '1.200 peticiones de ticket de servicio con RC4 desde la VLAN de invitados, seguidas de acceso privilegiado con svc_admin.',
       rule: 'Kerberoasting: solicitudes SPN masivas', ruleId: 'AR-Sentinel-006',
@@ -1196,7 +1241,6 @@
 
   var SIM_INCIDENT_TABLE = []; // se llena en runtime para la tabla SecurityIncident
 
-
   /* ============================================================
      ESTADO DEL JUEGO / CICLO DE VIDA
      ============================================================ */
@@ -1240,12 +1284,35 @@
     autoScriptIndex = 0;
   }
 
-  function startTurn() {
+  function applyMode(mode) {
+    gameMode = mode === 'expert' ? 'expert' : 'learn';
+    if (gameMode === 'expert') {
+      CFG.sla = 240;
+      CFG.firstAttack = 5;
+      CFG.nextAttack = 5;
+      CFG.integrity = 3;
+      CFG.points.hint = 30;
+      guideHidden = true;
+      guideCollapsed = true;
+    } else {
+      CFG.sla = 600;
+      CFG.firstAttack = 8;
+      CFG.nextAttack = 18;
+      CFG.integrity = 5;
+      CFG.points.hint = 0;
+      guideHidden = false;
+      guideCollapsed = false;
+    }
+  }
+
+  function startTurn(mode) {
+    applyMode(mode || gameMode);
     resetTurn();
     phase = 'playing'; view = 'overview'; prevView = 'overview';
     bootAt = clock;
     autoProgress = {};
-    // primera regla analítica en dispararse
+    tutorial = null;
+    tutorialPending = false;
     sfx('ok');
   }
 
@@ -1319,7 +1386,7 @@
     inc.comments = [];
     inc.tasks = [
       { text: 'Revisar alertas y entidades del incidente', done: false },
-      { text: 'Confirmar alcance en Logs', done: false },
+      { text: 'Confirmar alcance en Registros', done: false },
       { text: 'Contener con playbooks SOAR', done: false },
       { text: 'Cerrar con clasificación', done: false }
     ];
@@ -1329,7 +1396,7 @@
     logActivity(inc, 'Automatización AR-02 añadió tareas de contención.', 'auto');
     incidents.unshift(inc);
     incById[inc.id] = inc;
-    notify(def.sev === 'Medium' ? 'Medium' : 'High', 'Nuevo incidente · ' + def.sev + ' · ' + inc.id, def.title, inc.id);
+    notify(def.sev === 'Medium' ? 'Medium' : 'High', 'Nuevo incidente · ' + sevLabel(def.sev) + ' · ' + inc.id, def.title, inc.id);
     // meta-game: pulso del SIEM
     alarmPulse = 1;
     // guía automática si no hay otra abierta
@@ -1537,17 +1604,23 @@
     sfx('ok');
   }
 
-  function closeClassification(inc, classification, reason) {
+  function closeClassLabel(v) {
+    for (var i = 0; i < CLOSE_CLASSES.length; i++) if (CLOSE_CLASSES[i].value === v) return CLOSE_CLASSES[i].label;
+    if (v === 'True positive') return 'Positivo verdadero – actividad sospechosa';
+    return v || 'Sin clasificar';
+  }
+
+  function closeClassification(inc, classification, comment) {
     if (!inc) return { ok: false, msg: 'Sin incidente.' };
-    if (classification !== 'True positive') {
+    if (classification !== 'true' && classification !== 'True positive') {
       inc.closed = true; inc.status = 'Closed'; inc.closedOk = false;
       inc.reopened++;
       inc.reopenAt = turnTime + 7;
       inc.slaMissed = true;
       integrity = Math.max(0, integrity - 1);
       addScore(-120, '', 740, 260);
-      logActivity(inc, 'Cierre clasificado como «' + classification + '»: la actividad continúa.', 'bad');
-      notify('High', 'Cierre incorrecto · ' + inc.id, 'El ataque seguía activo: el incidente se reabrirá con un nuevo alerta.', inc.id);
+      logActivity(inc, 'Cierre clasificado como «' + closeClassLabel(classification) + '»: la actividad continúa.', 'bad');
+      notify('High', 'Cierre incorrecto · ' + inc.id, 'El ataque seguía activo: el incidente se reabrirá con una nueva alerta.', inc.id);
       sfx('bad');
       if (integrity <= 0) { phase = 'lost'; endTime = 0; }
       return { ok: false, msg: 'Un ataque real no es un falso positivo. El incidente se reabrirá.' };
@@ -1572,7 +1645,7 @@
       var bonus = Math.round(CFG.points.sla * (left / CFG.sla));
       addScore(bonus, '', 720, 270);
     }
-    logActivity(inc, 'Incidente cerrado como True positive · ' + (reason || 'Suspicious activity') + '.', 'ok');
+    logActivity(inc, 'Incidente cerrado como «Positivo verdadero – actividad sospechosa»' + (comment ? ' · ' + comment : '') + '.', 'ok');
     notify('ok', 'Incidente contenido · ' + inc.id, inc.title, inc.id);
     sfx('ok');
     // siguiente oleada
@@ -1597,6 +1670,7 @@
 
   function updateTurn(dt) {
     if (modal && modal.kind === 'briefing') return;
+    if (tutorial && tutorial.active) return;
     turnTime += dt;
     if (alarmPulse > 0) alarmPulse = Math.max(0, alarmPulse - dt * 0.7);
     // spawn
@@ -1607,7 +1681,7 @@
     for (var i = 0; i < incidents.length; i++) {
       var inc = incidents[i];
       if (inc.reopenAt > 0 && turnTime >= inc.reopenAt) reopenIncident(inc);
-      if (!inc.closed && !inc.slaMissed && turnTime >= inc.slaEnd) {
+      if (gameMode !== 'learn' && !inc.closed && !inc.slaMissed && turnTime >= inc.slaEnd) {
         inc.slaMissed = true;
         integrity = Math.max(0, integrity - 1);
         addScore(-100, '', 700, 300);
@@ -1616,7 +1690,7 @@
         sfx('bad');
         if (integrity <= 0) { phase = 'lost'; endTime = 0; }
       }
-      if (!inc.closed && !inc.slaWarned && turnTime >= inc.slaEnd - 45) {
+      if (gameMode !== 'learn' && !inc.closed && !inc.slaWarned && turnTime >= inc.slaEnd - 45) {
         inc.slaWarned = true;
         notify('Medium', 'SLA por vencer · ' + inc.id, 'Quedan 45 segundos para resolver el incidente.', inc.id);
       }
@@ -2016,12 +2090,11 @@
     else sfx('bad');
     return res;
   }
-
   /* ============================================================
      COMPONENTES DE INTERFAZ
      ============================================================ */
   function contentX() { return RAIL_W; }
-  function contentW() { return W - RAIL_W - (guideCollapsed ? GUIDE_MINI : GUIDE_W); }
+  function contentW() { return W - RAIL_W - (guideHidden ? 0 : (guideCollapsed ? GUIDE_MINI : GUIDE_W)); }
   function contentH() { return H - TOP - HUD_H; }
 
   function button(x, y, w, h, label, o) {
@@ -2033,7 +2106,7 @@
     if (kind === 'primary') {
       fill = dis ? C.panel3 : (hov ? C.accent2 : C.accent);
       border = dis ? C.border : C.accent2;
-      tc = dis ? C.text3 : '#061320';
+      tc = dis ? C.text3 : C.onAccent;
       iconColor = tc;
     } else if (kind === 'danger') {
       fill = hov ? 'rgba(242,84,91,0.24)' : 'rgba(242,84,91,0.12)';
@@ -2046,7 +2119,7 @@
       tc = C.ok;
       iconColor = C.ok;
     } else if (kind === 'ghost') {
-      fill = hov ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0)';
+      fill = hov ? whiteA(0.06) : 'rgba(0,0,0,0)';
       border = 'rgba(0,0,0,0)';
       tc = o.color || C.text2;
       iconColor = tc;
@@ -2083,7 +2156,7 @@
     var w = tw + pad * 2 + (o.dot ? 10 : 0);
     var h = o.h || 18;
     if (o.stroke) panel(x, y, w, h, { fill: o.bg || 'rgba(0,0,0,0)', stroke: color, r: 4, lw: 1 });
-    else { rrect(x, y, w, h, 4); ctx.fillStyle = o.bg || 'rgba(255,255,255,0.06)'; ctx.fill(); }
+    else { rrect(x, y, w, h, 4); ctx.fillStyle = o.bg || whiteA(0.06); ctx.fill(); }
     if (o.dot) { ctx.beginPath(); ctx.arc(x + pad + 3, y + h / 2, 2.4, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill(); }
     txt(label, x + pad + (o.dot ? 9 : 0), y + h / 2 + 0.5, { size: size, weight: o.weight || 600, color: color });
     return w;
@@ -2148,8 +2221,8 @@
   function iconButton(x, y, s, name, action, color, o) {
     o = o || {};
     var hov = hovered(x, y, s, s);
-    if (hov) { rrect(x, y, s, s, 4); ctx.fillStyle = 'rgba(255,255,255,0.06)'; ctx.fill(); }
-    icon(name, x + (s - 16) / 2, y + (s - 16) / 2, 16, hov ? C.white : (color || C.text2));
+    if (hov) { rrect(x, y, s, s, 4); ctx.fillStyle = whiteA(0.06); ctx.fill(); }
+    icon(name, x + (s - 16) / 2, y + (s - 16) / 2, 16, hov ? C.text : (color || C.text2));
     hit(x, y, s, s, action);
   }
 
@@ -2196,8 +2269,8 @@
         var hov = hovered(x, ry, w - sbw, rowH);
         var sel = o.selected != null && String(o.selected) === String(id);
         if (sel) { ctx.fillStyle = 'rgba(61,155,253,0.10)'; ctx.fillRect(x, ry, w, rowH); ctx.fillStyle = C.accent; ctx.fillRect(x, ry, 3, rowH); }
-        else if (hov) { ctx.fillStyle = 'rgba(255,255,255,0.035)'; ctx.fillRect(x, ry, w, rowH); }
-        else if (r % 2 === 1) { ctx.fillStyle = 'rgba(255,255,255,0.015)'; ctx.fillRect(x, ry, w, rowH); }
+        else if (hov) { ctx.fillStyle = whiteA(0.035); ctx.fillRect(x, ry, w, rowH); }
+        else if (r % 2 === 1) { ctx.fillStyle = whiteA(0.015); ctx.fillRect(x, ry, w, rowH); }
         var rx = x + 10;
         for (var c2 = 0; c2 < o.cols.length; c2++) {
           var co = o.cols[c2];
@@ -2209,7 +2282,7 @@
           }
           rx += cw2;
         }
-        ctx.fillStyle = 'rgba(255,255,255,0.035)';
+        ctx.fillStyle = whiteA(0.035);
         ctx.fillRect(x + 8, ry + rowH - 1, w - 16, 1);
         if (o.onRow) {
           (function (row2, yy) {
@@ -2221,7 +2294,7 @@
     ctx.restore();
     if (maxSc > 0) {
       var trackX = x + w - 6, trackY = y + headH + 4, trackH = h - headH - 8;
-      rrect(trackX, trackY, 3, trackH, 2); ctx.fillStyle = 'rgba(255,255,255,0.06)'; ctx.fill();
+      rrect(trackX, trackY, 3, trackH, 2); ctx.fillStyle = whiteA(0.06); ctx.fill();
       var thumbH = Math.max(24, trackH * (bodyH / (total * rowH)));
       var thumbY = trackY + (trackH - thumbH) * (sc / maxSc);
       rrect(trackX, thumbY, 3, thumbH, 2); ctx.fillStyle = 'rgba(167,184,204,0.45)'; ctx.fill();
@@ -2242,7 +2315,7 @@
     var totalH = pad * 2 + (m.title ? 24 : 0) + m.items.length * itemH;
     if (m.y + totalH > H - HUD_H - 6) m.y = Math.max(TOP + 6, H - HUD_H - 6 - totalH);
     if (m.x + m.w > W - 8) m.x = W - 8 - m.w;
-    panel(m.x, m.y, m.w, totalH, { fill: '#0f1823', stroke: C.border, r: 6, shadow: 18 });
+    panel(m.x, m.y, m.w, totalH, { fill: C.panel, stroke: C.border, r: 6, shadow: 18 });
     var yy = m.y + pad;
     if (m.title) {
       txt(m.title, m.x + 12, yy + 11, { size: 10.5, weight: 600, color: C.text3 });
@@ -2269,29 +2342,32 @@
 
   /* ---------------- avisos flotantes ---------------- */
   function drawToasts() {
-    var ty = TOP + 10;
-    for (var i = toasts.length - 1; i >= 0; i--) {
+    if (!toasts.length) return;
+    var gw = guideHidden ? 0 : (guideCollapsed ? GUIDE_MINI : GUIDE_W);
+    var right = W - gw - 14;
+    var baseY = H - HUD_H - 10;
+    var tw = 312, th = 58;
+    for (var i = 0; i < toasts.length; i++) {
       var t = toasts[i];
-      var p = Math.min(1, t.t * 4.5);
-      var x = W - 340 + (1 - p) * 30;
-      var h = 62, y = ty;
-      ty += h + 8;
+      var p = Math.min(1, t.t * 5);
+      var x = right - tw;
+      var y = baseY - (i + 1) * (th + 8) + (1 - p) * 10;
       ctx.save();
-      ctx.globalAlpha = Math.min(1, (t.life - t.t) * 2);
-      panel(x, y, 328, h, { fill: '#101a25', stroke: C.border, r: 7, shadow: 16 });
+      ctx.globalAlpha = Math.min(1, (t.life - t.t) * 2) * p;
+      panel(x, y, tw, th, { fill: C.panel, stroke: C.border, r: 7, shadow: 16 });
       var col = sevColor(t.sev === 'ok' ? 'Low' : t.sev);
       if (t.sev === 'ok') col = C.ok;
       if (t.sev === 'Medium') col = C.med;
       if (t.sev === 'High' || t.sev === 'Critical') col = C.high;
       ctx.fillStyle = col;
-      rrect(x, y + 6, 3, h - 12, 2); ctx.fill();
-      icon(t.sev === 'ok' ? 'check' : 'alert', x + 14, y + 12, 18, col);
-      txt(t.title, x + 44, y + 20, { size: 11.5, weight: 700, color: C.text, max: 260 });
-      var lines = wrapLines(t.body, 250, 10.5, 400);
-      txt(lines[0] || '', x + 44, y + 37, { size: 10.5, color: C.text2, max: 262 });
-      if (lines[1]) txt(lines[1], x + 44, y + 51, { size: 10.5, color: C.text2, max: 262 });
+      rrect(x, y + 6, 3, th - 12, 2); ctx.fill();
+      icon(t.sev === 'ok' ? 'check' : 'alert', x + 14, y + 10, 18, col);
+      txt(t.title, x + 44, y + 17, { size: 11, weight: 700, color: C.text, max: tw - 54 });
+      var lines = wrapLines(t.body, tw - 56, 10, 400);
+      txt(lines[0] || '', x + 44, y + 33, { size: 10, color: C.text2, max: tw - 54 });
+      if (lines[1]) txt(lines[1], x + 44, y + 45, { size: 10, color: C.text2, max: tw - 54 });
       (function (tt) {
-        hit(x, y, 328, h, function () {
+        hit(x, y, tw, th, function () {
           if (tt.incId && incById[tt.incId]) openIncident(tt.incId);
           var idx = toasts.indexOf(tt);
           if (idx >= 0) toasts.splice(idx, 1);
@@ -2314,29 +2390,30 @@
   }
 
   function pageHeader(x, y, title, sub, rightFn) {
-    txt(title, x, y + 8, { size: 21, weight: 650, color: C.text });
-    if (sub) txt(sub, x, y + 30, { size: 11.5, color: C.text3, max: contentW() - 260 });
+    txt('Inicio', x, y + 2, { size: 9.5, color: C.text3 });
+    txt('›', x + 36, y + 2, { size: 9.5, color: C.text3 });
+    txt('Microsoft Sentinel', x + 46, y + 2, { size: 9.5, weight: 600, color: C.accent2 });
+    txt(title, x, y + 26, { size: 21, weight: 650, color: C.text });
+    if (sub) txt(sub, x, y + 46, { size: 10.5, color: C.text3, max: contentW() - 260 });
     if (rightFn) rightFn();
-    return y + 48;
+    return y + 58;
   }
-
   /* ============================================================
      SHELL: TOP BAR, RAIL, HUD, GUÍA
      ============================================================ */
   var NAV = [
-    { section: 'MONITOREO' },
-    { id: 'overview', label: 'Overview', icon: 'overview' },
-    { id: 'incidents', label: 'Incidents', icon: 'shield', badge: true },
-    { id: 'hunting', label: 'Hunting', icon: 'search' },
-    { section: 'DETECCIÓN Y RESPUESTA' },
-    { id: 'analytics', label: 'Analytics', icon: 'analytics' },
-    { id: 'automation', label: 'Automation', icon: 'automation' },
-    { id: 'connectors', label: 'Data connectors', icon: 'connectors' },
-    { id: 'logs', label: 'Logs', icon: 'logs' },
-    { section: 'INTELIGENCIA' },
-    { id: 'ti', label: 'Threat intelligence', icon: 'ti' },
+    { section: 'GENERAL' },
+    { id: 'overview', label: 'Información general', icon: 'overview' },
+    { id: 'logs', label: 'Registros', icon: 'logs' },
+    { section: 'GESTIÓN DE AMENAZAS' },
+    { id: 'incidents', label: 'Incidentes', icon: 'shield', badge: true },
+    { id: 'hunting', label: 'Búsqueda', icon: 'search' },
+    { id: 'ti', label: 'Inteligencia sobre amenazas', icon: 'ti' },
     { section: 'CONFIGURACIÓN' },
-    { id: 'settings', label: 'Settings', icon: 'settings' }
+    { id: 'connectors', label: 'Conectores de datos', icon: 'connectors' },
+    { id: 'analytics', label: 'Análisis', icon: 'analytics' },
+    { id: 'automation', label: 'Automatización', icon: 'automation' },
+    { id: 'settings', label: 'Configuración', icon: 'settings' }
   ];
 
   function switchView(v) {
@@ -2355,7 +2432,7 @@
   }
 
   function drawTopbar() {
-    ctx.fillStyle = '#0a0f16';
+    ctx.fillStyle = C.topbar;
     ctx.fillRect(0, 0, W, TOP);
     ctx.fillStyle = C.borderSoft;
     ctx.fillRect(0, TOP - 1, W, 1);
@@ -2373,7 +2450,7 @@
     // search
     var sx = 470, sw = 330;
     var shov = hovered(sx, 9, sw, 28);
-    panel(sx, 9, sw, 28, { fill: searchFocused ? '#0f1a26' : '#0d151e', stroke: searchFocused ? C.accent : (shov ? C.border : C.borderSoft), r: 5 });
+    panel(sx, 9, sw, 28, { fill: searchFocused ? C.panel : C.panel2, stroke: searchFocused ? C.accent : (shov ? C.border : C.borderSoft), r: 5 });
     icon('search', sx + 8, 15, 16, C.text3);
     if (searchFocused) {
       txt(searchText, sx + 30, 23, { size: 11.5, color: C.text, max: sw - 44 });
@@ -2383,11 +2460,12 @@
     } else if (searchText) {
       txt(searchText, sx + 30, 23, { size: 11.5, color: C.text2, max: sw - 44 });
     } else {
-      txt('Buscar en Sentinel   Ctrl+/', sx + 30, 23, { size: 11.5, color: C.text3 });
+      txt('Buscar   Ctrl+/', sx + 30, 23, { size: 11.5, color: C.text3 });
     }
     hit(sx, 9, sw, 28, function () { searchFocused = true; editorFocused = false; ensureAudio(); });
     // right icons
     var by = 11;
+    iconButton(W - 194, by, 24, THEME === 'light' ? 'moon' : 'sun', function () { toggleTheme(); }, C.text2);
     iconButton(W - 158, by, 24, 'bell', function () {
       var items = notifications.slice(0, 6).map(function (n) {
         return { label: n.title, sub: n.incId || '', value: n.incId, color: n.sev === 'High' ? C.high : (n.sev === 'ok' ? C.ok : C.med) };
@@ -2402,7 +2480,6 @@
     iconButton(W - 122, by, 24, 'help', function () { helpOpen = true; modal = { kind: 'help' }; }, C.text2);
     ctx.beginPath(); ctx.arc(W - 76, 23, 13, 0, Math.PI * 2); ctx.fillStyle = C.accentDeep; ctx.fill();
     txt('AC', W - 76, 23.5, { size: 10, weight: 700, color: C.accent2, align: 'center' });
-    txt('analista.turno', W - 98, 23.5, { size: 10.5, color: C.text2, align: 'right' });
     // alarm pulse
     if (alarmPulse > 0.02) {
       ctx.save();
@@ -2420,12 +2497,12 @@
     ctx.fillRect(RAIL_W - 1, TOP, 1, H - TOP - HUD_H);
     // workspace
     var wx = 14, wy = TOP + 12;
-    panel(wx, wy, RAIL_W - 28, 54, { fill: '#0f1a24', stroke: C.borderSoft, r: 7 });
+    panel(wx, wy, RAIL_W - 28, 54, { fill: C.panel2, stroke: C.borderSoft, r: 7 });
     icon('shield', wx + 10, wy + 9, 22, C.accent);
     txt('NEXO-SOC', wx + 40, wy + 16, { size: 12.5, weight: 700, color: C.text });
     txt('nexo-soc-law', wx + 40, wy + 31, { size: 10, color: C.text3 });
     ctx.beginPath(); ctx.arc(wx + 14, wy + 43, 3, 0, Math.PI * 2); ctx.fillStyle = C.ok; ctx.fill();
-    txt('Conectado · Defender', wx + 22, wy + 43, { size: 9, color: C.text3 });
+    txt('Conectado · Defender XDR', wx + 22, wy + 43, { size: 9, color: C.text3 });
     // nav
     var y = TOP + 78;
     for (var i = 0; i < NAV.length; i++) {
@@ -2441,7 +2518,7 @@
         rrect(8, y, RAIL_W - 16, 32, 5); ctx.fillStyle = 'rgba(61,155,253,0.11)'; ctx.fill();
         ctx.fillStyle = C.accent; ctx.fillRect(8, y + 6, 3, 20);
       } else if (hov) {
-        rrect(8, y, RAIL_W - 16, 32, 5); ctx.fillStyle = 'rgba(255,255,255,0.04)'; ctx.fill();
+        rrect(8, y, RAIL_W - 16, 32, 5); ctx.fillStyle = whiteA(0.04); ctx.fill();
       }
       icon(it.icon, 20, y + 8, 16, active ? C.accent2 : C.text3);
       txt(it.label, 46, y + 16.5, { size: 11.8, weight: active ? 600 : 400, color: active ? C.text : C.text2 });
@@ -2454,17 +2531,24 @@
       (function (id) { hit(8, y, RAIL_W - 16, 32, function () { sfx('click'); switchView(id); }); })(it.id);
       y += 34;
     }
+    if (gameMode === 'learn' && phase === 'playing' && !(tutorial && tutorial.active)) {
+      var tutY = y + 16;
+      if (tutY + 52 < H - HUD_H - 74) {
+        button(14, tutY, RAIL_W - 28, 34, 'Repetir tutorial', { kind: 'dark', icon: 'play', size: 10, onClick: function () { startTutorial(); } });
+        txt('NOVA · 19 pasos por capítulos', 18, tutY + 46, { size: 8.3, color: C.text3 });
+      }
+    }
     // footer
     var fy = H - HUD_H - 58;
     divider(14, fy - 10, RAIL_W - 28, C.borderSoft);
-    statusDot(20, fy + 4, true, 'SIEM operativo', C.ok);
+    statusDot(20, fy + 4, true, gameMode === 'expert' ? 'SIEM · EXPERTO' : 'SIEM · APRENDIZAJE', C.ok);
     txt('7 reglas · 9 conectores', 20, fy + 22, { size: 9.5, color: C.text3 });
-    txt('MITRE ATT&CK · UEBA on', 20, fy + 36, { size: 9.5, color: C.text3 });
+    txt('MITRE ATT&CK · UEBA activado', 20, fy + 36, { size: 9.5, color: C.text3 });
   }
 
   function drawHud() {
     var y = H - HUD_H;
-    ctx.fillStyle = '#070b10';
+    ctx.fillStyle = C.hud;
     ctx.fillRect(0, y, W, HUD_H);
     ctx.fillStyle = C.borderSoft;
     ctx.fillRect(0, y, W, 1);
@@ -2479,45 +2563,48 @@
     if (gi) {
       var left = Math.max(0, gi.slaEnd - turnTime);
       var col = gi.closed ? C.text3 : (gi.slaMissed ? C.high : (left < 45 ? C.med : C.text2));
-      txt('SLA ' + gi.id, sx, y + HUD_H / 2 + 0.5, { size: 9, weight: 600, color: C.text3 });
-      txt(gi.closed ? (gi.closedOk ? 'CONTENIDO' : 'CERRADO') : (gi.slaMissed ? 'INCUMPLIDO' : fmtClock(left)), sx + 92, y + HUD_H / 2 + 0.5, { size: 10.5, weight: 700, color: col, mono: true });
+      txt(gameMode === 'learn' ? 'CASO ' + gi.id : 'SLA ' + gi.id, sx, y + HUD_H / 2 + 0.5, { size: 9, weight: 600, color: C.text3 });
+      txt(gameMode === 'learn' ? (gi.closed ? (gi.closedOk ? 'CONTENIDO' : 'CERRADO') : 'SIN LÍMITE') : (gi.closed ? (gi.closedOk ? 'CONTENIDO' : 'CERRADO') : (gi.slaMissed ? 'INCUMPLIDO' : fmtClock(left))), sx + 92, y + HUD_H / 2 + 0.5, { size: 10.5, weight: 700, color: col, mono: true });
     }
     // integridad
     var ix = W - 300;
     txt('ACTIVOS', ix, y + HUD_H / 2 + 0.5, { size: 8.5, weight: 700, color: C.text3 });
     for (var i = 0; i < CFG.integrity; i++) {
       ctx.beginPath(); ctx.arc(ix + 52 + i * 13, y + HUD_H / 2, 4, 0, Math.PI * 2);
-      ctx.fillStyle = i < integrity ? C.ok : 'rgba(255,255,255,0.12)'; ctx.fill();
+      ctx.fillStyle = i < integrity ? C.ok : whiteA(0.12); ctx.fill();
     }
     // controles
     var cx = W - 150;
     iconButton(cx, y + 4, 22, 'help', function () { modal = { kind: 'help' }; }, C.text3);
     button(cx + 26, y + 4, 24, 22, 'M', { kind: 'ghost', size: 9, color: muted ? C.high : C.text3, onClick: function () { muted = !muted; if (!muted) ensureAudio(); } });
-    txt(guideCollapsed ? 'GUÍA ›' : 'GUÍA ‹', W - 84, y + HUD_H / 2 + 0.5, { size: 9, weight: 700, color: C.text3 });
-    hit(W - 90, y, 90, HUD_H, function () { guideCollapsed = !guideCollapsed; sfx('click'); });
+    if (!guideHidden) {
+      txt(guideCollapsed ? 'GUÍA ›' : 'GUÍA ‹', W - 84, y + HUD_H / 2 + 0.5, { size: 9, weight: 700, color: C.text3 });
+      hit(W - 90, y, 90, HUD_H, function () { guideCollapsed = !guideCollapsed; sfx('click'); });
+    }
   }
 
   /* ---------------- guía de respuesta ---------------- */
   function guideText(inc, stepId) {
-    if (stepId === 'triage') return 'Abre el incidente, revisa la regla que lo disparó, sus entidades y la línea de tiempo. El SIEM ya hizo la detección; tú haces el triaje.';
+    if (stepId === 'triage') return 'Abre el incidente, revisa la regla que lo disparó, sus entidades y la cronología. El SIEM ya hizo la detección; tú haces el triaje.';
     if (stepId === 'evidence') return inc.guide.evidence;
     if (stepId === 'contain') return inc.guide.contain;
     if (stepId === 'remediate') return inc.guide.remediate;
     return 'Clasifica como verdadero positivo y cierra el incidente cuando las medidas estén completas. Un cierre prematuro hace que el ataque continúe.';
   }
   function guideHint(inc, stepId) {
-    if (stepId === 'triage') return 'La cola de Incidents muestra severidad, tácticas y entidades. El título no basta: abre el incidente.';
+    if (stepId === 'triage') return 'La cola de Incidentes muestra severidad, tácticas y entidades. El título no basta: abre el incidente.';
     if (stepId === 'evidence') return inc.guide.evidenceHint;
     if (stepId === 'contain') return inc.guide.containHint;
     if (stepId === 'remediate') return inc.guide.remediateHint;
-    return 'Classification «True positive» y Reason «Suspicious activity» o «Malware».';
+    return 'Clasificación «Positivo verdadero – actividad sospechosa». La clasificación es obligatoria.';
   }
 
   function drawGuide() {
+    if (guideHidden) return;
     var x = W - (guideCollapsed ? GUIDE_MINI : GUIDE_W);
     var w = guideCollapsed ? GUIDE_MINI : GUIDE_W;
     var y = TOP, h = H - TOP - HUD_H;
-    ctx.fillStyle = '#0c141d';
+    ctx.fillStyle = C.panel2;
     ctx.fillRect(x, y, w, h);
     ctx.fillStyle = C.borderSoft;
     ctx.fillRect(x, y, 1, h);
@@ -2546,7 +2633,7 @@
     txt('GUÍA DE RESPUESTA', x + 16, y + 22, { size: 9.5, weight: 700, color: C.text3 });
     (function () {
       var bx = x + w - 30, by = y + 9, bs = 22;
-      if (hovered(bx, by, bs, bs)) { rrect(bx, by, bs, bs, 4); ctx.fillStyle = 'rgba(255,255,255,0.06)'; ctx.fill(); }
+      if (hovered(bx, by, bs, bs)) { rrect(bx, by, bs, bs, 4); ctx.fillStyle = whiteA(0.06); ctx.fill(); }
       ctx.save(); ctx.translate(bx + 11, by + 11); ctx.rotate(Math.PI);
       icon('chevron', -7, -7, 14, C.text3);
       ctx.restore();
@@ -2570,7 +2657,7 @@
       txt('El SIEM está vigilando', x + w / 2, cy + 130, { size: 13, weight: 600, color: C.text, align: 'center' });
       wrap('Las reglas analíticas corren cada 5 minutos. Cuando una coincide con el tráfico, Microsoft Sentinel abre un incidente y esta guía se activa.', x + 24, cy + 156, w - 48, { size: 11, color: C.text3, lineHeight: 17 });
       txt('Reglas activas: 6', x + w / 2, cy + 228, { size: 10.5, color: C.text2, align: 'center' });
-      txt('Conectores: 9 · UEBA on', x + w / 2, cy + 246, { size: 10.5, color: C.text3, align: 'center' });
+      txt('Conectores: 9 · UEBA activado', x + w / 2, cy + 246, { size: 10.5, color: C.text3, align: 'center' });
       var nxt = nextSpawnAt >= 0 ? Math.max(0, nextSpawnAt - turnTime) : 0;
       if (phase === 'playing' && spawnIndex < INCIDENT_DEFS.length) {
         txt('Próxima oleada en ' + fmtClock(nxt), x + w / 2, cy + 278, { size: 10, color: C.med, align: 'center' });
@@ -2591,7 +2678,7 @@
     // progreso
     txt('PASO ' + Math.min(5, doneN + 1) + ' DE 5', x + 16, y0 + 4, { size: 9, weight: 700, color: C.accent2 });
     txt(doneN + '/5', x + w - 16, y0 + 4, { size: 9, weight: 700, color: C.text3, align: 'right' });
-    rrect(x + 16, y0 + 14, w - 32, 4, 2); ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fill();
+    rrect(x + 16, y0 + 14, w - 32, 4, 2); ctx.fillStyle = whiteA(0.08); ctx.fill();
     rrect(x + 16, y0 + 14, (w - 32) * (doneN / 5), 4, 2); ctx.fillStyle = C.accent; ctx.fill();
     y0 += 30;
     // steps compactos
@@ -2619,7 +2706,7 @@
       ctx.strokeStyle = 'rgba(61,220,151,0.3)'; ctx.stroke();
       icon('shield', x + 30, y0 + 18, 22, C.ok);
       txt('Incidente contenido', x + 60, y0 + 26, { size: 13, weight: 700, color: C.ok });
-      txt('True positive · cerrado ' + stamp(inc.closedAt || turnTime), x + 60, y0 + 43, { size: 9, color: C.text3 });
+      txt('Positivo verdadero · cerrado ' + stamp(inc.closedAt || turnTime), x + 60, y0 + 43, { size: 9, color: C.text3 });
       txt('Estado del caso', x + 30, y0 + 72, { size: 9, color: C.text3 });
       txt(inc.slaMissed ? 'Cerrado con SLA incumplido' : 'Cerrado sin reaperturas ni SLA vencido', x + 30, y0 + 88, { size: 9.5, color: C.text2 });
       var nx2 = nextSpawnAt >= 0 ? Math.max(0, nextSpawnAt - turnTime) : 0;
@@ -2675,14 +2762,14 @@
       txt('PISTA', x + 26, by + 13, { size: 8.5, weight: 700, color: C.med });
       wrap(guideHint(inc, cur.id), x + 26, by + 24, w - 52, { size: 9.8, color: C.text2, lineHeight: 13 });
     } else {
-      button(x + 16, by, w - 32, 28, 'Pedir pista  −' + CFG.points.hint + ' pts', { kind: 'ghost', icon: 'help', size: 10, color: C.text3, onClick: function () { useHint(inc, cur.id); } });
+      button(x + 16, by, w - 32, 28, CFG.points.hint > 0 ? 'Pedir pista  −' + CFG.points.hint + ' pts' : 'Pedir pista  · gratis', { kind: 'ghost', icon: 'help', size: 10, color: C.text3, onClick: function () { useHint(inc, cur.id); } });
     }
     // pie
     var ey = y + h - 54;
     divider(x + 12, ey - 6, w - 24, C.borderSoft);
     if (inc.closed && inc.closedOk) {
       statusDot(x + 18, ey + 10, true, 'Incidente contenido', C.ok);
-      txt('Cerrado como True positive', x + 16, ey + 28, { size: 9.5, color: C.text3 });
+      txt('Cerrado como positivo verdadero', x + 16, ey + 28, { size: 9.5, color: C.text3 });
       if (spawnIndex < INCIDENT_DEFS.length) {
         var nx = Math.max(0, (nextSpawnAt - turnTime));
         txt('Próxima oleada: ' + fmtClock(nx), x + 16, ey + 44, { size: 9.5, color: C.med });
@@ -2692,10 +2779,224 @@
       statusDot(x + 18, ey + 10, totalP === 0, totalP === 0 ? 'Medidas completas' : totalP + ' medidas pendientes', totalP === 0 ? C.ok : C.med);
       txt('Cerrar sin contener reabre el incidente', x + 16, ey + 28, { size: 9.2, color: C.text3 });
       if (inc.slaMissed) txt('SLA incumplido: −1 activo', x + 16, ey + 42, { size: 9.2, color: C.high });
+      else if (gameMode === 'learn') txt('Modo aprendizaje: sin límite de tiempo', x + 16, ey + 42, { size: 9.2, color: C.text3 });
       else txt('Tiempo restante ' + fmtClock(Math.max(0, inc.slaEnd - turnTime)), x + 16, ey + 42, { size: 9.2, color: C.text3 });
     }
   }
+  /* ============================================================
+     TUTORIAL GUIADO · NOVA, LA COPILOTO DEL SOC
+     ============================================================ */
+  var TUT_CHAPTERS = [
+    { title: 'Introducción', step: 0 },
+    { title: 'El panel', step: 3 },
+    { title: 'El incidente', step: 5 },
+    { title: 'Investigación', step: 8 },
+    { title: 'Configuración', step: 11 },
+    { title: 'Respuesta y cierre', step: 15 }
+  ];
+  function tutChapterIndex(step) {
+    var idx = 0;
+    for (var i = 0; i < TUT_CHAPTERS.length; i++) if (step >= TUT_CHAPTERS[i].step) idx = i;
+    return idx;
+  }
 
+  function navItemRect(id) {
+    var y = TOP + 78;
+    for (var i = 0; i < NAV.length; i++) {
+      var it = NAV[i];
+      if (it.section) { y += 23; continue; }
+      if (it.id === id) return { x: 8, y: y, w: RAIL_W - 16, h: 32 };
+      y += 34;
+    }
+    return { x: 8, y: TOP + 78, w: RAIL_W - 16, h: 32 };
+  }
+  function tutorialContentRect() { return { x: RAIL_W, y: TOP, w: contentW(), h: H - TOP - HUD_H }; }
+  function tutorialIncidentPanelRect() { return { x: RAIL_W + 20, y: TOP + 108, w: 248, h: H - HUD_H - (TOP + 108) - 10 }; }
+  function tutorialTabsRect() { return { x: RAIL_W + 280, y: TOP + 108, w: contentW() - 300, h: 38 }; }
+  function tutorialCenterRect() { return { x: RAIL_W + 280, y: TOP + 150, w: contentW() - 300, h: H - HUD_H - (TOP + 150) - 10 }; }
+  function tutorialGuideRect() { return { x: W - GUIDE_W, y: TOP, w: GUIDE_W, h: H - TOP - HUD_H }; }
+  function tutorialHudRect() { return { x: 0, y: H - HUD_H, w: W, h: HUD_H }; }
+
+  var TUT_STEPS = [
+    { title: 'Bienvenido a Microsoft Sentinel', text: 'Soy NOVA, tu copiloto de SOC. Te voy a mostrar la consola: qué es cada panel, para qué sirve cada opción y cómo se investiga un incidente. El reloj está detenido mientras aprendes.', view: 'overview', rect: null },
+    { title: 'La barra superior', text: 'Aquí buscas incidentes, ves las notificaciones, cambias entre tema claro y oscuro, abres la ayuda y ves tu cuenta. El buscador también salta a Incidentes al pulsar Enter.', view: 'overview', rect: function () { return { x: 0, y: 0, w: W, h: TOP }; } },
+    { title: 'La barra lateral: el mapa del SIEM', text: 'Arriba está tu espacio de trabajo, nexo-soc-law. Debajo, tres grupos: General, Gestión de amenazas y Configuración. Cada opción abre una vista distinta del producto.', view: 'overview', rect: function () { return { x: 0, y: TOP, w: RAIL_W, h: H - TOP - HUD_H }; } },
+    { title: 'Información general', text: 'Este panel resume el turno: incidentes abiertos, nuevos y activos, reglas analíticas, ingesta, automatización y conectores. El registro en vivo muestra lo que entra al SIEM.', view: 'overview', rect: function () { return tutorialContentRect(); } },
+    { title: 'Incidentes', text: 'La cola de incidentes es tu bandeja de entrada. Cada fila trae severidad, Id., alertas, estado y SLA. Los contadores y filtros te dicen por dónde empezar el triaje.', view: 'incidents', rect: function () { return tutorialContentRect(); } },
+    { title: 'La ficha del incidente', text: 'Este panel izquierdo es la ficha del caso: propietario, estado, severidad, descripción, evidencia y entidades. Toca una entidad para abrir su dossier.', view: 'incident', openIncident: true, rect: function () { return tutorialIncidentPanelRect(); } },
+    { title: 'Pestañas y acciones', text: 'Información general cuenta la historia del caso; Entidades muestra el detalle de cada objeto. A la derecha, Acciones del incidente lanza playbooks o cierra el caso.', view: 'incident', rect: function () { return tutorialTabsRect(); } },
+    { title: 'Cronología y conclusiones', text: 'La cronología ordena los eventos del ataque. Las conclusiones principales te dan pistas de los investigadores y los incidentes similares ponen el caso en contexto.', view: 'incident', rect: function () { return tutorialCenterRect(); } },
+    { title: 'Registros y KQL', text: 'Registros es Log Analytics: elige una tabla, escribe KQL y pulsa Ejecutar. Con los resultados confirmas el alcance real antes de contener o cerrar.', view: 'logs', rect: function () { return tutorialContentRect(); } },
+    { title: 'Búsqueda', text: 'Búsqueda guarda consultas de caza y marcadores. Sirve para investigar hipótesis sin tener un incidente abierto y para adjuntar evidencia.', view: 'hunting', rect: function () { return tutorialContentRect(); } },
+    { title: 'Inteligencia sobre amenazas', text: 'Aquí ves indicadores con su confianza, origen y tipo. Si un IOC del incidente aparece, puedes bloquearlo desde aquí.', view: 'ti', rect: function () { return tutorialContentRect(); } },
+    { title: 'Conectores de datos', text: 'Los conectores son las fuentes que alimentan el SIEM: Defender, Entra ID, firewall, DNS, Office 365. Sin ingesta no hay detección posible.', view: 'connectors', rect: function () { return tutorialContentRect(); } },
+    { title: 'Análisis', text: 'Análisis contiene las reglas que crean alertas e incidentes. Revisa su consulta KQL, el mapeo de entidades y la frecuencia con la que se ejecutan.', view: 'analytics', rect: function () { return tutorialContentRect(); } },
+    { title: 'Automatización', text: 'Automatización reúne las reglas y los playbooks. Un playbook ejecuta acciones reales en Defender, Entra ID, el firewall, el backup o Intune; el diseñador lógico muestra el flujo.', view: 'automation', rect: function () { return tutorialContentRect(); } },
+    { title: 'Configuración', text: 'Configuración reúne el espacio de trabajo, la retención, UEBA, la integración con Defender, el tema claro/oscuro y el modo de juego.', view: 'settings', rect: function () { return tutorialContentRect(); } },
+    { title: 'La guía de respuesta', text: 'La guía marca los cinco pasos del caso: triaje, alcance, contención, remediación y cierre. En modo aprendizaje puedes pedir pistas sin perder puntos; en experto no existe.', view: 'incident', rect: function () { return tutorialGuideRect(); } },
+    { title: 'Cerrar el incidente', text: 'Para cerrar usa Acciones del incidente → Cerrar incidente. La clasificación es obligatoria: positivo verdadero, benigno, falso positivo o indeterminado. Un cierre con medidas pendientes reabre el caso.', view: 'incident', rect: function () { return tutorialTabsRect(); } },
+    { title: 'SLA, puntos y activos', text: 'La barra inferior muestra el tiempo, los puntos, el SLA del caso y los activos críticos. Si el SLA vence o un playbook hiere un activo sano, pierdes uno.', view: 'incident', rect: function () { return tutorialHudRect(); } },
+    { title: 'Listo para jugar', text: 'Ya conoces las categorías, las vistas y el flujo del caso. El SIEM avisará cuando detecte el primer ataque; tú decides qué consultar, qué contener y cuándo cerrar. ¡Buen turno!', view: 'incidents', rect: null }
+  ];
+
+  function startTutorial() {
+    if (gameMode === 'expert' || phase !== 'playing') return;
+    if (tutorial && tutorial.active) return;
+    if (!incidents.length) spawnIncident();
+    if (firstOpen()) guideId = firstOpen().id;
+    nextSpawnAt = turnTime + CFG.nextAttack;
+    tutorial = { active: true, step: 0, t: 0 };
+    applyTutorialStep(0);
+    sfx('ok');
+  }
+  function endTutorial() {
+    tutorial = null;
+    tutorialPending = false;
+    tutorialSeen = true;
+    view = 'incidents';
+    notify('ok', 'Tutorial completado', 'Ahora juega el turno: el SIEM avisará cuando detecte actividad maliciosa.', guideId);
+  }
+  function tutorialNext() {
+    if (!tutorial) return;
+    if (tutorial.step >= TUT_STEPS.length - 1) { endTutorial(); return; }
+    tutorial.step++;
+    tutorial.t = 0;
+    applyTutorialStep(tutorial.step);
+    sfx('click');
+  }
+  function tutorialPrev() {
+    if (!tutorial || tutorial.step <= 0) return;
+    tutorial.step--;
+    tutorial.t = 0;
+    applyTutorialStep(tutorial.step);
+    sfx('click');
+  }
+  function applyTutorialStep(i) {
+    var s = TUT_STEPS[i];
+    if (!s) return;
+    if (s.view === 'incident' || s.openIncident) {
+      var inc = firstOpen() || incidents[0];
+      if (inc) { selectedId = inc.id; guideId = inc.id; view = 'incident'; activeTab = 'overview'; inc.unread = false; }
+    } else if (s.view) {
+      switchView(s.view);
+    }
+    menu = null;
+  }
+
+  function tutorialBubble(r) {
+    var bw = 404, bh = 184;
+    var x, y;
+    if (r && r.y <= TOP && r.h <= TOP + 8) {
+      x = clamp(W / 2 - bw / 2, RAIL_W + 16, W - bw - 16);
+      y = TOP + 18;
+    } else if (r && r.x < RAIL_W && r.w <= RAIL_W) {
+      x = RAIL_W + 18;
+      y = clamp(r.y - 26, TOP + 14, H - HUD_H - bh - 16);
+    } else if (r && r.x + r.w > W - 24 && r.w < W * 0.7) {
+      x = Math.max(RAIL_W + 18, r.x - bw - 24);
+      y = clamp(r.y - 26, TOP + 14, H - HUD_H - bh - 16);
+    } else if (r && r.x < W * 0.5 && r.x + r.w < W * 0.56) {
+      x = Math.min(r.x + r.w + 24, W - bw - 16);
+      y = clamp(r.y + 24, TOP + 14, H - HUD_H - bh - 16);
+    } else {
+      x = clamp((r ? r.x + r.w / 2 : W / 2) - bw / 2, RAIL_W + 16, W - bw - 16);
+      y = H - HUD_H - bh - 16;
+    }
+    return { x: x, y: y, w: bw, h: bh };
+  }
+
+  function drawMentor(x, y, t) {
+    var bob = Math.sin(t * 2.2) * 1.5;
+    ctx.save();
+    ctx.translate(x, y + bob);
+    // antena
+    ctx.beginPath(); ctx.moveTo(18, 2); ctx.lineTo(18, -8); ctx.strokeStyle = C.accent2; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.beginPath(); ctx.arc(18, -10, 2.6, 0, Math.PI * 2); ctx.fillStyle = C.accent2; ctx.fill();
+    // cabeza
+    rrect(0, 2, 36, 26, 7); ctx.fillStyle = C.accentDeep; ctx.fill();
+    ctx.strokeStyle = C.accent2; ctx.lineWidth = 1.2; ctx.stroke();
+    // visor
+    rrect(5, 8, 26, 12, 4); ctx.fillStyle = '#0e2436'; ctx.fill();
+    var blink = (t % 3.2) < 0.14;
+    ctx.fillStyle = C.accent2;
+    if (blink) { ctx.fillRect(10, 14, 6, 1.5); ctx.fillRect(20, 14, 6, 1.5); }
+    else { ctx.fillRect(10, 12, 5, 4); ctx.fillRect(21, 12, 5, 4); }
+    // cuerpo
+    rrect(5, 30, 26, 18, 6); ctx.fillStyle = C.accent; ctx.fill();
+    ctx.fillStyle = C.onAccent;
+    ctx.fillRect(13, 35, 10, 2); ctx.fillRect(13, 40, 6, 2);
+    // brazos
+    ctx.strokeStyle = C.accent2; ctx.lineWidth = 2.4; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(5, 33); ctx.lineTo(-3, 41); ctx.stroke();
+    var wave = Math.sin(t * 4.4) * 5;
+    ctx.beginPath(); ctx.moveTo(31, 33); ctx.lineTo(39, 27 + wave); ctx.stroke();
+    ctx.beginPath(); ctx.arc(40, 25 + wave, 2.2, 0, Math.PI * 2); ctx.fillStyle = C.accent2; ctx.fill();
+    ctx.restore();
+  }
+
+  function drawTutorial(dt) {
+    if (!tutorial || !tutorial.active) return;
+    tutorial.t += dt;
+    var s = TUT_STEPS[tutorial.step];
+    if (!s) { endTutorial(); return; }
+    var r = s.rect ? s.rect() : null;
+    // bloqueo de la interfaz de fondo
+    hit(0, 0, W, H, function () {}, { cursor: 'default' });
+    // atenuación con foco
+    ctx.fillStyle = THEME === 'light' ? 'rgba(0,0,0,0.52)' : 'rgba(2,5,9,0.68)';
+    if (r) {
+      var rx = Math.max(0, r.x - 4), ry = Math.max(0, r.y - 4);
+      var rw = Math.min(W, r.x + r.w + 4) - rx, rh = Math.min(H, r.y + r.h + 4) - ry;
+      ctx.fillRect(0, 0, W, ry);
+      ctx.fillRect(0, ry, rx, rh);
+      ctx.fillRect(rx + rw, ry, W - rx - rw, rh);
+      ctx.fillRect(0, ry + rh, W, H - ry - rh);
+      var pulse = 0.55 + 0.35 * Math.sin(tutorial.t * 4);
+      ctx.save();
+      ctx.strokeStyle = C.accent;
+      ctx.globalAlpha = pulse;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(rx + 1, ry + 1, rw - 2, rh - 2);
+      ctx.restore();
+    } else {
+      ctx.fillRect(0, 0, W, H);
+    }
+    // burbuja
+    var b = tutorialBubble(r);
+    panel(b.x, b.y, b.w, b.h, { fill: C.panel, stroke: C.accent, r: 12, shadow: 34 });
+    ctx.fillStyle = C.accent;
+    ctx.fillRect(b.x, b.y, 4, b.h);
+    drawMentor(b.x + 22, b.y + b.h - 82, tutorial.t);
+    txt('NOVA', b.x + 18, b.y + b.h - 12, { size: 8, weight: 700, color: C.text3, align: 'left' });
+    var chIdx = tutChapterIndex(tutorial.step);
+    txt('CAP. ' + (chIdx + 1) + ' · ' + TUT_CHAPTERS[chIdx].title, b.x + 86, b.y + 13, { size: 8, weight: 700, color: C.accent2, max: 212 });
+    ctx.beginPath();
+    ctx.moveTo(b.x + 303, b.y + 10);
+    ctx.lineTo(b.x + 311, b.y + 10);
+    ctx.lineTo(b.x + 307, b.y + 15);
+    ctx.closePath();
+    ctx.fillStyle = C.accent2; ctx.fill();
+    hit(b.x + 84, b.y + 2, 230, 20, function () {
+      var items = [];
+      for (var ci = 0; ci < TUT_CHAPTERS.length; ci++) items.push({ label: (ci + 1) + ' · ' + TUT_CHAPTERS[ci].title, value: ci });
+      openMenu(b.x + 86, b.y + 24, 232, items, function (v) {
+        tutorial.step = TUT_CHAPTERS[v].step;
+        tutorial.t = 0;
+        applyTutorialStep(tutorial.step);
+      }, 'CAPÍTULOS DEL TUTORIAL');
+    });
+    txt(s.title, b.x + 86, b.y + 30, { size: 14, weight: 700, color: C.text, max: b.w - 110 });
+    txt('PASO ' + (tutorial.step + 1) + ' DE ' + TUT_STEPS.length, b.x + b.w - 16, b.y + 30, { size: 8, weight: 700, color: C.text3, align: 'right' });
+    wrap(s.text, b.x + 86, b.y + 52, b.w - 108, { size: 10.5, color: C.text2, lineHeight: 15 });
+    // progreso
+    var pw = b.w - 108;
+    rrect(b.x + 86, b.y + 126, pw, 3, 2); ctx.fillStyle = whiteA(0.08); ctx.fill();
+    rrect(b.x + 86, b.y + 126, pw * ((tutorial.step + 1) / TUT_STEPS.length), 3, 2); ctx.fillStyle = C.accent; ctx.fill();
+    // botones
+    button(b.x + 86, b.y + b.h - 44, 88, 28, 'Anterior', { kind: 'ghost', size: 9.5, color: C.text3, disabled: tutorial.step === 0, onClick: tutorialPrev });
+    button(b.x + 182, b.y + b.h - 44, tutorial.step === TUT_STEPS.length - 1 ? 104 : 92, 28, tutorial.step === TUT_STEPS.length - 1 ? 'Terminar' : 'Siguiente', { kind: 'primary', size: 9.5, onClick: tutorialNext });
+    button(b.x + b.w - 76, b.y + b.h - 44, 64, 28, 'Saltar', { kind: 'ghost', size: 9, color: C.text3, onClick: function () { endTutorial(); } });
+  }
   /* ============================================================
      PORTADA, BRIEFING, OVERVIEW, INCIDENTS, DETALLE
      ============================================================ */
@@ -2749,12 +3050,12 @@
     txt('SOC DEFENDER', 52, 208, { size: 66, weight: 800, color: C.white });
     txt('Turno en Microsoft Sentinel', 55, 266, { size: 26, weight: 300, color: C.accent2 });
     ctx.fillStyle = C.accent; ctx.fillRect(56, 292, 64, 3);
-    wrap('El SIEM detecta, tú investigas. Cada ataque llega como incidente real: lee los logs, ejecuta KQL y contiene con playbooks SOAR. Sin preguntas de alternativa: la respuesta la construyes en la consola.', 56, 330, 520, { size: 13, color: 'rgba(233,240,248,0.82)', lineHeight: 21 });
+    wrap('El SIEM detecta, tú investigas. Cada ataque llega como incidente real: lee los registros, ejecuta KQL y contiene con playbooks SOAR. Sin preguntas de alternativa: la respuesta la construyes en la consola.', 56, 330, 520, { size: 13, color: 'rgba(233,240,248,0.82)', lineHeight: 21 });
     // bullets
     var by = 416;
     var bs = [
       ['shield', 'Microsoft Sentinel', 'Incidentes, entidades y reglas analíticas'],
-      ['logs', 'Logs y KQL', 'Consulta la telemetría y confirma el alcance'],
+      ['logs', 'Registros y KQL', 'Consulta la telemetría y confirma el alcance'],
       ['automation', 'SOAR · Logic Apps', 'Aísla, bloquea y remedia con playbooks']
     ];
     for (var i = 0; i < bs.length; i++) {
@@ -2766,52 +3067,76 @@
       txt(bs[i][1], bx + 14, by + 48, { size: 11.5, weight: 700, color: C.text });
       wrap(bs[i][2], bx + 14, by + 64, 138, { size: 9.5, color: C.text3, lineHeight: 13 });
     }
-    // CTA estilo pixel
-    var bx2 = 56, by2 = 560;
-    var cw2 = 250, ch2 = 46;
-    var chov = hovered(bx2, by2, cw2, ch2);
-    ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fillRect(bx2 + 5, by2 + 5, cw2, ch2);
-    ctx.fillStyle = chov ? C.accent2 : C.accent; ctx.fillRect(bx2, by2, cw2, ch2);
-    ctx.strokeStyle = '#03101c'; ctx.lineWidth = 2; ctx.strokeRect(bx2 + 1, by2 + 1, cw2 - 2, ch2 - 2);
-    ctx.fillStyle = 'rgba(255,255,255,0.28)'; ctx.fillRect(bx2 + 2, by2 + 2, cw2 - 4, 2);
-    icon('play', bx2 + 18, by2 + 15, 16, '#04121f');
-    txt('INICIAR TURNO', bx2 + 130, by2 + 24, { size: 15, weight: 800, color: '#04121f', align: 'center', mono: true });
-    if ((clock * 2) % 1 < 0.6) { ctx.fillStyle = '#04121f'; ctx.fillRect(bx2 + 230, by2 + 20, 6, 6); }
-    hit(bx2, by2, cw2, ch2, function () { beginTurnWithBriefing(); });
-    // secundario
-    var hx = bx2 + 268, hy = by2 + 4, hw = 158, hh = 38;
+    // selector de modo
+    txt('ELIGE TU MODO', 56, 524, { size: 9, weight: 700, color: C.accent2 });
+    var modes = [
+      { id: 'learn', x: 56, y: 540, w: 296, h: 54, title: 'APRENDER A JUGAR', sub: 'Tutorial guiado · sin reloj · pistas', icon: 'play', primary: true },
+      { id: 'expert', x: 364, y: 540, w: 258, h: 54, title: 'MODO EXPERTO', sub: '6 oleadas · SLA 4 min · sin guía', icon: 'shield', primary: false }
+    ];
+    for (var mi = 0; mi < modes.length; mi++) {
+      var md = modes[mi];
+      var mh = hovered(md.x, md.y, md.w, md.h);
+      ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fillRect(md.x + 5, md.y + 5, md.w, md.h);
+      ctx.fillStyle = md.primary ? (mh ? C.accent2 : C.accent) : (mh ? 'rgba(20,36,54,0.95)' : 'rgba(8,16,26,0.86)');
+      ctx.fillRect(md.x, md.y, md.w, md.h);
+      ctx.strokeStyle = md.primary ? '#03101c' : (mh ? C.accent : 'rgba(61,155,253,0.4)');
+      ctx.lineWidth = md.primary ? 2 : 1;
+      ctx.strokeRect(md.x + 0.5, md.y + 0.5, md.w - 1, md.h - 1);
+      if (md.primary) { ctx.fillStyle = 'rgba(255,255,255,0.28)'; ctx.fillRect(md.x + 2, md.y + 2, md.w - 4, 2); }
+      var mcol = md.primary ? C.onAccent : C.text;
+      icon(md.icon, md.x + 16, md.y + 13, 18, mcol);
+      txt(md.title, md.x + 44, md.y + 22, { size: 13.5, weight: 800, color: mcol, mono: true });
+      txt(md.sub, md.x + 44, md.y + 39, { size: 9, color: md.primary ? 'rgba(4,18,31,0.72)' : C.text3, max: md.w - 52 });
+      (function (id) { hit(md.x, md.y, md.w, md.h, function () { beginTurnWithBriefing(id); }); })(md.id);
+    }
+    // enlace a la ayuda
+    var hx = 640, hy = 552, hw = 126, hh = 30;
     var hhov = hovered(hx, hy, hw, hh);
-    ctx.fillStyle = hhov ? 'rgba(20,36,54,0.95)' : 'rgba(8,16,26,0.78)';
+    ctx.fillStyle = hhov ? 'rgba(20,36,54,0.95)' : 'rgba(8,16,26,0.72)';
     ctx.fillRect(hx, hy, hw, hh);
     ctx.strokeStyle = hhov ? C.accent : 'rgba(61,155,253,0.35)'; ctx.lineWidth = 1; ctx.strokeRect(hx + 0.5, hy + 0.5, hw - 1, hh - 1);
-    txt('CÓMO SE JUEGA', hx + hw / 2, hy + hh / 2 + 0.5, { size: 11, weight: 700, color: C.text2, align: 'center', mono: true });
+    txt('CÓMO SE JUEGA', hx + hw / 2, hy + hh / 2 + 0.5, { size: 10, weight: 700, color: C.text2, align: 'center', mono: true });
     hit(hx, hy, hw, hh, function () { modal = { kind: 'help' }; });
-    txt('Enter para comenzar · M silencio · ? ayuda', 56, 630, { size: 10.5, color: 'rgba(233,240,248,0.5)' });
+    txt('Enter = aprendizaje · M silencio · ? ayuda', 56, 630, { size: 10.5, color: 'rgba(233,240,248,0.5)' });
     txt('Simulación educativa · Microsoft Sentinel + Defender XDR + Entra ID + Logic Apps', 56, 682, { size: 9.5, color: 'rgba(233,240,248,0.35)' });
-    txt('v2.0 · 6 oleadas', W - 40, 682, { size: 9.5, color: 'rgba(233,240,248,0.35)', align: 'right' });
+    txt('v2.2 · 6 oleadas · 2 modos', W - 40, 682, { size: 9.5, color: 'rgba(233,240,248,0.35)', align: 'right' });
   }
 
-  function beginTurnWithBriefing() { startTurn(); modal = { kind: 'briefing' }; }
+  function beginTurnWithBriefing(mode) {
+    pendingMode = mode === 'expert' ? 'expert' : 'learn';
+    gameMode = pendingMode;
+    startTurn(pendingMode);
+    tutorialPending = gameMode === 'learn';
+    modal = { kind: 'briefing' };
+  }
 
   function drawBriefing() {
     ctx.fillStyle = C.bg;
     ctx.fillRect(0, 0, W, H);
     var ok = drawCoverImage(coverImage);
-    if (!ok) { ctx.fillStyle = '#0a1119'; ctx.fillRect(0, 0, W, H); }
+    if (!ok) { ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H); }
     ctx.fillStyle = 'rgba(4,8,13,0.82)'; ctx.fillRect(0, 0, W, H);
     var cw = 760, ch = 500, cx = (W - cw) / 2, cy = (H - ch) / 2;
-    panel(cx, cy, cw, ch, { fill: '#0e1822', stroke: C.border, r: 10, shadow: 40 });
+    panel(cx, cy, cw, ch, { fill: C.panel, stroke: C.border, r: 10, shadow: 40 });
     ctx.fillStyle = C.accent; ctx.fillRect(cx, cy, cw, 3);
-    txt('TURNO 09:41  ·  NEXO INDUSTRIAL  ·  SOC NIVEL 1', cx + 36, cy + 34, { size: 10, weight: 700, color: C.accent2 });
-    txt('Tu primer día en el SIEM', cx + 36, cy + 70, { size: 26, weight: 700, color: C.text });
+    var learn = gameMode !== 'expert';
+    txt(learn ? 'TURNO 09:41  ·  NEXO INDUSTRIAL  ·  MODO APRENDIZAJE' : 'TURNO 09:41  ·  NEXO INDUSTRIAL  ·  MODO EXPERTO', cx + 36, cy + 34, { size: 10, weight: 700, color: C.accent2 });
+    txt(learn ? 'Aprende a operar Microsoft Sentinel' : 'Turno cronometrado de SOC', cx + 36, cy + 70, { size: 26, weight: 700, color: C.text });
     var y = cy + 108;
-    wrap('Microsoft Sentinel acaba de conectar 9 fuentes de datos y 6 reglas analíticas. No vas a responder un cuestionario: vas a operar la consola. Cuando una regla detecte actividad maliciosa, el SIEM abrirá un incidente, sonará la alarma y la guía de respuesta se activará.', cx + 36, y, cw - 72, { size: 12.5, color: C.text2, lineHeight: 21 });
+    wrap(learn
+      ? 'NOVA, tu copiloto, te mostrará la consola paso a paso: qué es cada panel, para qué sirve cada opción y cómo se investiga un incidente. El reloj no corre mientras aprendes, así que puedes mirar todo con calma.'
+      : 'Seis oleadas, SLA de 4 minutos por incidente y sin guía de respuesta. Tú decides qué consultar, qué playbook ejecutar y cuándo cerrar. Cada error cuesta un activo crítico.', cx + 36, y, cw - 72, { size: 12.5, color: C.text2, lineHeight: 21 });
     y += 76;
-    var items = [
-      ['shield', 'El SIEM da la alarma', 'La regla analítica crea el incidente y te avisa. No hay ataques escondidos en un menú.'],
-      ['logs', 'Investiga en Logs', 'Confirma el alcance con KQL sobre DeviceNetworkEvents, SigninLogs, DnsEvents y más.'],
-      ['automation', 'Contén y subsana con SOAR', 'Ejecuta playbooks de contención y remediación sobre el activo correcto.'],
-      ['clock', 'Gestiona el SLA y los activos', 'Cada error cuesta un activo crítico. Si llegan a 0, el turno termina.']
+    var items = learn ? [
+      ['automation', 'Tutorial guiado', 'NOVA explica la barra, cada categoría del panel y las vistas de la consola.'],
+      ['clock', 'Sin prisa', 'El tiempo del turno se detiene mientras el tutorial está abierto.'],
+      ['logs', 'Practica con pistas', 'La guía de respuesta y las pistas están disponibles y no restan puntos.'],
+      ['shield', 'Aprende haciendo', 'Al terminar el tutorial empiezas con un incidente real y 5 activos.']
+    ] : [
+      ['shield', '6 oleadas de una campaña', 'Cada regla analítica abre un incidente con severidad y entidades.'],
+      ['clock', 'SLA de 4 minutos', 'Si el caso vence, pierdes un activo. Empiezas con solo 3.'],
+      ['logs', 'Sin guía ni pistas', 'La guía de respuesta está oculta y las pistas desactivadas.'],
+      ['automation', 'Decide tú', 'Consulta, contiene, subsana y cierra en el orden correcto.']
     ];
     for (var i = 0; i < items.length; i++) {
       var iy = y + i * 64;
@@ -2820,26 +3145,26 @@
       txt(items[i][2], cx + 70, iy + 26, { size: 10.5, color: C.text3, max: cw - 140 });
     }
     y += 4 * 64 + 8;
-    button(cx + 36, cy + ch - 62, 230, 42, 'ENTRAR AL SOC', { kind: 'primary', size: 13, weight: 700, icon: 'play', onClick: function () { if (modal && modal.kind === 'briefing') closeModal(); else startTurn(); } });
-    button(cx + 282, cy + ch - 58, 160, 34, 'Cómo jugar', { kind: 'dark', size: 11, onClick: function () { modal = { kind: 'help' }; } });
-    txt('Puedes volver a esta guía con «?» en cualquier momento.', cx + cw - 36, cy + ch - 36, { size: 10, color: C.text3, align: 'right' });
+    button(cx + 36, cy + ch - 62, learn ? 250 : 230, 42, learn ? 'EMPEZAR TUTORIAL' : 'ENTRAR AL SOC', { kind: 'primary', size: 12.5, weight: 700, icon: 'play', onClick: function () { if (modal && modal.kind === 'briefing') closeModal(); else startTurn(gameMode); } });
+    button(cx + (learn ? 302 : 282), cy + ch - 58, 160, 34, 'Cómo jugar', { kind: 'dark', size: 11, onClick: function () { modal = { kind: 'help' }; } });
+    txt(learn ? 'El tutorial se puede repetir desde «?» cuando quieras.' : 'Modo experto: sin guía, sin pistas y con reloj.', cx + cw - 36, cy + ch - 36, { size: 10, color: C.text3, align: 'right' });
   }
 
   function drawOverview() {
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    pageHeader(px, y + 18, 'Overview', 'NEXO INDUSTRIAL · nexo-soc-law · Chile Central', function () {
+    var oy = pageHeader(px, y + 14, 'Información general', 'Espacio de trabajo: nexo-soc-law · Chile Central · Microsoft Sentinel', function () {
       var recent = Math.floor((clock * 1.4) % 9) + 1;
-      txt('Actualizado hace ' + recent + ' s', px + pw, y + 30, { size: 10, color: C.text3, align: 'right' });
+      txt('Actualizado hace ' + recent + ' s', px + pw, y + 28, { size: 10, color: C.text3, align: 'right' });
     });
-    var ky = y + 76;
+    var ky = oy + 6;
     var kw = (pw - 36) / 4;
-    var highOpen = 0;
-    for (var i = 0; i < incidents.length; i++) if (!incidents[i].closed && sevLevel(incidents[i].sev) >= 2) highOpen++;
+    var newOpen = 0;
+    for (var i = 0; i < incidents.length; i++) if (!incidents[i].closed && incidents[i].status === 'New') newOpen++;
     var kpis = [
       { label: 'Incidentes abiertos', value: String(openCount()), sub: incidents.length ? incidents.length + ' en el turno' : 'sin actividad', color: openCount() ? C.high : C.ok, spark: true },
-      { label: 'Severidad alta / media', value: String(highOpen), sub: 'requieren triaje', color: highOpen ? C.med : C.ok, spark: false },
+      { label: 'Nuevos', value: String(newOpen), sub: 'sin triaje', color: newOpen ? C.accent2 : C.ok, spark: false },
       { label: 'Reglas analíticas activas', value: '6', sub: 'de 7 · 1 deshabilitada', color: C.accent2, spark: false },
       { label: 'Ingesta 24 h', value: '62,4 GB', sub: '+4,1 % vs ayer', color: C.text, spark: true }
     ];
@@ -2864,8 +3189,8 @@
     var ry = ky + 106, rh = 254;
     var lw = pw * 0.585;
     panel(px, ry, lw, rh, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Incidents', px + 16, ry + 20, { size: 13, weight: 700, color: C.text });
-    txt('Cola unificada', px + 80, ry + 20, { size: 10, color: C.text3 });
+    txt('Incidentes', px + 16, ry + 20, { size: 13, weight: 700, color: C.text });
+    txt('Cola unificada', px + 98, ry + 20, { size: 10, color: C.text3 });
     txt('Ver todos →', px + lw - 16, ry + 20, { size: 10, color: C.accent2, align: 'right' });
     hit(px + lw - 90, ry + 8, 80, 24, function () { switchView('incidents'); });
     var miniRows = incidents.slice(0, 4).map(function (it) {
@@ -2880,7 +3205,7 @@
         cols: [
           { key: 'sev', w: 46, render: function (r, rx, ry2) { sevBadge(rx, ry2 + 12, r.sev, { w: 38 }); } },
           { key: 'title', w: lw - 16 - 46 - 74 - 12, render: function (r, rx, ry2) { txt(r.title, rx, ry2 + 15, { size: 11, color: C.text2, max: lw - 150 }); txt(r.code, rx, ry2 + 29, { size: 9, color: C.text3, mono: true }); } },
-          { key: 'status', w: 70, render: function (r, rx, ry2) { txt(r.status, rx, ry2 + 21, { size: 10, color: r.status === 'New' ? C.accent2 : C.text2 }); } }
+          { key: 'status', w: 70, render: function (r, rx, ry2) { txt(r.status === 'New' ? 'Nuevo' : (r.status === 'Active' ? 'Activo' : 'Cerrado'), rx, ry2 + 21, { size: 10, color: r.status === 'New' ? C.accent2 : C.text2 }); } }
         ],
         onRow: function (r) { openIncident(r.id); }
       });
@@ -2889,7 +3214,7 @@
     var rw = pw - lw - 14;
     var rx0 = px + lw + 14;
     panel(rx0, ry, rw, 120, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Automatización SOAR', rx0 + 14, ry + 19, { size: 11.5, weight: 700, color: C.text });
+    txt('Automatización', rx0 + 14, ry + 19, { size: 11.5, weight: 700, color: C.text });
     txt('16 playbooks · 142 ejecuciones 24 h', rx0 + 14, ry + 37, { size: 9.5, color: C.text3 });
     var stats = [['98 %', 'éxito'], ['4', 'reglas'], ['2,1 s', 'MTTR auto']];
     for (var st = 0; st < 3; st++) {
@@ -2901,7 +3226,7 @@
     hit(rx0 + rw - 110, ry + 96, 100, 20, function () { view = 'automation'; activeTab = 'playbooks'; });
     var cy2 = ry + 132;
     panel(rx0, cy2, rw, rh - 132, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Data connectors', rx0 + 14, cy2 + 18, { size: 11.5, weight: 700, color: C.text });
+    txt('Conectores de datos', rx0 + 14, cy2 + 18, { size: 11.5, weight: 700, color: C.text });
     var conns = CONNECTORS.slice(0, 5);
     for (var cc = 0; cc < conns.length; cc++) {
       var ccy = cy2 + 34 + cc * 17;
@@ -2911,7 +3236,7 @@
     }
     // stream
     var sy3 = ry + rh + 14, sh = H - HUD_H - sy3 - 16;
-    panel(px, sy3, pw, sh, { fill: '#0b1219', stroke: C.borderSoft, r: 8 });
+    panel(px, sy3, pw, sh, { fill: C.panel2, stroke: C.borderSoft, r: 8 });
     txt('Registro en vivo · Log Analytics', px + 16, sy3 + 18, { size: 11, weight: 700, color: C.text2 });
     txt('Ingesta en tiempo real', px + 200, sy3 + 18, { size: 9.5, color: C.text3 });
     statusDot(px + pw - 62, sy3 + 16, true, 'Live', C.ok);
@@ -2929,64 +3254,130 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Incidents', 'Cola unificada de Microsoft Sentinel y Microsoft Defender XDR', function () {
-      button(px + pw - 236, y + 22, 110, 30, 'Filtros', { kind: 'dark', icon: 'filter', size: 10.5, onClick: function () { openMenu(px + pw - 236, y + 56, 210, [{ label: 'Todos', value: 'all' }, { label: 'Solo alta severidad', value: 'high' }, { label: 'Cerrados', value: 'closed' }], function (v) { incFilter = v; }); } });
-      button(px + pw - 118, y + 22, 118, 30, '+ Nuevo', { kind: 'primary', size: 10.5, onClick: function () { notify('Medium', 'Alta manual no disponible', 'En este turno los incidentes solo los crea el SIEM.', null); } });
+    var yy = pageHeader(px, y + 14, 'Incidentes', 'Espacio de trabajo: nexo-soc-law · Microsoft Sentinel', function () {
+      button(px + pw - 104, y + 20, 104, 30, 'Acciones', { kind: 'dark', icon: 'chevron', size: 10.5, onClick: function () {
+        if (!selectedId || !incById[selectedId]) { notify('Medium', 'Sin incidente seleccionado', 'Selecciona un incidente de la cola para ver las acciones.', null); return; }
+        var iid = selectedId;
+        openMenu(px + pw - 250, y + 54, 250, [
+          { label: 'Investigar', value: 'graph' },
+          { label: 'Ejecutar playbook', value: 'pb' },
+          { label: 'Crear regla de automatización', value: 'ar', sub: 'N/A' },
+          { label: 'Cerrar incidente', value: 'close' }
+        ], function (v) {
+          if (v === 'pb') openPlaybookModal(iid);
+          else if (v === 'graph') modal = { kind: 'graph', id: iid };
+          else if (v === 'close') openCloseModal(iid);
+          else notify('Medium', 'Automatización', 'Las reglas de automatización se administran en Automatización.', iid);
+        }, 'ACCIONES DEL INCIDENTE');
+      } });
+      button(px + pw - 218, y + 20, 106, 30, 'Actualizar', { kind: 'dark', icon: 'refresh', size: 10.5, onClick: function () {
+        sfx('click');
+        notify('ok', 'Cola actualizada', 'Incidentes sincronizados con Microsoft Sentinel · ' + timeHM(turnTime), null);
+      } });
     });
-    var chips = [
-      { id: 'all', label: 'Todos (' + incidents.length + ')' },
-      { id: 'open', label: 'Abiertos (' + openCount() + ')' },
-      { id: 'high', label: 'Alta severidad' },
-      { id: 'closed', label: 'Cerrados' }
+    // KPIs
+    var newN = 0, activeN = 0;
+    for (var i = 0; i < incidents.length; i++) {
+      if (incidents[i].closed) continue;
+      if (incidents[i].status === 'New') newN++; else activeN++;
+    }
+    var ky = yy + 2, kh = 62, gap = 10;
+    var sw = 132, sevW = pw - (sw + gap) * 3 - gap;
+    var stats = [
+      { label: 'Incidentes abiertos', value: openCount(), sub: incidents.length + ' en el turno', color: openCount() ? C.high : C.ok },
+      { label: 'Nuevos', value: newN, sub: 'sin triaje', color: C.accent2 },
+      { label: 'Activos', value: activeN, sub: 'en investigación', color: C.med }
     ];
-    var cx = px;
-    for (var i = 0; i < chips.length; i++) {
-      var on = incFilter === chips[i].id;
-      var cwid = ctx.measureText(chips[i].label).width + 26;
-      rrect(cx, yy + 2, cwid, 26, 13);
-      ctx.fillStyle = on ? 'rgba(61,155,253,0.16)' : 'rgba(255,255,255,0.04)';
-      ctx.fill();
-      if (on) { ctx.strokeStyle = 'rgba(61,155,253,0.5)'; ctx.lineWidth = 1; ctx.stroke(); }
-      txt(chips[i].label, cx + cwid / 2, yy + 15, { size: 10, color: on ? C.accent2 : C.text3, align: 'center' });
-      (function (id) { hit(cx, yy + 2, cwid, 26, function () { incFilter = id; }); })(chips[i].id);
-      cx += cwid + 8;
+    for (var s = 0; s < stats.length; s++) {
+      var sx = px + s * (sw + gap);
+      panel(sx, ky, sw, kh, { fill: C.panel, stroke: C.border, r: 6 });
+      txt(stats[s].label, sx + 12, ky + 15, { size: 9, weight: 600, color: C.text3, max: sw - 20 });
+      txt(String(stats[s].value), sx + 12, ky + 36, { size: 21, weight: 700, color: C.text });
+      txt(stats[s].sub, sx + 12, ky + 52, { size: 8.5, color: C.text3, max: sw - 20 });
+      ctx.fillStyle = stats[s].color; ctx.fillRect(sx, ky, 2, kh);
     }
-    // búsqueda local
-    if (searchText) {
-      txt('Búsqueda: «' + searchText + '»', px + pw, yy + 15, { size: 10, color: C.text3, align: 'right' });
+    var vx = px + 3 * (sw + gap), vw = sevW;
+    panel(vx, ky, vw, kh, { fill: C.panel, stroke: C.border, r: 6 });
+    txt('Incidentes abiertos por severidad', vx + 12, ky + 14, { size: 9, weight: 600, color: C.text3, max: vw - 20 });
+    var sevs = [{ c: C.high, l: 'Alta' }, { c: C.med, l: 'Media' }, { c: C.low, l: 'Baja' }, { c: C.info, l: 'Informativa' }];
+    var counts = [0, 0, 0, 0], totalOpen = 0;
+    for (var j = 0; j < incidents.length; j++) {
+      if (incidents[j].closed) continue;
+      totalOpen++;
+      var lv = sevLevel(incidents[j].sev);
+      if (lv >= 3) counts[0]++; else if (lv === 2) counts[1]++; else if (lv === 1) counts[2]++; else counts[3]++;
     }
-    var ty = yy + 42;
+    var barX = vx + 12, barY = ky + 26, barW = vw - 24, barH = 7;
+    rrect(barX, barY, barW, barH, 3); ctx.fillStyle = whiteA(0.07); ctx.fill();
+    var bx = barX;
+    for (var b = 0; b < 4; b++) {
+      var seg = totalOpen ? barW * counts[b] / totalOpen : 0;
+      if (seg > 0) { ctx.fillStyle = sevs[b].c; ctx.fillRect(bx, barY, Math.max(1, seg - 1), barH); bx += seg; }
+    }
+    var lx = vx + 12;
+    for (var l = 0; l < 4; l++) {
+      var lab = sevs[l].l + ' (' + counts[l] + ')';
+      ctx.fillStyle = sevs[l].c; ctx.fillRect(lx, ky + 45, 6, 6);
+      txt(lab, lx + 10, ky + 48, { size: 8.5, color: C.text3 });
+      lx += 10 + ctx.measureText(lab).width + 12;
+    }
+    // filtros
+    var fy = ky + kh + 12;
+    var sevLabel = incSevFilter === 'all' ? 'Todas' : (incSevFilter === 'High' ? 'Alta' : (incSevFilter === 'Medium' ? 'Media' : 'Baja'));
+    button(px, fy, 146, 28, 'Severidad: ' + sevLabel, { kind: 'dark', icon: 'filter', size: 9.5, onClick: function () {
+      openMenu(px, fy + 32, 168, [{ label: 'Todas', value: 'all' }, { label: 'Alta', value: 'High' }, { label: 'Media', value: 'Medium' }, { label: 'Baja', value: 'Low' }], function (v) { incSevFilter = v; }, 'SEVERIDAD');
+    } });
+    var stLabel = incStatusFilter === 'all' ? 'Todos' : (incStatusFilter === 'New' ? 'Nuevos' : (incStatusFilter === 'Active' ? 'Activos' : 'Cerrados'));
+    button(px + 154, fy, 132, 28, 'Estado: ' + stLabel, { kind: 'dark', icon: 'filter', size: 9.5, onClick: function () {
+      openMenu(px + 154, fy + 32, 168, [{ label: 'Todos', value: 'all' }, { label: 'Nuevos', value: 'New' }, { label: 'Activos', value: 'Active' }, { label: 'Cerrados', value: 'Closed' }], function (v) { incStatusFilter = v; }, 'ESTADO');
+    } });
+    txt('Últimas 24 horas', px + 306, fy + 14, { size: 9, color: C.text3 });
+    // filas
     var rows = incidents.filter(function (it) {
-      if (incFilter === 'open' && it.closed) return false;
-      if (incFilter === 'high' && sevLevel(it.sev) < 2) return false;
-      if (incFilter === 'closed' && !it.closed) return false;
+      if (incSevFilter !== 'all' && it.sev !== incSevFilter) return false;
+      if (incStatusFilter === 'New' && (it.closed || it.status !== 'New')) return false;
+      if (incStatusFilter === 'Active' && (it.closed || it.status !== 'Active')) return false;
+      if (incStatusFilter === 'Closed' && !it.closed) return false;
       if (searchText) {
-        var s = (it.id + ' ' + it.title + ' ' + it.tactics + ' ' + it.rule).toLowerCase();
-        if (s.indexOf(searchText.toLowerCase()) < 0) return false;
+        var s2 = (it.id + ' ' + it.title + ' ' + it.tactics + ' ' + it.rule + ' ' + it.owner).toLowerCase();
+        if (s2.indexOf(searchText.toLowerCase()) < 0) return false;
       }
       return true;
     }).map(function (it) {
-      return { it: it, sev: it.sev, title: it.title, code: it.id, status: it.closed ? 'Closed' : it.status, owner: it.owner, alerts: it.alerts.length, tactics: it.tactics, created: stamp(it.createdAt), sla: it.closed ? '—' : (it.slaMissed ? 'INCUMPLIDO' : fmtClock(Math.max(0, it.slaEnd - turnTime))), unread: it.unread, closed: it.closed };
+      return {
+        it: it, sev: it.sev, title: it.title, code: it.id,
+        status: it.closed ? 'Closed' : it.status,
+        owner: it.owner, alerts: it.alerts.length,
+        created: '12/12, ' + stamp(it.createdAt),
+        sla: (gameMode === 'learn' || it.closed) ? '—' : (it.slaMissed ? 'INCUMPLIDO' : fmtClock(Math.max(0, it.slaEnd - turnTime))),
+        unread: it.unread
+      };
     });
+    txt(rows.length + (rows.length === 1 ? ' incidente' : ' incidentes'), px + pw, fy + 14, { size: 9, color: C.text3, align: 'right' });
+    var ty = fy + 38;
+    var tw = pw;
+    var tableH = H - HUD_H - ty - 14 - 24;
     dataTable({
-      x: px, y: ty, w: pw, h: H - HUD_H - ty - 18, key: 'inc_table', rows: rows, rowH: 46, headH: 34,
+      x: px, y: ty, w: tw, h: tableH, key: 'inc_table', rows: rows, rowH: 46, headH: 32,
       selected: selectedId, rowId: function (r) { return r.it.id; },
       cols: [
-        { label: 'Severidad', w: 58, render: function (r, rx, ry) { sevBadge(rx, ry + 14, r.sev, { w: 40, h: 17 }); if (r.unread) { ctx.beginPath(); ctx.arc(rx + 46, ry + 15, 3, 0, Math.PI * 2); ctx.fillStyle = C.accent; ctx.fill(); } } },
-        { label: 'Incidente', w: pw - 622, render: function (r, rx, ry) { txt(r.title, rx, ry + 16, { size: 12, weight: r.unread ? 600 : 500, color: C.text, max: pw - 634 }); txt(r.code + ' · ' + r.alerts + ' alertas', rx, ry + 32, { size: 9, color: C.text3, mono: true }); } },
-        { label: 'Estado', w: 96, render: function (r, rx, ry) { txt(r.status === 'New' ? 'Nuevo' : (r.status === 'Active' ? 'Activo' : 'Cerrado'), rx, ry + 23, { size: 10.5, color: r.closed ? C.text3 : (r.status === 'New' ? C.accent2 : C.text2) }); } },
-        { label: 'Propietario', w: 104, render: function (r, rx, ry) { txt(r.owner, rx, ry + 23, { size: 10, color: r.owner === 'Sin asignar' ? C.text3 : C.text2, max: 96 }); } },
-        { label: 'Alertas', w: 60, render: function (r, rx, ry) { txt(String(r.alerts), rx, ry + 23, { size: 10.5, color: C.text2, align: 'center' }); } },
-        { label: 'Tácticas', w: 150, render: function (r, rx, ry) { txt(r.tactics.replace(/,/g, ' · '), rx, ry + 23, { size: 9.3, color: C.text3, max: 142 }); } },
-        { label: 'Creado', w: 70, render: function (r, rx, ry) { txt(r.created, rx, ry + 23, { size: 9.5, color: C.text3, mono: true }); } },
-        { label: 'SLA', w: 84, render: function (r, rx, ry) { txt(r.sla, rx, ry + 23, { size: 10, color: r.sla === 'INCUMPLIDO' ? C.high : (r.closed ? C.text3 : C.med), mono: true }); } }
+        { label: 'Severidad', w: 62, render: function (r, rx, ry) { sevBadge(rx, ry + 14, r.sev, { w: 42, h: 17 }); } },
+        { label: 'Id. de incidente', w: 108, render: function (r, rx, ry) { txt(r.code, rx, ry + 18, { size: 10, color: C.text2, mono: true }); if (r.sla !== '—') txt('SLA ' + r.sla, rx, ry + 32, { size: 8, color: r.sla === 'INCUMPLIDO' ? C.high : C.text3, mono: true }); } },
+        { label: 'Título', w: tw - 62 - 108 - 54 - 92 - 108, render: function (r, rx, ry) { txt(r.title, rx, ry + 16, { size: 11.5, weight: r.unread ? 600 : 500, color: C.text, max: tw - 62 - 108 - 54 - 92 - 108 - 8 }); txt(r.alerts + ' alertas · ' + (r.owner === 'Sin asignar' ? 'sin asignar' : r.owner), rx, ry + 32, { size: 8.5, color: C.text3, max: tw - 62 - 108 - 54 - 92 - 108 - 8 }); } },
+        { label: 'Alertas', w: 54, render: function (r, rx, ry) { txt(String(r.alerts), rx + 27, ry + 23, { size: 10.5, color: C.text2, align: 'center' }); } },
+        { label: 'Estado', w: 92, render: function (r, rx, ry) { var c = r.status === 'New' ? C.accent2 : (r.status === 'Active' ? C.med : C.text3); var lb = r.status === 'New' ? 'Nuevo' : (r.status === 'Active' ? 'Activo' : 'Cerrado'); ctx.beginPath(); ctx.arc(rx + 3, ry + 23, 3, 0, Math.PI * 2); ctx.fillStyle = c; ctx.fill(); txt(lb, rx + 12, ry + 23, { size: 10, color: c }); } },
+        { label: 'Creado', w: 108, render: function (r, rx, ry) { txt(r.created, rx, ry + 23, { size: 9, color: C.text3, mono: true, max: 102 }); } }
       ],
       onRow: function (r) { openIncident(r.it.id); },
       emptyText: 'No hay incidentes con este filtro.'
     });
+    txt(rows.length ? '1–' + rows.length + ' de ' + rows.length : '0 de 0', px + 6, ty + tableH + 15, { size: 9, color: C.text3 });
+    txt('Anterior', px + pw - 120, ty + tableH + 15, { size: 9, color: C.text3 });
+    txt('Siguiente', px + pw - 12, ty + tableH + 15, { size: 9, color: C.text3, align: 'right' });
   }
 
-  var incFilter = 'all';
+  var incSevFilter = 'all';
+  var incStatusFilter = 'all';
 
   function entityIcon(type) {
     return type === 'host' ? 'host' : (type === 'account' ? 'account' : (type === 'ip' ? 'ip' : (type === 'url' ? 'url' : (type === 'file' ? 'file' : 'process'))));
@@ -2995,37 +3386,139 @@
     return type === 'host' ? 'Dispositivo' : (type === 'account' ? 'Cuenta' : (type === 'ip' ? 'IP' : (type === 'url' ? 'URL' : (type === 'file' ? 'Archivo' : 'Proceso'))));
   }
 
+  function sevLabel(sev) {
+    if (sev === 'High') return 'Alta';
+    if (sev === 'Medium') return 'Media';
+    if (sev === 'Low') return 'Baja';
+    if (sev === 'Informational') return 'Informativa';
+    return sev;
+  }
+  function statusLabel(st) {
+    if (st === 'New') return 'Nuevo';
+    if (st === 'Active') return 'Activo';
+    if (st === 'Closed') return 'Cerrado';
+    return st;
+  }
+
   function drawIncidentDetail() {
     var inc = incById[selectedId];
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     if (!inc) { switchView('incidents'); return; }
     var px = x + 20, pw = cw - 40;
-    // breadcrumb
-    txt('Incidents', px, y + 18, { size: 10, color: C.accent2 });
-    txt('/', px + 52, y + 18, { size: 10, color: C.text3 });
-    txt(inc.id, px + 62, y + 18, { size: 10, color: C.text3, mono: true });
-    hit(px, y + 8, 50, 18, function () { switchView('incidents'); });
-    // title
-    sevBadge(px, y + 34, inc.sev, { w: 44, h: 20 });
-    txt(inc.title, px + 54, y + 44, { size: 17, weight: 650, color: C.text, max: pw - 200 });
-    txt('Microsoft Sentinel · ' + inc.id + ' · ' + inc.alerts.length + ' alertas', px + 54, y + 64, { size: 9.5, color: C.text3 });
-    // toolbar
-    var tby = y + 78;
-    var tbx = px;
-    var tool = [
-      { label: 'Tasks', icon: 'check', w: 74, fn: function () { modal = { kind: 'tasks', id: inc.id }; } },
-      { label: 'Activity log', icon: 'logs', w: 112, fn: function () { modal = { kind: 'activity', id: inc.id }; } },
-      { label: 'Logs', icon: 'search', w: 62, fn: function () { openLogsForIncident(inc); } },
-      { label: 'Investigate', icon: 'ti', w: 98, fn: function () { modal = { kind: 'graph', id: inc.id }; } }
+    // migas de pan
+    txt('Inicio', px, y + 11, { size: 9.5, color: C.text3 });
+    txt('›', px + 34, y + 11, { size: 9.5, color: C.text3 });
+    txt('Microsoft Sentinel', px + 44, y + 11, { size: 9.5, color: C.accent2 });
+    txt('›', px + 148, y + 11, { size: 9.5, color: C.text3 });
+    txt('Incidentes', px + 158, y + 11, { size: 9.5, color: C.accent2 });
+    hit(px, y + 2, 56, 18, function () { switchView('incidents'); });
+    hit(px + 148, y + 2, 140, 18, function () { switchView('incidents'); });
+    // título
+    sevBadge(px, y + 26, inc.sev, { w: 44, h: 20 });
+    txt(inc.title, px + 54, y + 37, { size: 17, weight: 650, color: C.text, max: pw - 210 });
+    txt('Id. de incidente ' + inc.id + ' · ' + inc.alerts.length + ' alertas · Microsoft Sentinel', px + 54, y + 57, { size: 9.5, color: C.text3 });
+    // barra de herramientas
+    var tby = y + 70;
+    button(px, tby, 96, 28, 'Actualizar', { kind: 'dark', icon: 'refresh', size: 10, onClick: function () {
+      sfx('click'); notify('ok', 'Incidente actualizado', 'Datos sincronizados con Microsoft Sentinel.', inc.id);
+    } });
+    button(px + 102, tby, 94, 28, 'Registros', { kind: 'dark', icon: 'logs', size: 10, onClick: function () { openLogsForIncident(inc); } });
+    button(px + 202, tby, 84, 28, 'Tareas', { kind: 'dark', icon: 'check', size: 10, onClick: function () { modal = { kind: 'tasks', id: inc.id }; } });
+    button(px + 292, tby, 146, 28, 'Registro de actividad', { kind: 'dark', icon: 'logs', size: 10, onClick: function () { modal = { kind: 'activity', id: inc.id }; } });
+    // panel izquierdo
+    var py = tby + 38;
+    var lw = 248, ph = H - HUD_H - py - 10;
+    panel(px, py, lw, ph, { fill: C.panel, stroke: C.border, r: 8 });
+    var tileW = (lw - 24 - 12) / 3;
+    var tiles = [
+      { label: 'Severidad', value: sevLabel(inc.sev), color: sevColor(inc.sev) },
+      { label: 'Estado', value: inc.closed ? 'Cerrado' : statusLabel(inc.status), color: inc.closed ? C.text3 : (inc.status === 'New' ? C.accent2 : C.med) },
+      { label: 'Propietario', value: inc.owner === 'Sin asignar' ? 'Sin asignar' : 'analista', color: inc.owner === 'Sin asignar' ? C.text3 : C.text }
     ];
-    for (var i = 0; i < tool.length; i++) {
-      button(tbx, tby, tool[i].w, 28, tool[i].label, { kind: 'dark', icon: tool[i].icon, size: 10.5, onClick: tool[i].fn });
-      tbx += tool[i].w + 6;
+    for (var t = 0; t < 3; t++) {
+      var tlx = px + 12 + t * (tileW + 6);
+      rrect(tlx, py + 10, tileW, 42, 4); ctx.fillStyle = whiteA(0.035); ctx.fill();
+      txt(tiles[t].value, tlx + 8, py + 26, { size: 9.5, weight: 600, color: tiles[t].color, max: tileW - 18 });
+      txt(tiles[t].label, tlx + 8, py + 40, { size: 7.8, color: C.text3, max: tileW - 14 });
+      ctx.beginPath();
+      ctx.moveTo(tlx + tileW - 14, py + 23); ctx.lineTo(tlx + tileW - 10, py + 27); ctx.lineTo(tlx + tileW - 14, py + 31);
+      ctx.strokeStyle = C.text3; ctx.lineWidth = 1.2; ctx.stroke();
     }
-    var iaW = 150;
-    button(tbx, tby, iaW, 28, 'Incident actions', { kind: 'dark', icon: 'chevron', size: 10.5, onClick: function () {
-      openMenu(tbx, tby + 32, 240, [
+    hit(px + 12, py + 10, tileW, 42, function () {
+      openMenu(px + 12, py + 56, 150, [{ label: 'Alta', value: 'High', color: C.high }, { label: 'Media', value: 'Medium', color: C.med }, { label: 'Baja', value: 'Low', color: C.low }], function (v) { inc.sev = v; });
+    });
+    hit(px + 18 + tileW, py + 10, tileW, 42, function () {
+      openMenu(px + 18 + tileW, py + 56, 160, [{ label: 'Nuevo', value: 'New' }, { label: 'Activo', value: 'Active' }, { label: 'Cerrado', value: 'Closed' }], function (v) {
+        if (v === 'Closed') openCloseModal(inc.id);
+        else { inc.status = v; inc.closed = false; }
+      });
+    });
+    hit(px + 24 + tileW * 2, py + 10, tileW, 42, function () {
+      openMenu(px + 24 + tileW * 2, py + 56, 200, [{ label: 'analista@nexoindustrial.com', value: 'analista' }, { label: 'Sin asignar', value: 'Sin asignar' }], function (v) { inc.owner = v === 'analista' ? 'analista.turno' : v; });
+    });
+    // Defender XDR
+    txt('Investigar en Microsoft Defender XDR', px + 14, py + 66, { size: 9.5, color: C.accent2, max: lw - 30 });
+    hit(px + 8, py + 56, lw - 16, 20, function () { modal = { kind: 'graph', id: inc.id }; });
+    // workspace + descripción
+    txt('Espacio de trabajo', px + 14, py + 86, { size: 8, color: C.text3 });
+    txt('nexo-soc-law', px + 14, py + 98, { size: 9.5, color: C.text2 });
+    txt('Descripción', px + 14, py + 116, { size: 8, color: C.text3 });
+    var descTxt = inc.desc || 'Sin descripción.';
+    if (descTxt.length > 150) descTxt = descTxt.slice(0, 147) + '…';
+    wrap(descTxt, px + 14, py + 128, lw - 28, { size: 9, color: C.text2, lineHeight: 12 });
+    // evidencia
+    divider(px + 14, py + 166, lw - 28, C.borderSoft);
+    txt('Evidencia', px + 14, py + 178, { size: 9, weight: 700, color: C.text2 });
+    var ev = [['12', 'Eventos'], [String(inc.alerts.length), 'Alertas'], ['0', 'Marcadores']];
+    var evw = (lw - 28 - 8) / 3;
+    for (var e = 0; e < 3; e++) {
+      var ex = px + 14 + e * (evw + 4);
+      rrect(ex, py + 188, evw, 34, 4); ctx.fillStyle = whiteA(0.03); ctx.fill();
+      txt(ev[e][0], ex + 7, py + 202, { size: 12, weight: 700, color: C.accent2 });
+      txt(ev[e][1], ex + 7, py + 215, { size: 7.6, color: C.text3 });
+      (function (k) {
+        hit(ex, py + 188, evw, 34, function () {
+          if (k === 'Alertas' || k === 'Eventos') { openLogsForIncident(inc); }
+        });
+      })(ev[e][1]);
+    }
+    // entidades
+    txt('Entidades (' + inc.entities.length + ')', px + 14, py + 240, { size: 9, weight: 700, color: C.text2 });
+    var shown = Math.min(4, inc.entities.length);
+    for (var en = 0; en < shown; en++) {
+      var ent = inc.entities[en];
+      var ey = py + 252 + en * 30;
+      var ehov = hovered(px + 8, ey, lw - 16, 28);
+      if (ehov) { rrect(px + 8, ey, lw - 16, 28, 4); ctx.fillStyle = whiteA(0.04); ctx.fill(); }
+      icon(entityIcon(ent.type), px + 14, ey + 7, 14, C.accent2);
+      txt(ent.name, px + 34, ey + 9, { size: 9.5, weight: 600, color: C.text, max: lw - 48 });
+      txt(entityLabel(ent.type), px + 34, ey + 21, { size: 7.6, color: C.text3 });
+      (function (entity) { hit(px + 8, ey, lw - 16, 28, function () { entitySel = entity; activeTab = 'entities'; }); })(ent);
+    }
+    var viewAllY = py + 252 + shown * 30;
+    txt('Ver todas (' + inc.entities.length + ')', px + 34, viewAllY + 9, { size: 8.5, color: C.accent2 });
+    if (inc.entities.length > 4) hit(px + 8, viewAllY, lw - 16, 22, function () { activeTab = 'entities'; });
+    // tácticas
+    var tacY = viewAllY + 24;
+    txt('Tácticas y técnicas', px + 14, tacY, { size: 8.5, color: C.text3 });
+    var tacs = String(inc.tactics || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    var tx2 = px + 14, ty2 = tacY + 12;
+    for (var ti = 0; ti < tacs.length && ti < 3; ti++) {
+      var tw2 = ctx.measureText(tacs[ti]).width + 12;
+      if (tx2 + tw2 > px + lw - 14) break;
+      rrect(tx2, ty2, tw2, 17, 3); ctx.fillStyle = 'rgba(61,155,253,0.10)'; ctx.fill();
+      txt(tacs[ti], tx2 + 6, ty2 + 9, { size: 7.8, color: C.accent2 });
+      tx2 += tw2 + 4;
+    }
+    txt(String(inc.techniques || ''), px + 14, ty2 + 28, { size: 7.6, color: C.text3, max: lw - 28 });
+    // botón investigar
+    button(px + 12, py + ph - 38, lw - 24, 28, 'Investigar', { kind: 'primary', icon: 'ti', size: 10.5, onClick: function () { modal = { kind: 'graph', id: inc.id }; } });
+    // pestañas
+    var tx = px + lw + 12, tw = pw - lw - 12;
+    tabBar(tx, py, [{ id: 'overview', label: 'Información general' }, { id: 'entities', label: 'Entidades' }], activeTab, function (id) { activeTab = id; }, { h: 30 });
+    button(tx + tw - 152, py + 1, 152, 28, 'Acciones del incidente', { kind: 'primary', icon: 'chevron', size: 9.5, onClick: function () {
+      openMenu(tx + tw - 240, py + 34, 240, [
         { label: 'Ejecutar playbook', value: 'pb' },
         { label: 'Crear regla de automatización', value: 'ar', sub: 'N/A' },
         { label: 'Crear equipo en Teams', value: 'teams' },
@@ -3033,132 +3526,90 @@
       ], function (v) {
         if (v === 'pb') openPlaybookModal(inc.id);
         else if (v === 'close') openCloseModal(inc.id);
-        else if (v === 'teams') notify('ok', 'Equipo creado en Teams', 'SOC-Tier1 · ' + inc.id, inc.id);
-        else notify('Medium', 'Automación no disponible', 'Las reglas de automatización se ven en Automation.', inc.id);
-      }, 'INCIDENT ACTIONS');
+        else if (v === 'teams') notify('ok', 'Equipo creado en Teams', 'SOC-Tier1 · incidente ' + inc.id, inc.id);
+        else notify('Medium', 'Automatización', 'Las reglas se administran en Automatización.', inc.id);
+      }, 'ACCIONES DEL INCIDENTE');
     } });
-    // estado/derecha
-    var owned = inc.owner !== 'Sin asignar';
-    txt(owned ? 'Propietario: ' + inc.owner : 'Sin propietario', px + pw, tby + 14, { size: 10, color: C.text3, align: 'right' });
-    // panel izq
-    var py = tby + 42;
-    var lw = 238;
-    panel(px, py, lw, H - HUD_H - py - 16, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Detalles', px + 14, py + 20, { size: 11, weight: 700, color: C.text2 });
-    txt('Owner', px + 14, py + 44, { size: 9, weight: 600, color: C.text3 });
-    txt(inc.owner, px + 14, py + 59, { size: 11, color: C.text, max: lw - 28 });
-    hit(px + 8, py + 48, lw - 16, 20, function () { openMenu(px + 14, py + 62, 200, [{ label: 'analista.turno', value: 'analista.turno' }, { label: 'Sin asignar', value: 'Sin asignar' }], function (v) { inc.owner = v; }); });
-    txt('Status', px + 14, py + 84, { size: 9, weight: 600, color: C.text3 });
-    txt(inc.closed ? 'Closed' : inc.status, px + 14, py + 99, { size: 11, color: inc.closed ? C.text3 : C.accent2 });
-    hit(px + 8, py + 88, lw - 16, 20, function () {
-      openMenu(px + 14, py + 102, 190, [{ label: 'New', value: 'New' }, { label: 'Active', value: 'Active' }, { label: 'Closed', value: 'Closed' }], function (v) {
-        if (v === 'Closed') openCloseModal(inc.id);
-        else { inc.status = v; inc.closed = false; }
-      });
-    });
-    txt('Severity', px + 14, py + 124, { size: 9, weight: 600, color: C.text3 });
-    sevBadge(px + 14, py + 134, inc.sev, { w: 42 });
-    hit(px + 8, py + 130, lw - 16, 22, function () {
-      openMenu(px + 14, py + 154, 180, [{ label: 'High', value: 'High', color: C.high }, { label: 'Medium', value: 'Medium', color: C.med }, { label: 'Low', value: 'Low', color: C.low }], function (v) { inc.sev = v; });
-    });
-    divider(px + 14, py + 168, lw - 28, C.borderSoft);
-    txt('Evidence', px + 14, py + 186, { size: 10, weight: 700, color: C.text2 });
-    var ev = [['Events', '12', 'logs'], ['Alerts', String(inc.alerts.length), 'alert'], ['Bookmarks', '0', 'ti']];
-    var evx = px + 14;
-    for (var e = 0; e < ev.length; e++) {
-      rrect(evx, py + 198, (lw - 28 - 8) / 3, 38, 5); ctx.fillStyle = 'rgba(255,255,255,0.035)'; ctx.fill();
-      txt(ev[e][1], evx + 8, py + 212, { size: 12, weight: 700, color: C.accent2 });
-      txt(ev[e][0], evx + 8, py + 226, { size: 8.5, color: C.text3 });
-      (function (kind) {
-        hit(evx, py + 198, (lw - 28 - 8) / 3, 38, function () {
-          if (kind === 'logs') { openLogsForIncident(inc); }
-          else if (kind === 'alert') { activeTab = 'overview'; }
-        });
-      })(ev[e][0]);
-      evx += (lw - 28 - 8) / 3 + 4;
-    }
-    txt('Entities (' + inc.entities.length + ')', px + 14, py + 260, { size: 10, weight: 700, color: C.text2 });
-    var ey = py + 274;
-    for (var en = 0; en < inc.entities.length; en++) {
-      var ent = inc.entities[en];
-      var ehov = hovered(px + 8, ey, lw - 16, 38);
-      if (ehov) { rrect(px + 8, ey, lw - 16, 38, 4); ctx.fillStyle = 'rgba(255,255,255,0.04)'; ctx.fill(); }
-      icon(entityIcon(ent.type), px + 14, ey + 10, 16, C.accent2);
-      txt(ent.name, px + 38, ey + 13, { size: 10.5, weight: 600, color: C.text, max: lw - 52 });
-      txt(entityLabel(ent.type), px + 38, ey + 27, { size: 8.5, color: C.text3 });
-      (function (entity) { hit(px + 8, ey, lw - 16, 38, function () { entitySel = entity; activeTab = 'entities'; }); })(ent);
-      ey += 40;
-    }
-    // tabs
-    var tx = px + lw + 16, tw = pw - lw - 16;
-    tabBar(tx, py, [{ id: 'overview', label: 'Overview' }, { id: 'entities', label: 'Entities' }], activeTab, function (id) { activeTab = id; }, { h: 30 });
-    var cy = py + 38, chh = H - HUD_H - cy - 16;
+    var cy = py + 40, chh = H - HUD_H - cy - 10;
     if (activeTab === 'overview') drawIncidentOverview(inc, tx, cy, tw, chh);
     else drawIncidentEntities(inc, tx, cy, tw, chh);
   }
 
   function drawIncidentOverview(inc, x, y, w, h) {
-    var lw = w * 0.56;
-    panel(x, y, lw, h, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Historia del ataque', x + 14, y + 20, { size: 11.5, weight: 700, color: C.text });
-    txt('Incident timeline', x + 148, y + 20, { size: 9.5, color: C.text3 });
-    var ty = y + 42;
+    var lw = Math.round(w * 0.52);
+    var rw = w - lw - 10;
+    var th = Math.round(h * 0.62);
+    panel(x, y, lw, th, { fill: C.panel, stroke: C.border, r: 8 });
+    txt('Cronología del incidente', x + 14, y + 20, { size: 11.5, weight: 700, color: C.text });
+    var ty = y + 38;
     for (var i = 0; i < inc.timeline.length; i++) {
       var it = inc.timeline[i];
-      var iy = ty + i * 54;
-      if (iy + 40 > y + h) break;
+      var iy = ty + i * 60;
+      if (iy + 54 > y + th) break;
       if (i < inc.timeline.length - 1) {
-        ctx.beginPath(); ctx.moveTo(x + 30, iy + 22); ctx.lineTo(x + 30, iy + 54);
-        ctx.strokeStyle = 'rgba(255,255,255,0.10)'; ctx.lineWidth = 1; ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x + 22, iy + 30); ctx.lineTo(x + 22, iy + 60);
+        ctx.strokeStyle = whiteA(0.09); ctx.lineWidth = 1; ctx.stroke();
       }
-      ctx.beginPath(); ctx.arc(x + 30, iy + 14, 8, 0, Math.PI * 2);
-      ctx.fillStyle = it.k === 'alert' ? 'rgba(242,84,91,0.16)' : 'rgba(61,155,253,0.12)'; ctx.fill();
-      icon(it.k === 'alert' ? 'alert' : (it.k === 'mail' ? 'mail' : (it.k === 'ip' ? 'ip' : (it.k === 'proc' ? 'process' : (it.k === 'file' ? 'file' : 'logs')))), x + 24, iy + 8, 12, it.k === 'alert' ? C.high : C.accent2);
-      txt(it.t, x + 46, iy + 10, { size: 9.5, weight: 700, color: C.text3, mono: true });
-      txt(it.title, x + 82, iy + 10, { size: 11, weight: 600, color: C.text, max: lw - 100 });
-      txt(it.text, x + 46, iy + 26, { size: 9.3, color: C.text3, max: lw - 66 });
+      txt(it.t, x + 14, iy + 10, { size: 8.5, weight: 700, color: C.text3, mono: true });
+      ctx.fillStyle = it.k === 'alert' ? C.high : C.accent;
+      rrect(x + 46, iy + 5, 3, 34, 1.5); ctx.fill();
+      txt(it.title, x + 56, iy + 12, { size: 10.2, weight: 600, color: C.text, max: lw - 70 });
+      txt(it.text, x + 56, iy + 26, { size: 8.3, color: C.text3, max: lw - 70 });
+      if (it.k === 'alert') { rrect(x + 56, iy + 34, 38, 13, 2); ctx.fillStyle = 'rgba(242,84,91,0.14)'; ctx.fill(); txt('Alerta', x + 61, iy + 40, { size: 7, color: C.high }); }
     }
-    var cy = ty + inc.timeline.length * 54 + 6;
-    if (cy < y + h - 74) {
-      divider(x + 14, cy, lw - 28, C.borderSoft);
-      txt('Evidencia adjunta', x + 14, cy + 16, { size: 9.5, weight: 700, color: C.text3 });
-      txt('12 eventos · 3 alertas · 0 bookmarks', x + 14, cy + 32, { size: 10, color: C.text2 });
-      button(x + lw - 150, cy + 20, 136, 26, 'Abrir en Logs', { kind: 'dark', icon: 'logs', size: 10, onClick: function () { openLogsForIncident(inc); } });
+    // similares
+    var sy = y + th + 10, sh = h - th - 10;
+    if (sh > 70) {
+      panel(x, sy, lw, sh, { fill: C.panel, stroke: C.border, r: 8 });
+      txt('Incidentes similares', x + 14, sy + 18, { size: 10.5, weight: 700, color: C.text });
+      var others = incidents.filter(function (o) { return o.id !== inc.id; }).slice(0, 3);
+      if (!others.length) txt('Sin incidentes previos en el turno.', x + 14, sy + 40, { size: 9, color: C.text3 });
+      var headY = sy + 30;
+      if (others.length) {
+        txt('Severidad', x + 14, headY + 9, { size: 7.6, color: C.text3 });
+        txt('Id.', x + 66, headY + 9, { size: 7.6, color: C.text3 });
+        txt('Título', x + 108, headY + 9, { size: 7.6, color: C.text3 });
+      }
+      for (var o = 0; o < others.length; o++) {
+        var oy = sy + 44 + o * 30;
+        sevBadge(x + 14, oy + 3, others[o].sev, { w: 40, h: 15 });
+        txt(others[o].id, x + 66, oy + 10, { size: 8.5, color: C.text2, mono: true });
+        txt(others[o].title, x + 108, oy + 10, { size: 8.5, color: C.text2, max: lw - 122 });
+        (function (oid) { hit(x + 8, oy, lw - 16, 26, function () { openIncident(oid); }); })(others[o].id);
+      }
     }
-    // insights
-    var rx = x + lw + 12, rw = w - lw - 12;
-    var ih = Math.min(h, 216);
-    panel(rx, y, rw, ih, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Top insights', rx + 14, y + 20, { size: 11.5, weight: 700, color: C.text });
-    txt('Security researchers', rx + 104, y + 20, { size: 9, color: C.text3 });
+    // entidades
+    var eh = Math.round(h * 0.46);
+    panel(x + lw + 10, y, rw, eh, { fill: C.panel, stroke: C.border, r: 8 });
+    txt('Entidades', x + lw + 24, y + 20, { size: 11.5, weight: 700, color: C.text });
+    txt('Tipo: Todas', x + lw + 10 + rw - 14, y + 20, { size: 8.5, color: C.text3, align: 'right' });
+    var ex2 = x + lw + 24, ey2 = y + 38;
+    for (var en = 0; en < Math.min(4, inc.entities.length); en++) {
+      var ent = inc.entities[en];
+      var rowY = ey2 + en * 38;
+      icon(entityIcon(ent.type), ex2, rowY + 6, 15, C.accent2);
+      txt(ent.name, ex2 + 22, rowY + 8, { size: 9.5, weight: 600, color: C.text, max: rw - 50 });
+      txt(entityLabel(ent.type), ex2 + 22, rowY + 21, { size: 7.6, color: C.text3 });
+      (function (entity) { hit(ex2 - 6, rowY, rw - 20, 32, function () { entitySel = entity; activeTab = 'entities'; }); })(ent);
+    }
+    txt('Ver todas', ex2, ey2 + Math.min(4, inc.entities.length) * 38 + 8, { size: 8.5, color: C.accent2 });
+    // conclusiones
+    var iy2 = y + eh + 10, ih = h - eh - 10;
+    panel(x + lw + 10, iy2, rw, ih, { fill: C.panel, stroke: C.border, r: 8 });
+    txt('Conclusiones principales', x + lw + 24, iy2 + 18, { size: 10.5, weight: 700, color: C.text });
     for (var q = 0; q < inc.insights.length; q++) {
       var ins = inc.insights[q];
-      var iy2 = y + 38 + q * 58;
-      if (iy2 + 50 > y + ih) break;
-      txt(ins.title, rx + 14, iy2 + 8, { size: 10.2, weight: 600, color: C.text, max: rw - 44 });
-      txt(ins.text, rx + 14, iy2 + 24, { size: 9.2, color: C.text3, max: rw - 32 });
-      icon('logs', rx + rw - 26, iy2 + 1, 14, C.accent2);
+      var qy = iy2 + 34 + q * 50;
+      if (qy + 44 > iy2 + ih) break;
+      txt(ins.title, x + lw + 24, qy + 8, { size: 9.2, weight: 600, color: C.text, max: rw - 46 });
+      txt(ins.text, x + lw + 24, qy + 22, { size: 8.2, color: C.text3, max: rw - 40 });
+      icon('logs', x + lw + 10 + rw - 24, qy + 2, 12, C.accent2);
       (function (qq) {
-        hit(rx + 14, iy2, rw - 28, 40, function () {
+        hit(x + lw + 18, qy, rw - 24, 40, function () {
           var query = queryById(qq);
           if (query) { logQuery = query.query; logQueryId = qq; view = 'logs'; executeQuery(query.query, qq); }
         });
       })(ins.q);
-    }
-    // similar
-    var sy = y + ih + 10, sh = h - ih - 10;
-    if (sh > 80) {
-      panel(rx, sy, rw, sh, { fill: C.panel, stroke: C.border, r: 8 });
-      txt('Incidentes similares', rx + 14, sy + 18, { size: 10.5, weight: 700, color: C.text });
-      var others = incidents.filter(function (o) { return o.id !== inc.id; }).slice(0, 3);
-      if (!others.length) txt('Sin incidentes previos en el turno.', rx + 14, sy + 40, { size: 9.5, color: C.text3 });
-      for (var o = 0; o < others.length; o++) {
-        var oy = sy + 34 + o * 30;
-        sevBadge(rx + 14, oy + 3, others[o].sev, { w: 34, h: 15 });
-        txt(others[o].id, rx + 54, oy + 10, { size: 9, color: C.text3, mono: true });
-        txt(others[o].title, rx + 130, oy + 10, { size: 9.2, color: C.text2, max: rw - 144 });
-        (function (oid) { hit(rx + 8, oy, rw - 16, 24, function () { openIncident(oid); }); })(others[o].id);
-      }
     }
   }
 
@@ -3168,7 +3619,7 @@
     var lw = w * 0.62;
     panel(x, y, lw, h, { fill: C.panel, stroke: C.border, r: 8 });
     txt('Entidades del incidente', x + 14, y + 20, { size: 11.5, weight: 700, color: C.text });
-    txt('Microsoft Sentinel entities', x + 158, y + 20, { size: 9, color: C.text3 });
+    txt(String(rows.length), x + lw - 16, y + 20, { size: 10, color: C.text3, align: 'right' });
     for (var i = 0; i < rows.length; i++) {
       var r = rows[i];
       var ry = y + 38 + i * 44;
@@ -3177,7 +3628,6 @@
       icon(entityIcon(r.type), x + 16, ry + 12, 16, C.accent2);
       txt(r.name, x + 40, ry + 15, { size: 10.5, weight: 600, color: C.text, max: lw - 56 });
       txt(entityLabel(r.type), x + 40, ry + 29, { size: 8.5, color: C.text3 });
-      txt('Riesgo alto', x + lw - 16, ry + 21, { size: 9, color: C.high, align: 'right' });
       (function (ent) { hit(x + 8, ry, lw - 16, 40, function () { entitySel = ent; }); })(r);
     }
     var rx = x + lw + 12, rw = w - lw - 12;
@@ -3185,9 +3635,9 @@
     if (!sel) return;
     icon(entityIcon(sel.type), rx + 16, y + 16, 22, C.accent2);
     txt(sel.name, rx + 46, y + 26, { size: 13, weight: 700, color: C.text, max: rw - 60 });
-    txt(entityLabel(sel.type) + ' · Entity page', rx + 46, y + 42, { size: 9, color: C.text3 });
+    txt(entityLabel(sel.type) + ' · Microsoft Sentinel', rx + 46, y + 42, { size: 9, color: C.text3 });
     divider(rx + 14, y + 58, rw - 28, C.borderSoft);
-    txt('Info', rx + 16, y + 76, { size: 10, weight: 700, color: C.text2 });
+    txt('Información', rx + 16, y + 76, { size: 10, weight: 700, color: C.text2 });
     var yy = y + 94;
     for (var k in sel.props) {
       if (!sel.props.hasOwnProperty(k)) continue;
@@ -3196,14 +3646,14 @@
       yy += 36;
     }
     divider(rx + 14, yy + 4, rw - 28, C.borderSoft);
-    txt('Timeline', rx + 16, yy + 22, { size: 10, weight: 700, color: C.text2 });
+    txt('Cronología', rx + 16, yy + 22, { size: 10, weight: 700, color: C.text2 });
     var tl = ['Alerta asociada · ' + stamp(inc.createdAt), 'Actividad detectada en el incidente', 'Última actualización hace 2 min'];
     for (var t = 0; t < tl.length; t++) {
       txt('• ' + tl[t], rx + 16, yy + 42 + t * 18, { size: 9.2, color: C.text3, max: rw - 32 });
     }
-    button(rx + 16, yy + 112, rw - 32, 28, 'Ver en Logs', { kind: 'dark', icon: 'logs', size: 10, onClick: function () { openLogsForIncident(inc); } });
+    button(rx + 16, yy + 108, rw - 32, 28, 'Ver detalles completos', { kind: 'primary', size: 9.5, onClick: function () { modal = { kind: 'graph', id: inc.id }; } });
+    button(rx + 16, yy + 142, rw - 32, 28, 'Ver en Registros', { kind: 'dark', icon: 'logs', size: 9.5, onClick: function () { openLogsForIncident(inc); } });
   }
-
   /* ============================================================
      LOGS, AUTOMATION, ANALYTICS, HUNTING, CONECTORES, TI, SETTINGS, INFORME
      ============================================================ */
@@ -3250,7 +3700,7 @@
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 18, pw = cw - 36;
     var hy = y + 16;
-    txt('Logs', px, hy + 6, { size: 21, weight: 650, color: C.text });
+    txt('Registros', px, hy + 6, { size: 21, weight: 650, color: C.text });
     txt('nexo-soc-law · Log Analytics · KQL', px, hy + 28, { size: 10.5, color: C.text3 });
     var gi = guideIncident();
     if (gi && !gi.closed) {
@@ -3265,7 +3715,7 @@
     // schema
     var sw = 208;
     panel(px, by, sw, H - HUD_H - by - 14, { fill: C.panel, stroke: C.border, r: 8 });
-    txt('Esquema y filtros', px + 12, by + 18, { size: 10.5, weight: 700, color: C.text2 });
+    txt('Tablas', px + 12, by + 18, { size: 10.5, weight: 700, color: C.text2 });
     var tableNames = Object.keys(LOGDB).filter(function (k) { return k !== 'SecurityIncident'; });
     tableNames.push('SecurityIncident');
     tableNames.sort();
@@ -3282,7 +3732,7 @@
       var tty = ty0 + t * 24 - tsc;
       if (tty > by + H) break;
       var hovT = hovered(px + 4, tty, sw - 8, 24);
-      if (hovT) { rrect(px + 4, tty, sw - 8, 22, 3); ctx.fillStyle = 'rgba(255,255,255,0.04)'; ctx.fill(); }
+      if (hovT) { rrect(px + 4, tty, sw - 8, 22, 3); ctx.fillStyle = whiteA(0.04); ctx.fill(); }
       var rowsN = tname === 'SecurityIncident' ? incidents.length : (LOGDB[tname] || []).length;
       txt(tname, px + 12, tty + 11, { size: 9.3, color: C.text2, mono: true, max: sw - 50 });
       txt(String(rowsN), px + sw - 12, tty + 11, { size: 8.5, color: C.text3, align: 'right' });
@@ -3306,13 +3756,13 @@
     txt('Nueva consulta', mx + 130, by + 13, { size: 10.5, weight: 600, color: C.text });
     txt('Consultas guardadas', mx + 226, by + 13, { size: 10.5, color: C.text3 });
     hit(mx + 214, by + 2, 120, 24, function () { switchView('hunting'); });
-    button(mx + mw - 196, by, 92, 26, 'Guardar', { kind: 'dark', icon: 'file', size: 9.5, onClick: function () { notify('ok', 'Consulta guardada', 'Disponible en Hunting → Queries.', guideId); } });
+    button(mx + mw - 196, by, 92, 26, 'Guardar', { kind: 'dark', icon: 'file', size: 9.5, onClick: function () { notify('ok', 'Consulta guardada', 'Disponible en Búsqueda → Consultas.', guideId); } });
     button(mx + mw - 98, by, 98, 26, 'Ejecutar', { kind: 'primary', icon: 'play', size: 10, onClick: function () { executeQuery(logQuery, logQueryId); } });
     // editor
     var edY = by + 34, edH = 104;
-    panel(mx, edY, mw, edH, { fill: '#0a1017', stroke: editorFocused ? 'rgba(61,155,253,0.6)' : C.border, r: 6 });
+    panel(mx, edY, mw, edH, { fill: C.editor, stroke: editorFocused ? 'rgba(61,155,253,0.6)' : C.border, r: 6 });
     // gutter
-    ctx.fillStyle = 'rgba(255,255,255,0.025)';
+    ctx.fillStyle = whiteA(0.025);
     ctx.fillRect(mx + 1, edY + 1, 34, edH - 2);
     var lines = logQuery.split('\n');
     var lh = 16.5;
@@ -3345,7 +3795,7 @@
     });
     // chips consultas
     var cy3 = edY + edH + 6;
-    txt('Consultas sugeridas:', mx, cy3 + 11, { size: 9, color: C.text3 });
+    txt('Consultas de ejemplo:', mx, cy3 + 11, { size: 9, color: C.text3 });
     var cx4 = mx + 112;
     var sugg = suggestedQueries();
     for (var sq = 0; sq < sugg.length && sq < 4; sq++) {
@@ -3356,7 +3806,7 @@
       if (cx4 + qw > mx + mw) break;
       var hovQ = hovered(cx4, cy3, qw, 22);
       rrect(cx4, cy3, qw, 22, 11);
-      ctx.fillStyle = hovQ ? 'rgba(61,155,253,0.18)' : 'rgba(255,255,255,0.05)'; ctx.fill();
+      ctx.fillStyle = hovQ ? 'rgba(61,155,253,0.18)' : whiteA(0.05); ctx.fill();
       txt(label, cx4 + 11, cy3 + 11, { size: 9.5, color: hovQ ? C.accent2 : C.text2, max: qw - 20 });
       (function (qq) {
         hit(cx4, cy3, qw, 22, function () {
@@ -3401,10 +3851,10 @@
       if (m.index > last) tokens.push({ text: line.slice(last, m.index), c: C.text2 });
       var tok = m[0], color = C.text2;
       if (m[1]) color = C.text3;
-      else if (m[2]) color = '#f5a623';
-      else if (m[3]) color = '#7cc4ff';
+      else if (m[2]) color = C.med;
+      else if (m[3]) color = C.accent2;
       else if (m[5]) color = C.accent2;
-      else if (m[6]) color = '#b48cff';
+      else if (m[6]) color = C.purple;
       else if (m[4]) color = C.text;
       tokens.push({ text: tok, c: color });
       last = m.index + tok.length;
@@ -3434,7 +3884,7 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Automation', 'SOAR de Microsoft Sentinel · automatización y playbooks (Azure Logic Apps)', function () {
+    var yy = pageHeader(px, y + 14, 'Automatización', 'SOAR de Microsoft Sentinel · reglas de automatización y playbooks (Azure Logic Apps)', function () {
       button(px + pw - 150, y + 22, 150, 30, '+ Crear playbook', { kind: 'primary', icon: 'plus', size: 10.5, onClick: function () { notify('Medium', 'Galería de contenido', 'Los playbooks de este turno son los 16 preinstalados de Content hub.', null); } });
     });
     tabBar(px, yy, [{ id: 'rules', label: 'Reglas de automatización', w: 196 }, { id: 'playbooks', label: 'Playbooks', w: 106 }], activeTab, function (id) { activeTab = id; }, { h: 32 });
@@ -3448,7 +3898,7 @@
           { key: 'name', label: 'Regla', w: pw * 0.30, render: function (r, rx, ry) { txt(r.name, rx, ry + 18, { size: 10.8, weight: 600, color: C.text, max: pw * 0.30 - 12 }); txt(r.conditions, rx, ry + 34, { size: 9, color: C.text3, max: pw * 0.30 - 12 }); } },
           { key: 'trigger', label: 'Desencadenador', w: pw * 0.22, value: function (r) { return r.trigger; }, size: 9.5 },
           { key: 'actions', label: 'Acciones', w: pw * 0.26, render: function (r, rx, ry) { txt(r.actions, rx, ry + 26, { size: 9.3, color: C.text2, max: pw * 0.26 - 10 }); } },
-          { key: 'status', label: 'Estado', w: 80, render: function (r, rx, ry) { chip(rx, ry + 17, r.status, r.status === 'Enabled' ? C.ok : C.text3, { bg: r.status === 'Enabled' ? 'rgba(61,220,151,0.12)' : 'rgba(255,255,255,0.05)', size: 9 }); } }
+          { key: 'status', label: 'Estado', w: 80, render: function (r, rx, ry) { chip(rx, ry + 17, r.status, r.status === 'Enabled' ? C.ok : C.text3, { bg: r.status === 'Enabled' ? 'rgba(61,220,151,0.12)' : whiteA(0.05), size: 9 }); } }
         ]
       });
       return;
@@ -3461,7 +3911,7 @@
     for (var f = 0; f < filters.length; f++) {
       var on = playbookFilter === filters[f][0];
       var fw = ctx.measureText(filters[f][1]).width + 22;
-      rrect(fx, filterY, fw, 24, 12); ctx.fillStyle = on ? 'rgba(61,155,253,0.16)' : 'rgba(255,255,255,0.04)'; ctx.fill();
+      rrect(fx, filterY, fw, 24, 12); ctx.fillStyle = on ? 'rgba(61,155,253,0.16)' : whiteA(0.04); ctx.fill();
       txt(filters[f][1], fx + fw / 2, filterY + 12, { size: 9.5, color: on ? C.accent2 : C.text3, align: 'center' });
       (function (val) { hit(fx, filterY, fw, 24, function () { playbookFilter = val; }); })(filters[f][0]);
       fx += fw + 6;
@@ -3495,7 +3945,7 @@
       var on2 = selectedPlaybook === pb.id;
       var hov2 = hovered(px + 6, ry2, lw - 12, rh2 - 2);
       if (on2) { rrect(px + 6, ry2, lw - 12, rh2 - 4, 4); ctx.fillStyle = 'rgba(61,155,253,0.10)'; ctx.fill(); }
-      else if (hov2) { rrect(px + 6, ry2, lw - 12, rh2 - 4, 4); ctx.fillStyle = 'rgba(255,255,255,0.04)'; ctx.fill(); }
+      else if (hov2) { rrect(px + 6, ry2, lw - 12, rh2 - 4, 4); ctx.fillStyle = whiteA(0.04); ctx.fill(); }
       icon(pb.effect === 'contain' ? 'shield' : (pb.effect === 'hardening' ? 'settings' : (pb.effect === 'notify' ? 'bell' : 'automation')), px + 14, ry2 + 12, 16, C.accent2);
       txt(pb.name, px + 38, ry2 + 15, { size: 10.2, weight: 600, color: C.text, max: lw - 58 });
       txt(pb.category + ' · ' + pb.product, px + 38, ry2 + 30, { size: 8.5, color: C.text3, max: lw - 58 });
@@ -3514,7 +3964,7 @@
     txt(pb.name, x + 28, y + 10, { size: 13.5, weight: 700, color: C.text, max: w - 40 });
     txt(pb.product, x + 28, y + 28, { size: 9.5, color: C.text3, max: w - 40 });
     var catColor = pb.category === 'Contención' ? C.high : (pb.category === 'Remediación' ? C.med : C.accent2);
-    chip(x, y + 40, pb.category, catColor, { bg: 'rgba(255,255,255,0.05)', size: 9 });
+    chip(x, y + 40, pb.category, catColor, { bg: whiteA(0.05), size: 9 });
     chiptext(pb.trigger || 'Microsoft Sentinel incident', x + 106, y + 49, C.text3);
     wrap(pb.desc, x, y + 74, w, { size: 10.2, color: C.text2, lineHeight: 15 });
     // flujo
@@ -3540,7 +3990,7 @@
   }
   function drawFlowNode(x, y, w, title, sub, kind, state) {
     var h = 42;
-    panel(x, y, w, h, { fill: kind === 'trigger' ? 'rgba(61,155,253,0.10)' : '#0d1621', stroke: kind === 'trigger' ? 'rgba(61,155,253,0.45)' : C.borderSoft, r: 6 });
+    panel(x, y, w, h, { fill: kind === 'trigger' ? 'rgba(61,155,253,0.10)' : C.panel, stroke: kind === 'trigger' ? 'rgba(61,155,253,0.45)' : C.borderSoft, r: 6 });
     ctx.fillStyle = kind === 'trigger' ? C.accent : C.accentDeep;
     rrect(x, y, 4, h, 2); ctx.fill();
     icon(kind === 'trigger' ? 'automation' : 'check', x + 12, y + 12, 16, kind === 'trigger' ? C.accent2 : C.text3);
@@ -3559,7 +4009,7 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Analytics', 'Reglas de detección que generan las alertas e incidentes del SIEM', function () {
+    var yy = pageHeader(px, y + 14, 'Análisis', 'Reglas de detección que generan las alertas e incidentes del SIEM', function () {
       button(px + pw - 168, y + 22, 168, 30, '+ Crear regla programada', { kind: 'primary', icon: 'plus', size: 10, onClick: function () { notify('Medium', 'Regla de detección', 'Las reglas activas provienen de Content hub (Microsoft Sentinel Solutions).', null); } });
     });
     var lw = pw * 0.55;
@@ -3570,7 +4020,7 @@
       cols: [
         { key: 'sev', label: 'Sev.', w: 46, render: function (r, rx, ry) { sevBadge(rx, ry + 14, r.sev, { w: 38, h: 16 }); } },
         { key: 'name', label: 'Regla', w: lw - 46 - 78 - 12, render: function (r, rx, ry) { txt(r.name, rx, ry + 16, { size: 10.2, weight: 600, color: C.text, max: lw - 150 }); txt(r.id + ' · ' + r.tactics + ' · ' + r.freq, rx, ry + 31, { size: 8.6, color: C.text3, max: lw - 150 }); } },
-        { key: 'status', label: 'Estado', w: 78, render: function (r, rx, ry) { statusDot(rx + 4, ry + 23, r.status === 'Enabled', r.status === 'Enabled' ? 'On' : 'Off', r.status === 'Enabled' ? C.ok : C.text3); } }
+        { key: 'status', label: 'Estado', w: 78, render: function (r, rx, ry) { statusDot(rx + 4, ry + 23, r.status === 'Enabled', r.status === 'Enabled' ? 'Habilitada' : 'Deshabilitada', r.status === 'Enabled' ? C.ok : C.text3); } }
       ],
       onRow: function (r) { selectedRule = r.id; }
     });
@@ -3584,7 +4034,7 @@
     sevBadge(rx0 + 16, yy + 54, rule.sev, { w: 38 });
     chip(rx0 + 62, yy + 55, rule.status, rule.status === 'Enabled' ? C.ok : C.text3, { size: 9 });
     txt('Consulta de la regla', rx0 + 16, yy + 90, { size: 9, weight: 700, color: C.text2 });
-    panel(rx0 + 16, yy + 100, rw - 32, 118, { fill: '#0a1017', stroke: C.borderSoft, r: 5 });
+    panel(rx0 + 16, yy + 100, rw - 32, 118, { fill: C.editor, stroke: C.borderSoft, r: 5 });
     var qlines = rule.query.split(' | ');
     var qy = yy + 116;
     for (var ql = 0; ql < qlines.length; ql++) {
@@ -3602,7 +4052,7 @@
       for (var k = 0; k < QUERIES.length; k++) if (QUERIES[k].name.toLowerCase().indexOf('alert') >= 0) q = QUERIES[k];
       view = 'logs'; ensureDefaultLogQuery(); notify('ok', 'Simulación de regla', 'Ejecutada sobre los últimos 24 h · 3 coincidencias.', null);
     } });
-    button(rx0 + 16, yy + 396, rw - 32, 30, 'Ver en Logs', { kind: 'ghost', icon: 'logs', size: 10, color: C.accent2, onClick: function () { view = 'logs'; ensureDefaultLogQuery(); } });
+    button(rx0 + 16, yy + 396, rw - 32, 30, 'Ver en Registros', { kind: 'ghost', icon: 'logs', size: 10, color: C.accent2, onClick: function () { view = 'logs'; ensureDefaultLogQuery(); } });
   }
   var selectedRule = 'AR-001';
 
@@ -3611,15 +4061,15 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Hunting', 'Consultas de caza y marcadores del analista', function () {
+    var yy = pageHeader(px, y + 14, 'Búsqueda', 'Consultas de caza y marcadores del analista', function () {
       button(px + pw - 150, y + 22, 150, 30, '+ Nueva consulta', { kind: 'primary', icon: 'plus', size: 10, onClick: function () { view = 'logs'; } });
     });
-    tabBar(px, yy, [{ id: 'queries', label: 'Queries' }, { id: 'bookmarks', label: 'Bookmarks' }], huntTab, function (id) { huntTab = id; }, { h: 32 });
+    tabBar(px, yy, [{ id: 'queries', label: 'Consultas' }, { id: 'bookmarks', label: 'Marcadores' }], huntTab, function (id) { huntTab = id; }, { h: 32 });
     if (huntTab === 'bookmarks') {
       panel(px, yy + 44, pw, 130, { fill: C.panel, stroke: C.border, r: 8 });
       icon('ti', px + 24, yy + 66, 22, C.text3);
       txt('Sin marcadores en este turno', px + 58, yy + 74, { size: 12, color: C.text2 });
-      txt('Marca filas de Logs como evidencia para adjuntarlas a un incidente.', px + 58, yy + 94, { size: 10, color: C.text3 });
+      txt('Marca filas de Registros como evidencia para adjuntarlas a un incidente.', px + 58, yy + 94, { size: 10, color: C.text3 });
       return;
     }
     var cols = 2, cw2 = (pw - 12) / cols, chh = 96;
@@ -3628,7 +4078,7 @@
       var cx = px + (i % cols) * (cw2 + 12), cy = yy + 48 + Math.floor(i / cols) * (chh + 10);
       if (cy + chh > H - HUD_H) break;
       var hov = hovered(cx, cy, cw2, chh);
-      panel(cx, cy, cw2, chh, { fill: hov ? '#152232' : C.panel, stroke: hov ? C.accent : C.border, r: 8 });
+      panel(cx, cy, cw2, chh, { fill: hov ? C.panel3 : C.panel, stroke: hov ? C.accent : C.border, r: 8 });
       icon('logs', cx + 14, cy + 14, 18, C.accent2);
       txt(q.name, cx + 42, cy + 23, { size: 11.5, weight: 600, color: C.text, max: cw2 - 60 });
       txt(q.table + ' · ' + (q.incidents.length ? q.incidents.length + ' oleadas' : 'transversal'), cx + 14, cy + 46, { size: 9, color: C.text3 });
@@ -3644,7 +4094,7 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Data connectors', 'Fuentes que alimentan el workspace nexo-soc-law', function () {
+    var yy = pageHeader(px, y + 14, 'Conectores de datos', 'Fuentes que alimentan el espacio de trabajo nexo-soc-law', function () {
       txt('62,4 GB / día', px + pw, y + 30, { size: 11, color: C.text3, align: 'right' });
     });
     var cols = 3, gap = 12, cw2 = (pw - gap * 2) / cols, chh = 122;
@@ -3657,7 +4107,7 @@
       ctx.fillStyle = ok ? C.ok : C.med; ctx.fillRect(cx, cy, 3, chh);
       icon(c.icon, cx + 14, cy + 14, 20, ok ? C.accent2 : C.med);
       txt(c.name, cx + 42, cy + 24, { size: 10.8, weight: 600, color: C.text, max: cw2 - 54 });
-      statusDot(cx + 16, cy + 50, ok, ok ? 'Connected' : 'Sin datos 24 h', ok ? C.ok : C.med);
+      statusDot(cx + 16, cy + 50, ok, ok ? 'Conectado' : 'Sin datos 24 h', ok ? C.ok : C.med);
       txt(c.gb.toFixed(1) + ' GB / día', cx + 14, cy + 70, { size: 9.5, color: C.text3 });
       txt(c.tables, cx + 14, cy + 90, { size: 8.3, color: C.text3, max: cw2 - 24 });
       txt('Configurar →', cx + cw2 - 14, cy + 108, { size: 8.8, color: C.accent2, align: 'right' });
@@ -3669,7 +4119,7 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Threat intelligence', 'Indicadores de Microsoft Defender Threat Intelligence', function () {
+    var yy = pageHeader(px, y + 14, 'Inteligencia sobre amenazas', 'Indicadores de Microsoft Defender Threat Intelligence', function () {
       txt('5 indicadores · 92 % confianza media', px + pw, y + 30, { size: 10, color: C.text3, align: 'right' });
     });
     var rows = IOCS.map(function (i) { return i; });
@@ -3678,7 +4128,7 @@
       cols: [
         { key: 'value', label: 'Indicador', w: pw * 0.30, render: function (r, rx, ry) { txt(r.value, rx, ry + 18, { size: 10.5, color: C.text, mono: true, max: pw * 0.30 - 12 }); txt(r.desc, rx, ry + 33, { size: 8.6, color: C.text3, max: pw * 0.30 - 12 }); } },
         { key: 'type', label: 'Tipo', w: 66, size: 9.5 },
-        { key: 'confidence', label: 'Confianza', w: 96, render: function (r, rx, ry) { rrect(rx, ry + 19, 60, 5, 2); ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fill(); rrect(rx, ry + 19, 60 * r.confidence / 100, 5, 2); ctx.fillStyle = r.confidence > 85 ? C.high : C.med; ctx.fill(); txt(r.confidence + '%', rx + 68, ry + 23, { size: 8.5, color: C.text3 }); } },
+        { key: 'confidence', label: 'Confianza', w: 96, render: function (r, rx, ry) { rrect(rx, ry + 19, 60, 5, 2); ctx.fillStyle = whiteA(0.08); ctx.fill(); rrect(rx, ry + 19, 60 * r.confidence / 100, 5, 2); ctx.fillStyle = r.confidence > 85 ? C.high : C.med; ctx.fill(); txt(r.confidence + '%', rx + 68, ry + 23, { size: 8.5, color: C.text3 }); } },
         { key: 'source', label: 'Origen', w: pw * 0.22, size: 8.8 },
         { key: 'first', label: 'Primera vez', w: 76, size: 9 },
         { key: 'action', label: '', w: 84, render: function (r, rx, ry) { button(rx, ry + 12, 76, 24, 'Bloquear', { kind: 'dark', size: 9, icon: 'shield', onClick: function () { openPlaybookModal(guideIncident() ? guideIncident().id : null, 'PB-BlockIP', r.value); } }); } }
@@ -3691,26 +4141,38 @@
     var x = RAIL_W, y = TOP, cw = contentW(), ch = contentH();
     ctx.fillStyle = C.bg; ctx.fillRect(x, y, cw, ch);
     var px = x + 22, pw = cw - 44;
-    var yy = pageHeader(px, y + 18, 'Settings', 'Microsoft Sentinel · workspace nexo-soc-law', null);
+    var yy = pageHeader(px, y + 14, 'Configuración', 'Microsoft Sentinel · espacio de trabajo nexo-soc-law', null);
+    // apariencia y modo
+    panel(px, yy, pw, 76, { fill: C.panel, stroke: C.border, r: 8 });
+    txt('Apariencia', px + 16, yy + 20, { size: 11, weight: 700, color: C.text });
+    txt('Tema de la consola', px + 16, yy + 38, { size: 8.8, color: C.text3 });
+    button(px + 16, yy + 46, 96, 24, 'Claro', { kind: THEME === 'light' ? 'primary' : 'dark', size: 9.5, onClick: function () { applyTheme('light'); } });
+    button(px + 118, yy + 46, 96, 24, 'Oscuro', { kind: THEME === 'dark' ? 'primary' : 'dark', size: 9.5, onClick: function () { applyTheme('dark'); } });
+    divider(px + 238, yy + 14, 1, C.borderSoft);
+    txt('Modo de juego', px + 256, yy + 20, { size: 11, weight: 700, color: C.text });
+    txt(gameMode === 'expert' ? 'Experto · reloj y sin guía' : 'Aprendizaje · tutorial y pistas', px + 256, yy + 40, { size: 9.5, color: gameMode === 'expert' ? C.med : C.ok });
+    txt('Se elige al iniciar el turno.', px + 256, yy + 56, { size: 8.8, color: C.text3 });
+    button(px + pw - 158, yy + 46, 142, 24, 'Volver a la portada', { kind: 'dark', size: 9, onClick: function () { tutorial = null; modal = null; phase = 'title'; } });
+    var cardsY = yy + 88;
     var cards = [
-      { title: 'Workspace', rows: [['Nombre', 'nexo-soc-law'], ['Región', 'Chile Central'], ['Grupo de recursos', 'rg-nexo-secops'], ['Suscripción', 'NEXO-PROD'], ['Retención', '90 días']] },
-      { title: 'Defender portal', rows: [['Integración', 'Habilitada'], ['Incidentes unificados', 'Sí'], ['Redirección', 'On'], ['Rol asignado', 'Microsoft Sentinel Responder']] },
-      { title: 'UEBA y datos', rows: [['Entity behavior', 'Habilitado'], ['Anomalías', 'Habilitado'], ['Límite diario', '100 GB'], ['Ingesta actual', '62,4 GB']] },
+      { title: 'Espacio de trabajo', rows: [['Nombre', 'nexo-soc-law'], ['Región', 'Chile Central'], ['Grupo de recursos', 'rg-nexo-secops'], ['Suscripción', 'NEXO-PROD'], ['Retención', '90 días']] },
+      { title: 'Portal de Defender', rows: [['Integración', 'Habilitada'], ['Incidentes unificados', 'Sí'], ['Redirección', 'Activada'], ['Rol asignado', 'Microsoft Sentinel Responder']] },
+      { title: 'UEBA y datos', rows: [['Comportamiento de entidad', 'Habilitado'], ['Anomalías', 'Habilitado'], ['Límite diario', '100 GB'], ['Ingesta actual', '62,4 GB']] },
       { title: 'Automatización', rows: [['Reglas activas', '3'], ['Playbooks', '16'], ['Permisos', 'Logic App Contributor'], ['Orden', 'Secuencial']] }
     ];
     var cols = 2, gap = 12, cw2 = (pw - gap) / cols, chh = 180;
     for (var i = 0; i < cards.length; i++) {
-      var cx = px + (i % cols) * (cw2 + gap), cy = yy + Math.floor(i / cols) * (chh + gap);
+      var cx = px + (i % cols) * (cw2 + gap), cy = cardsY + Math.floor(i / cols) * (chh + gap);
       panel(cx, cy, cw2, chh, { fill: C.panel, stroke: C.border, r: 8 });
       txt(cards[i].title, cx + 16, cy + 22, { size: 12, weight: 700, color: C.text });
       for (var r = 0; r < cards[i].rows.length; r++) {
         var ry = cy + 46 + r * 26;
         txt(cards[i].rows[r][0], cx + 16, ry, { size: 9.5, color: C.text3 });
         txt(cards[i].rows[r][1], cx + cw2 - 16, ry, { size: 10, color: C.text2, align: 'right', max: cw2 - 130 });
-        if (r < cards[i].rows.length - 1) { ctx.fillStyle = 'rgba(255,255,255,0.03)'; ctx.fillRect(cx + 16, ry + 14, cw2 - 32, 1); }
+        if (r < cards[i].rows.length - 1) { ctx.fillStyle = whiteA(0.03); ctx.fillRect(cx + 16, ry + 14, cw2 - 32, 1); }
       }
     }
-    txt('Este entorno es una simulación educativa. Los nombres de producto (Microsoft Sentinel, Defender XDR, Entra ID, Azure Firewall, Logic Apps) se usan como referencia de la consola real.', px, yy + 2 * (chh + gap) + 4, { size: 9.5, color: C.text3, max: pw });
+    txt('Este entorno es una simulación educativa. Los nombres de producto (Microsoft Sentinel, Defender XDR, Entra ID, Azure Firewall, Logic Apps) se usan como referencia de la consola real.', px, cardsY + 2 * (chh + gap) + 4, { size: 9.5, color: C.text3, max: pw });
   }
 
   /* ---------------- informe ---------------- */
@@ -3725,7 +4187,7 @@
     var won = phase === 'won';
     ctx.fillStyle = 'rgba(3,7,12,0.92)'; ctx.fillRect(0, 0, W, H);
     var cw = 900, ch = 600, cx = (W - cw) / 2, cy = (H - ch) / 2;
-    panel(cx, cy, cw, ch, { fill: '#0d1621', stroke: C.border, r: 12, shadow: 50 });
+    panel(cx, cy, cw, ch, { fill: C.panel, stroke: C.border, r: 12, shadow: 50 });
     ctx.fillStyle = won ? C.ok : C.high; ctx.fillRect(cx, cy, cw, 3);
     var contained = 0, resolved = 0, hints = 0, misses = 0;
     for (var i = 0; i < incidents.length; i++) {
@@ -3736,7 +4198,7 @@
     var mttr = 0;
     for (var j = 0; j < incidents.length; j++) if (incidents[j].closedOk && incidents[j].closedAt) mttr += incidents[j].closedAt - incidents[j].createdAt;
     mttr = contained ? Math.round(mttr / contained) : 0;
-    txt(won ? 'TURNO COMPLETADO' : 'CONTENCIÓN FALLIDA', cx + 36, cy + 34, { size: 10.5, weight: 700, color: won ? C.ok : C.high });
+    txt((won ? 'TURNO COMPLETADO' : 'CONTENCIÓN FALLIDA') + ' · ' + (gameMode === 'expert' ? 'MODO EXPERTO' : 'MODO APRENDIZAJE'), cx + 36, cy + 34, { size: 10.5, weight: 700, color: won ? C.ok : C.high });
     txt(won ? 'Informe de turno' : 'El SIEM perdió activos críticos', cx + 36, cy + 66, { size: 27, weight: 700, color: C.text });
     txt(rankFor(contained), cx + 36, cy + 98, { size: 11.5, weight: 600, color: C.accent2 });
     txt('Puntuación ' + fmtNum(score), cx + cw - 36, cy + 66, { size: 26, weight: 700, color: C.accent2, align: 'right' });
@@ -3752,7 +4214,7 @@
     ];
     for (var m = 0; m < metrics.length; m++) {
       var mx2 = cx + 36 + m * (mw + 10);
-      panel(mx2, my, mw, 62, { fill: 'rgba(255,255,255,0.03)', stroke: C.borderSoft, r: 6 });
+      panel(mx2, my, mw, 62, { fill: whiteA(0.03), stroke: C.borderSoft, r: 6 });
       txt(metrics[m][0], mx2 + 12, my + 16, { size: 8, weight: 700, color: C.text3 });
       txt(metrics[m][1], mx2 + 12, my + 40, { size: 16, weight: 700, color: metrics[m][2] });
     }
@@ -3774,12 +4236,11 @@
       ]
     });
     // acciones
-    button(cx + 36, cy + ch - 56, 190, 38, 'NUEVO TURNO', { kind: 'primary', icon: 'play', size: 11, onClick: function () { startTurn(); } });
+    button(cx + 36, cy + ch - 56, 190, 38, 'NUEVO TURNO', { kind: 'primary', icon: 'play', size: 11, onClick: function () { beginTurnWithBriefing(gameMode); } });
     if (won) button(cx + 238, cy + ch - 52, 150, 30, 'Ver tablero', { kind: 'dark', size: 10, onClick: function () { phase = 'playing'; view = 'overview'; } });
     else button(cx + 238, cy + ch - 52, 150, 30, 'Cómo se juega', { kind: 'dark', size: 10, onClick: function () { modal = { kind: 'help' }; } });
     txt('Enter para reiniciar · M silencio', cx + cw - 36, cy + ch - 36, { size: 9.5, color: C.text3, align: 'right' });
   }
-
   /* ============================================================
      MODALES: PLAYBOOK, CIERRE, ACTIVIDAD, TAREAS, GRAFO, AYUDA
      ============================================================ */
@@ -3794,6 +4255,10 @@
     pbTarget = '';
     pbTargetFocused = false;
     pbModalId = null;
+    if (tutorialPending && phase === 'playing' && gameMode === 'learn') {
+      tutorialPending = false;
+      startTutorial();
+    }
   }
 
   function openPlaybookModal(incId, pbId, prefill) {
@@ -3806,14 +4271,16 @@
     pbTargetFocused = false;
     if (!pbId) {
       // sugerir el playbook que coincide con la siguiente medida pendiente
-      var pend = pendingMeasures(inc);
-      var contain = null, rem = null;
-      for (var i = 0; i < pend.length; i++) {
-        if (pend[i].kind === 'contain' && !contain) contain = pend[i];
-        if (pend[i].kind === 'remediate' && !rem) rem = pend[i];
+      if (gameMode !== 'expert') {
+        var pend = pendingMeasures(inc);
+        var contain = null, rem = null;
+        for (var i = 0; i < pend.length; i++) {
+          if (pend[i].kind === 'contain' && !contain) contain = pend[i];
+          if (pend[i].kind === 'remediate' && !rem) rem = pend[i];
+        }
+        var pick = contain || rem;
+        if (pick) modal.pb = pick.pb;
       }
-      var pick = contain || rem;
-      if (pick) modal.pb = pick.pb;
     }
   }
   function openCloseModal(incId) {
@@ -3823,13 +4290,13 @@
   }
 
   function modalBox(w, h) {
-    ctx.fillStyle = 'rgba(3,7,12,0.72)';
+    ctx.fillStyle = C.overlay;
     ctx.fillRect(0, 0, W, H);
     var x = (W - w) / 2, y = (H - h) / 2;
     hit(0, 0, W, H, function () {
       if (mouse.x < x || mouse.x > x + w || mouse.y < y || mouse.y > y + h) closeModal();
     }, { through: true });
-    panel(x, y, w, h, { fill: '#0d1621', stroke: C.border, r: 10, shadow: 45 });
+    panel(x, y, w, h, { fill: C.panel, stroke: C.border, r: 10, shadow: 45 });
     return { x: x, y: y, w: w, h: h };
   }
 
@@ -3881,7 +4348,7 @@
     txt('PARÁMETRO · ' + pb.param.toUpperCase(), dx, dy, { size: 8.5, weight: 700, color: C.text3 });
     dy += 10;
     var fw = dw, fh = 34;
-    panel(dx, dy, fw, fh, { fill: '#0a1017', stroke: pbTargetFocused ? C.accent : C.border, r: 5 });
+    panel(dx, dy, fw, fh, { fill: C.editor, stroke: pbTargetFocused ? C.accent : C.border, r: 5 });
     txt(pbTarget || pb.ph, dx + 12, dy + fh / 2 + 0.5, { size: 11.5, color: pbTarget ? C.text : C.text3, mono: true, max: fw - 24 });
     if (pbTargetFocused && (clock * 2) % 1 < 0.55) {
       ctx.font = '11.5px ' + MONO;
@@ -3904,7 +4371,7 @@
       var sw = Math.max(52, ctx.measureText(sugg[s]).width + 20);
       if (sx + sw > dx + dw) break;
       rrect(sx, dy, sw, 22, 11);
-      ctx.fillStyle = pbTarget === sugg[s] ? 'rgba(61,155,253,0.20)' : 'rgba(255,255,255,0.05)'; ctx.fill();
+      ctx.fillStyle = pbTarget === sugg[s] ? 'rgba(61,155,253,0.20)' : whiteA(0.05); ctx.fill();
       txt(sugg[s], sx + sw / 2, dy + 11, { size: 9, color: pbTarget === sugg[s] ? C.accent2 : C.text2, align: 'center', max: sw - 10 });
       (function (v) { hit(sx, dy, sw, 22, function () { pbTarget = v; pbTargetFocused = false; }); })(sugg[s]);
       sx += sw + 6;
@@ -3951,7 +4418,7 @@
     // progreso
     var total = rs.pb.actions.length + 1;
     var progress = Math.min(1, rs.t / (total * 0.35));
-    rrect(b.x + 24, b.y + 120, b.w - 48, 5, 3); ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fill();
+    rrect(b.x + 24, b.y + 120, b.w - 48, 5, 3); ctx.fillStyle = whiteA(0.08); ctx.fill();
     rrect(b.x + 24, b.y + 120, (b.w - 48) * progress, 5, 3); ctx.fillStyle = rs.resolved ? (rs.result && rs.result.ok ? C.ok : C.high) : C.accent; ctx.fill();
     var fy = b.y + 150;
     drawFlowNode(b.x + 24, fy, b.w - 48, 'Microsoft Sentinel incident', rs.incId + ' · ' + (incById[rs.incId] ? incById[rs.incId].title : ''), 'trigger', node > 0 ? 'done' : 'run');
@@ -3978,6 +4445,13 @@
   }
 
   /* ---------------- cierre del incidente ---------------- */
+  var CLOSE_CLASSES = [
+    { label: 'Positivo verdadero – actividad sospechosa', value: 'true' },
+    { label: 'Positivo benigno – sospechoso pero esperado', value: 'benign' },
+    { label: 'Falso positivo – lógica de alerta incorrecta', value: 'false_logic' },
+    { label: 'Falso positivo – datos incorrectos', value: 'false_data' },
+    { label: 'Indeterminado', value: 'undetermined' }
+  ];
   function drawCloseModal() {
     var inc = incById[modal.id];
     if (!inc) { closeModal(); return; }
@@ -4002,70 +4476,54 @@
       txt('Todas las medidas están completas. Puedes cerrar el caso.', b.x + 50, y + 14, { size: 9.5, color: C.text2 });
       y += 52;
     }
-    // status
-    txt('Status', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
+    // estado
+    txt('Estado', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
     panel(b.x + 20, y + 10, 150, 30, { fill: C.panel2, stroke: C.border, r: 5 });
-    txt('Closed', b.x + 32, y + 25, { size: 10.5, color: C.text2 });
-    y += 56;
-    // classification
-    txt('Classification', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
-    panel(b.x + 20, y + 10, b.w - 40, 32, { fill: '#0a1017', stroke: modal.cls ? C.border : 'rgba(242,84,91,0.4)', r: 5 });
-    txt(modal.cls || 'Selecciona una clasificación', b.x + 32, y + 26, { size: 10.5, color: modal.cls ? C.text : C.text3 });
-    icon('chevron', b.x + b.w - 44, y + 19, 12, C.text3);
-    hit(b.x + 20, y + 10, b.w - 40, 32, function () {
-      openMenu(b.x + 20, y + 44, 280, [
-        { label: 'True positive', value: 'True positive', color: C.ok },
-        { label: 'Benign positive', value: 'Benign positive', color: C.med },
-        { label: 'False positive', value: 'False positive', color: C.high }
-      ], function (v) { modal.cls = v; });
+    txt('Cerrado', b.x + 32, y + 25, { size: 10.5, color: C.text2 });
+    y += 50;
+    // clasificación (valores reales de Microsoft Sentinel)
+    txt('Clasificación *', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
+    var clsLabel = '';
+    for (var ci = 0; ci < CLOSE_CLASSES.length; ci++) if (CLOSE_CLASSES[ci].value === modal.cls) clsLabel = CLOSE_CLASSES[ci].label;
+    panel(b.x + 20, y + 10, b.w - 40, 34, { fill: C.editor, stroke: modal.cls ? C.border : 'rgba(242,84,91,0.4)', r: 5 });
+    txt(clsLabel || 'Seleccionar clasificación', b.x + 32, y + 27, { size: 10.2, color: modal.cls ? C.text : C.text3, max: b.w - 80 });
+    icon('chevron', b.x + b.w - 44, y + 21, 12, C.text3);
+    hit(b.x + 20, y + 10, b.w - 40, 34, function () {
+      openMenu(b.x + 20, y + 48, 430, CLOSE_CLASSES, function (v) { modal.cls = v; }, 'CLASIFICACIÓN DEL INCIDENTE');
     });
-    y += 54;
-    // reason
-    txt('Reason', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
-    panel(b.x + 20, y + 10, b.w - 40, 32, { fill: '#0a1017', stroke: modal.reason ? C.border : 'rgba(242,84,91,0.4)', r: 5 });
-    txt(modal.reason || 'Selecciona una razón', b.x + 32, y + 26, { size: 10.5, color: modal.reason ? C.text : C.text3 });
-    icon('chevron', b.x + b.w - 44, y + 19, 12, C.text3);
-    hit(b.x + 20, y + 10, b.w - 40, 32, function () {
-      openMenu(b.x + 20, y + 44, 300, [
-        { label: 'Suspicious activity', value: 'Suspicious activity' },
-        { label: 'Malware', value: 'Malware' },
-        { label: 'Security assessment', value: 'Security assessment' },
-        { label: 'User reported', value: 'User reported' },
-        { label: 'Other', value: 'Other' }
-      ], function (v) { modal.reason = v; });
-    });
-    y += 56;
-    // comment
-    txt('Comment', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
-    panel(b.x + 20, y + 10, b.w - 40, 46, { fill: '#0a1017', stroke: C.borderSoft, r: 5 });
-    txt(modal.comment || 'Nota de cierre (opcional)', b.x + 32, y + 24, { size: 9.8, color: modal.comment ? C.text2 : C.text3, max: b.w - 70 });
-    var chips2 = ['Contenido y mitigado', 'Requiere seguimiento', 'Erradicado + parche'];
+    y += 58;
+    // comentario
+    txt('Comentario', b.x + 20, y, { size: 9, weight: 600, color: C.text3 });
+    panel(b.x + 20, y + 10, b.w - 40, 52, { fill: C.editor, stroke: C.borderSoft, r: 5 });
+    txt(modal.comment || 'Añade una nota de cierre (opcional)', b.x + 32, y + 30, { size: 9.8, color: modal.comment ? C.text2 : C.text3, max: b.w - 70 });
+    var chips2 = ['Contenido y mitigado', 'Requiere seguimiento', 'Erradicado y parcheado'];
     var chx = b.x + 20;
     for (var c = 0; c < chips2.length; c++) {
       var chw = ctx.measureText(chips2[c]).width + 20;
-      rrect(chx, y + 62, chw, 20, 10); ctx.fillStyle = modal.comment === chips2[c] ? 'rgba(61,155,253,0.16)' : 'rgba(255,255,255,0.04)'; ctx.fill();
-      txt(chips2[c], chx + chw / 2, y + 72, { size: 8.5, color: modal.comment === chips2[c] ? C.accent2 : C.text3, align: 'center' });
-      (function (val) { hit(chx, y + 62, chw, 20, function () { modal.comment = val; }); })(chips2[c]);
+      rrect(chx, y + 68, chw, 20, 10); ctx.fillStyle = modal.comment === chips2[c] ? 'rgba(61,155,253,0.16)' : whiteA(0.04); ctx.fill();
+      txt(chips2[c], chx + chw / 2, y + 78, { size: 8.5, color: modal.comment === chips2[c] ? C.accent2 : C.text3, align: 'center' });
+      (function (val) { hit(chx, y + 68, chw, 20, function () { modal.comment = val; }); })(chips2[c]);
       chx += chw + 6;
     }
+    txt('La clasificación es obligatoria. El cierre queda registrado en el Activity log.', b.x + 20, y + 102, { size: 8.6, color: C.text3 });
     // footer
     if (modal.msg) {
       wrap(modal.msg, b.x + 20, b.y + b.h - 92, b.w - 40, { size: 9.5, color: C.med, lineHeight: 13 });
     }
     button(b.x + b.w - 292, b.y + b.h - 54, 112, 34, 'Cancelar', { kind: 'ghost', size: 10.5, onClick: function () { closeModal(); } });
-    var canClose = !!modal.cls && !!modal.reason && !inc.closed;
-    button(b.x + b.w - 172, b.y + b.h - 54, 154, 34, inc.closed ? 'Incidente cerrado' : 'Cerrar incidente', { kind: 'primary', size: 10.5, disabled: !canClose, onClick: function () {
-      var result = closeClassification(inc, modal.cls, modal.reason);
+    var canClose = !!modal.cls && !inc.closed;
+    button(b.x + b.w - 172, b.y + b.h - 54, 154, 34, inc.closed ? 'Incidente cerrado' : 'Aplicar', { kind: 'primary', size: 10.5, disabled: !canClose, onClick: function () {
+      var result = closeClassification(inc, modal.cls, modal.comment);
       if (result.ok) { closeModal(); toastCloseResult(inc, true, result.msg); }
       else if (result.reopen) { modal.msg = result.msg; toastCloseResult(inc, false, result.msg); }
       else { modal.msg = result.msg; }
     } });
-    txt('El cierre queda en el Activity log del incidente.', b.x + 20, b.y + b.h - 36, { size: 8.8, color: C.text3 });
+    txt('Id. de incidente ' + inc.id, b.x + 20, b.y + b.h - 36, { size: 8.8, color: C.text3 });
   }
 
   function toastCloseResult(inc, ok, msg) {
     if (ok) {
-      notify('ok', 'Incidente cerrado · ' + inc.id, 'True positive · ' + (inc.closedOk ? 'contenido y documentado' : ''), inc.id);
+      notify('ok', 'Incidente cerrado · ' + inc.id, 'Positivo verdadero · ' + (inc.closedOk ? 'contenido y documentado' : ''), inc.id);
       guideId = inc.id;
     } else {
       notify('High', 'Cierre incompleto', msg, inc.id);
@@ -4097,7 +4555,7 @@
     var cx = b.x + 22;
     for (var c = 0; c < chips3.length; c++) {
       var cw = ctx.measureText(chips3[c]).width + 20;
-      rrect(cx, fy + 8, cw, 22, 11); ctx.fillStyle = 'rgba(255,255,255,0.05)'; ctx.fill();
+      rrect(cx, fy + 8, cw, 22, 11); ctx.fillStyle = whiteA(0.05); ctx.fill();
       txt(chips3[c], cx + cw / 2, fy + 19, { size: 9, color: C.text2, align: 'center' });
       (function (text) { hit(cx, fy + 8, cw, 22, function () { logActivity(inc, 'Comentario: ' + text + '.', 'user'); }); })(chips3[c]);
       cx += cw + 6;
@@ -4117,7 +4575,7 @@
     for (var i = 0; i < inc.tasks.length; i++) {
       var t = inc.tasks[i];
       var done = (i === 0 && inc.triageDone) || (i === 1 && inc.evidenceDone) || (i === 2 && inc.contained) || (i === 3 && inc.closedOk);
-      rrect(b.x + 22, y, b.w - 44, 44, 6); ctx.fillStyle = 'rgba(255,255,255,0.03)'; ctx.fill();
+      rrect(b.x + 22, y, b.w - 44, 44, 6); ctx.fillStyle = whiteA(0.03); ctx.fill();
       ctx.beginPath(); ctx.arc(b.x + 40, y + 22, 8, 0, Math.PI * 2);
       if (done) { ctx.fillStyle = 'rgba(61,220,151,0.15)'; ctx.fill(); icon('check', b.x + 33, y + 15, 14, C.ok); }
       else { ctx.strokeStyle = C.border; ctx.stroke(); }
@@ -4158,7 +4616,7 @@
       var nd = nodes[n];
       var on = modal.sel === nd.e.name;
       ctx.beginPath(); ctx.arc(nd.x, nd.y, nd.r, 0, Math.PI * 2);
-      ctx.fillStyle = on ? 'rgba(61,155,253,0.18)' : '#111a24'; ctx.fill();
+      ctx.fillStyle = on ? 'rgba(61,155,253,0.18)' : C.panel; ctx.fill();
       ctx.strokeStyle = on ? C.accent : C.border; ctx.stroke();
       icon(entityIcon(nd.e.type), nd.x - 8, nd.y - 16, 16, C.accent2);
       var nm = nd.e.name.length > 13 ? nd.e.name.slice(0, 12) + '…' : nd.e.name;
@@ -4168,7 +4626,7 @@
     }
     // panel lateral
     var px = b.x + b.w - 240, py = b.y + 74;
-    panel(px, py, 220, b.h - 100, { fill: '#0b1219', stroke: C.borderSoft, r: 8 });
+    panel(px, py, 220, b.h - 100, { fill: C.panel2, stroke: C.borderSoft, r: 8 });
     txt('ENTIDAD SELECCIONADA', px + 14, py + 18, { size: 8, weight: 700, color: C.text3 });
     var sel = null;
     for (var se = 0; se < inc.entities.length; se++) if (inc.entities[se].name === modal.sel) sel = inc.entities[se];
@@ -4207,17 +4665,26 @@
       var hgt = wrap(body, x, yy + 16, colW, { size: 9.7, color: C.text2, lineHeight: 14 });
       return yy + 16 + hgt + 12;
     }
-    y1 = section(colX[0], y1, '1 · El SIEM da la alarma', 'Cuando termines el briefing, las reglas analíticas de Microsoft Sentinel evaluarán la telemetría. Al detectar el ataque, el incidente aparece en Incidents, suena una alerta y la Guía de respuesta se activa. No hay que buscar el ataque: llega solo.');
-    y1 = section(colX[0], y1, '2 · Triaje', 'Abre el incidente desde la campana o desde la cola. Revisa la regla que lo creó, las entidades (host, cuenta, IP, URL), la historia del ataque y las alertas. Ese primer triaje ya puntúa.');
-    y1 = section(colX[0], y1, '3 · Investiga en Logs (KQL)', 'Elige una consulta sugerida o escribe KQL y pulsa Ejecutar. Confirma el activo y el indicador: la baliza de 47 s en DeviceNetworkEvents, el éxito de SigninLogs, las consultas TXT de DnsEvents. La evidencia desbloquea la contención.');
-    y1 = section(colX[0], y1, '4 · Contén y subsana con SOAR', 'En Automation o en Incident actions → Ejecutar playbook. Cada playbook pide un parámetro (host, cuenta, IP, dominio). El objetivo correcto está en la evidencia. Contener no basta: la guía pide también la medida que elimina la causa raíz.');
-    y1 = section(colX[0], y1, '5 · Cierra el incidente', 'Clasifica como True positive, elige la razón y cierra. Si quedan medidas pendientes, el ataque continúa y el incidente se reabre. Un cierre limpio suma puntos, SLA y reputación.');
-    y2 = section(colX[1], y2, 'Controles', 'Ratón / táctil: todo se pulsa. Rueda o arrastre para desplazar tablas largas.\nTeclado: 1-9 cambian de vista, Esc cierra ventanas, ? abre esta ayuda, M silencia, Enter avanza en portada e informes. En el editor KQL puedes escribir, Enter crea línea y Ctrl+Enter ejecuta.');
+    if (gameMode === 'expert') {
+      y1 = section(colX[0], y1, 'Modo experto', 'Sin guía de respuesta y sin pistas. El turno corre con reloj: SLA de 4 minutos por incidente y solo 3 activos críticos. Si el SLA vence o un playbook hiere un activo, pierdes uno.');
+      y1 = section(colX[0], y1, 'Cómo se puntúa', 'Contener vale 150, subsanar 220 y cerrar 420, con bonus por rapidez. Un playbook sin efecto útil resta 80; un cierre prematuro reabre el incidente y cuesta un activo.');
+      y1 = section(colX[0], y1, 'Qué mirar', 'Severidad, entidades y evidencia en el panel del incidente. Después confirma el alcance en Registros y ejecuta el playbook sobre el activo correcto.');
+    } else {
+      y1 = section(colX[0], y1, '1 · El SIEM da la alarma', 'Cuando termines el briefing, las reglas analíticas de Microsoft Sentinel evaluarán la telemetría. Al detectar el ataque, el incidente aparece en Incidentes, suena una alerta y la Guía de respuesta se activa. No hay que buscar el ataque: llega solo.');
+      y1 = section(colX[0], y1, '2 · Triaje', 'Abre el incidente desde la campana o desde la cola. Revisa la regla que lo creó, las entidades (host, cuenta, IP, URL), la cronología y las alertas. Ese primer triaje ya puntúa.');
+      y1 = section(colX[0], y1, '3 · Investiga en Registros (KQL)', 'Elige una consulta de ejemplo o escribe KQL y pulsa Ejecutar. Confirma el activo y el indicador: la baliza de 47 s en DeviceNetworkEvents, el éxito de SigninLogs, las consultas TXT de DnsEvents. La evidencia desbloquea la contención.');
+      y1 = section(colX[0], y1, '4 · Contén y subsana con SOAR', 'En Automatización o en Acciones del incidente → Ejecutar playbook. Cada playbook pide un parámetro (host, cuenta, IP, dominio). El objetivo correcto está en la evidencia. Contener no basta: la guía pide también la medida que elimina la causa raíz.');
+      y1 = section(colX[0], y1, '5 · Cierra el incidente', 'Clasifica como positivo verdadero – actividad sospechosa, añade un comentario y pulsa Aplicar. Si quedan medidas pendientes, el ataque continúa y el incidente se reabre. Un cierre limpio suma puntos, SLA y reputación.');
+    }
+    y2 = section(colX[1], y2, 'Controles', 'Ratón / táctil: todo se pulsa. Rueda o arrastre para desplazar tablas largas.\nTeclado: 1-9 cambian de vista, T cambia el tema, Esc cierra ventanas, ? abre esta ayuda, M silencia, Enter avanza en portada e informes. En el editor KQL puedes escribir, Enter crea línea y Ctrl+Enter ejecuta.');
     y2 = section(colX[1], y2, 'Consecuencias reales', 'Aislar un host sano, revocar una cuenta privilegiada, bloquear servicios de Microsoft o rotar krbtgt sin motivo resta un activo crítico. Si los activos llegan a 0, el turno termina como CONTENCIÓN FALLIDA.');
-    y2 = section(colX[1], y2, 'SLA y puntuación', 'Cada incidente tiene 6 minutos de SLA. Contener vale 150, subsanar 220 y cerrar 420, con bonus por rapidez. Las pistas restan 30 puntos. Cada error resta 80 y un activo.');
+    y2 = section(colX[1], y2, 'SLA y puntuación', 'En aprendizaje el SLA es de 10 minutos y las pistas son gratis; en experto, de 4 minutos y sin pistas. Contener vale 150, subsanar 220 y cerrar 420, con bonus por rapidez. Cada error resta 80.');
     y2 = section(colX[1], y2, 'Qué es simulado', 'Esta es una simulación educativa. Microsoft Sentinel, Defender XDR, Entra ID, Azure Firewall, Intune, Azure Backup y Logic Apps se representan con su vocabulario y flujos, pero no se ejecuta nada real ni se contacta con Microsoft.');
+    if (gameMode !== 'expert' && phase === 'playing') {
+      button(b.x + 24, b.y + b.h - 52, 148, 34, 'Ver tutorial', { kind: 'dark', icon: 'play', size: 10.5, onClick: function () { closeModal(); startTutorial(); } });
+    }
     button(b.x + b.w - 190, b.y + b.h - 52, 160, 34, 'Entendido', { kind: 'primary', size: 11, onClick: function () { closeModal(); if (phase === 'briefing') { /* sigue en briefing */ } } });
-    txt('ESC o clic fuera para cerrar', b.x + 24, b.y + b.h - 35, { size: 9, color: C.text3 });
+    txt('ESC o clic fuera para cerrar', b.x + 184, b.y + b.h - 35, { size: 9, color: C.text3 });
   }
 
   function drawModal() {
@@ -4230,7 +4697,6 @@
     else if (modal.kind === 'help') drawHelpModal();
     else if (modal.kind === 'briefing') drawBriefing();
   }
-
   /* ============================================================
      ENTRADA, ACTUALIZACIÓN, RENDER Y HOOKS
      ============================================================ */
@@ -4405,6 +4871,12 @@
       return;
     }
     if (handleTextFocus(k)) { e.preventDefault(); return; }
+    if (tutorial && tutorial.active) {
+      if (k === 'ArrowRight' || k === 'Enter') { tutorialNext(); e.preventDefault(); return; }
+      if (k === 'ArrowLeft') { tutorialPrev(); e.preventDefault(); return; }
+      if (k === 'Escape') { endTutorial(); e.preventDefault(); return; }
+      if (lower === '?' || lower === 'h') { e.preventDefault(); return; }
+    }
     if (k === 'Escape') {
       if (menu) { menu = null; e.preventDefault(); return; }
       if (modal) { closeModal(); e.preventDefault(); return; }
@@ -4418,21 +4890,22 @@
       return;
     }
     if (lower === 'm') { muted = !muted; if (!muted) ensureAudio(); return; }
+    if (lower === 't' && !editorFocused && !searchFocused && !pbTargetFocused) { toggleTheme(); e.preventDefault(); return; }
     if (searchFocused && k === 'Enter') { searchFocused = false; switchView('incidents'); e.preventDefault(); return; }
     if (modal) {
       if (k === 'Enter' || k === ' ') { closeModal(); e.preventDefault(); }
       return;
     }
     if (k === 'Enter' || k === ' ') {
-      if (phase === 'title') { beginTurnWithBriefing(); e.preventDefault(); return; }
-      if (phase === 'briefing') { startTurn(); e.preventDefault(); return; }
-      if (phase === 'won' || phase === 'lost') { startTurn(); e.preventDefault(); return; }
+      if (phase === 'title') { beginTurnWithBriefing(RULES.startMode === 'expert' ? 'expert' : 'learn'); e.preventDefault(); return; }
+      if (phase === 'briefing') { startTurn(gameMode); e.preventDefault(); return; }
+      if (phase === 'won' || phase === 'lost') { beginTurnWithBriefing(gameMode); e.preventDefault(); return; }
       return;
     }
     if (phase === 'title') return;
     if (phase !== 'playing') return;
     if (/^[1-9]$/.test(k)) {
-      var order = ['overview', 'incidents', 'hunting', 'analytics', 'automation', 'connectors', 'logs', 'ti', 'settings'];
+      var order = ['overview', 'logs', 'incidents', 'hunting', 'ti', 'connectors', 'analytics', 'automation', 'settings'];
       var v = order[parseInt(k, 10) - 1];
       if (v) { switchView(v); e.preventDefault(); }
     }
@@ -4495,7 +4968,10 @@
     ctx.fillStyle = C.bg;
     ctx.fillRect(0, 0, W, H);
     if (phase === 'title') {
+      var savedTheme = THEME;
+      if (savedTheme === 'light') applyTheme('dark', true);
       drawTitle();
+      if (savedTheme === 'light') applyTheme(savedTheme, true);
     } else if (phase === 'briefing') {
       drawBriefing();
     } else if (phase === 'won' || phase === 'lost') {
@@ -4518,11 +4994,17 @@
       else drawOverview();
       drawGuide();
       drawHud();
+      if (tutorial && tutorial.active) drawTutorial(1 / 60);
     }
-    if (modal) drawModal();
+    if (phase === 'playing' && !(tutorial && tutorial.active)) drawFx(1 / 60);
+    if (phase === 'playing' && !modal && !(tutorial && tutorial.active)) drawToasts();
+    if (modal) {
+      var modalTheme = THEME;
+      if (modal.kind === 'briefing' && modalTheme === 'light') applyTheme('dark', true);
+      drawModal();
+      if (modal.kind === 'briefing' && modalTheme === 'light') applyTheme(modalTheme, true);
+    }
     drawMenu();
-    if (phase === 'playing') drawFx(1 / 60);
-    if (phase === 'playing') drawToasts();
     // cursor
     var hoveredRegion = null;
     for (var r = regions.length - 1; r >= 0; r--) {
@@ -4554,6 +5036,8 @@
     var gi = guideIncident();
     return {
       phase: phase,
+      mode: gameMode,
+      tutorial: !!(tutorial && tutorial.active),
       score: score,
       hearts: integrity,
       fps: Math.round(fps),
@@ -4621,8 +5105,16 @@
   var autoWaitUntil = 0;
 
   window.__autoplay = function (state) {
-    if (phase === 'title') { beginTurnWithBriefing(); return true; }
-    if (phase === 'briefing') { startTurn(); return true; }
+    if (tutorial && tutorial.active) {
+      if (RULES.tutorialDemo) {
+        if (tutorial.t > 1.6) { tutorialNext(); if (tutorial) tutorial.t = 0; }
+        return true;
+      }
+      endTutorial();
+      return true;
+    }
+    if (phase === 'title') { beginTurnWithBriefing(RULES.startMode === 'learn' ? 'learn' : 'expert'); return true; }
+    if (phase === 'briefing') { startTurn(gameMode); return true; }
     if (phase !== 'playing') return false;
     if (RULES.demoTour) {
       var t = clock - bootAt;
@@ -4699,7 +5191,7 @@
       return true;
     }
     if (step.t === 'close') {
-      var res = closeClassification(inc, 'True positive', 'Suspicious activity');
+      var res = closeClassification(inc, 'true', 'Contenido y mitigado');
       autoProgress[inc.key] = idx + 1;
       return !!res;
     }
